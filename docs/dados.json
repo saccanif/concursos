@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-28T11:54:46+00:00",
+ "gerado_em": "2026-11-28T20:12:55+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 425,
- "novos": 47,
- "encerrados": 26,
+ "total": 426,
+ "novos": 36,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -277,7 +277,7 @@
    "inscricoes_ate": "2026-12-08",
    "prazo_texto": "29/11 a08/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5756dd9cc457ef6a",
@@ -3569,7 +3569,7 @@
    "inscricoes_ate": "2027-02-23",
    "prazo_texto": "25/01 a23/02/2027",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "40310717d84e5c5e",
@@ -4458,7 +4458,7 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "30/11 a09/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "33ea5c680dc3abcc",
@@ -4504,7 +4504,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d232cc666a275b0e",
@@ -4550,7 +4550,7 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "da2d2c4455a9eecf",
@@ -4595,7 +4595,7 @@
    "inscricoes_ate": "2026-12-04",
    "prazo_texto": "04/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9c9717af88872b6d",
@@ -4665,7 +4665,7 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "30/11 a09/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ca3c56d0319c275e",
@@ -5673,7 +5673,7 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5d664e501699fa4f",
@@ -6971,7 +6971,7 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0dcf363e6ed70da9",
@@ -7290,7 +7290,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "876a5e4bf4946979",
@@ -7787,7 +7787,7 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "09/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5682a416f367356e",
@@ -8962,7 +8962,7 @@
    "inscricoes_ate": "2026-12-04",
    "prazo_texto": "04/12/2026",
    "visto_em": "2026-11-27T02:14:39+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ebe7a9316cbf960e",
@@ -9790,6 +9790,30 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-04T15:29:12+00:00",
    "novo": false
+  },
+  {
+   "id": "4270361e49f32d21",
+   "orgao": "Secretaria Municipal de Saúde de Goiana",
+   "titulo": "Secretaria Municipal de Saúde de Goiana - PE abre seleção com 454 vagas e salários de até R$ 4.750,00",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 209,
+   "cadastro_reserva": true,
+   "salario": 4750.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "23/12/2026",
+   "visto_em": "2026-11-28T20:12:55+00:00",
+   "novo": true
   },
   {
    "id": "17ac7d0e7ad4fa1d",
