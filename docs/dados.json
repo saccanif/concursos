@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-11-28T20:12:55+00:00",
+ "gerado_em": "2026-11-29T01:21:10+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 426,
- "novos": 36,
+ "total": 427,
+ "novos": 37,
  "encerrados": 0,
  "concursos": [
   {
@@ -9813,6 +9813,28 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-11-28T20:12:55+00:00",
+   "novo": true
+  },
+  {
+   "id": "69e2ced0fa3f8c5e",
+   "orgao": "Secretaria Municipal de Saúde de Jataúba",
+   "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 13,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-01",
+   "inscricoes_ate": "2026-12-15",
+   "prazo_texto": "01 a15/12/2026",
+   "visto_em": "2026-11-29T01:21:10+00:00",
    "novo": true
   },
   {
