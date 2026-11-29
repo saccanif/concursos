@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-29T08:52:47+00:00",
+ "gerado_em": "2026-11-29T17:55:56+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
  "total": 424,
- "novos": 18,
- "encerrados": 4,
+ "novos": 3,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -573,7 +573,7 @@
    "inscricoes_ate": "2027-02-15",
    "prazo_texto": "15/02/2027",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5fd3f2674727a72e",
@@ -1115,7 +1115,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8e9b68bf9a12bd4e",
@@ -2282,7 +2282,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "01 a21/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f9a32d917a2c5b2f",
@@ -2369,7 +2369,7 @@
    "inscricoes_ate": "2026-12-05",
    "prazo_texto": "30/11 a05/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dcb42eb76b33d0ce",
@@ -3733,7 +3733,7 @@
    "inscricoes_ate": "2026-12-04",
    "prazo_texto": "30/11 a04/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "046c2d02acc4770b",
@@ -3974,7 +3974,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f58b7150eb11dece",
@@ -5332,7 +5332,7 @@
    "inscricoes_ate": "2026-12-16",
    "prazo_texto": "14 a16/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1bcc5cf58d6166ab",
@@ -5400,7 +5400,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "13250eb382ba58d9",
@@ -6066,7 +6066,7 @@
    "inscricoes_ate": "2026-12-26",
    "prazo_texto": "26/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dcd7a9b5e0c8e471",
@@ -6828,7 +6828,7 @@
    "inscricoes_ate": "2026-12-15",
    "prazo_texto": "15/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a66422ffaca5b9e7",
@@ -6878,7 +6878,7 @@
    "inscricoes_ate": "2026-11-30",
    "prazo_texto": "Reaberto até30/11/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "973fa19ccd35da4a",
@@ -7507,7 +7507,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "71e1cd3ef6239e1b",
@@ -7919,7 +7919,7 @@
    "inscricoes_ate": "2026-12-04",
    "prazo_texto": "30/11 a04/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "abe6ed395c0b5d6e",
@@ -8507,7 +8507,7 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "30/11 a14/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e34d17e298bce7ef",
@@ -9361,7 +9361,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "Reabertura de02/12/2026 a04/01/2027",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "87915b0b63f7e1e6",
