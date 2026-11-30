@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-11-29T17:55:56+00:00",
+ "gerado_em": "2026-11-30T00:23:25+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 424,
- "novos": 3,
+ "total": 433,
+ "novos": 12,
  "encerrados": 0,
  "concursos": [
   {
@@ -346,6 +346,54 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-27T19:59:54+00:00",
    "novo": false
+  },
+  {
+   "id": "57dd1acca4dade69",
+   "orgao": "Fundhas - Fundação Hélio Augusto de Souza",
+   "titulo": "Fundhas - SP abre concurso com 20 vagas e cadastro reserva para níveis médio, técnico e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-para-niveis-medio-tecnico-e-superior",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 20,
+   "cadastro_reserva": false,
+   "salario": 5007.08,
+   "salario_por_hora": false,
+   "cargos": "Educador(a) Social, Orientador(a), Professor(a)",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "1391c7b48bd0bd45",
+   "orgao": "Fundhas - Fundação Hélio Augusto de Souza",
+   "titulo": "Fundhas - SP abre concurso público com 20 vagas e cadastro reserva em diversas áreas de atuação",
+   "url": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-publico-com-20-vagas-e-cadastro-reserva-em-diversas-areas-de-atuacao",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 20,
+   "cadastro_reserva": false,
+   "salario": 5007.08,
+   "salario_por_hora": false,
+   "cargos": "Educador(a) Social, Orientador(a), Professor(a)",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "e45c4520a08b7eb6",
@@ -1092,6 +1140,28 @@
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-11-11T15:18:59+00:00",
    "novo": false
+  },
+  {
+   "id": "dd0de05a418458c2",
+   "orgao": "Prefeitura de Descalvado",
+   "titulo": "Prefeitura de Descalvado - SP abre processo seletivo para educador social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-descalvado-sp-abre-processo-seletivo-para-educador-social",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 1645.32,
+   "salario_por_hora": false,
+   "cargos": "Educador Social",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-07",
+   "prazo_texto": "07/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "684f9caf02db4500",
@@ -8610,6 +8680,30 @@
    "novo": false
   },
   {
+   "id": "f2e4147443992b30",
+   "orgao": "Prefeitura de São Félix do Araguaia",
+   "titulo": "Prefeitura de São Félix do Araguaia - MT abre seleção com 201 vagas para cadastro reserva na Educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-felix-do-araguaia-mt-abre-selecao-com-201-vagas-para-cadastro-reserva-na-educacao",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 201,
+   "cadastro_reserva": true,
+   "salario": 5159.07,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-02",
+   "prazo_texto": "02/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
+  },
+  {
    "id": "25d4037a8632dfb2",
    "orgao": "Prefeitura de Sorriso",
    "titulo": "Prefeitura de Sorriso - MT abre processo seletivo com 64 vagas na educação",
@@ -8704,6 +8798,30 @@
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-11-26T19:05:15+00:00",
    "novo": false
+  },
+  {
+   "id": "9e586c934b758c17",
+   "orgao": "Secretaria Municipal de Educação de São Félix do Araguaia",
+   "titulo": "Secretaria Municipal de Educação de São Félix do Araguaia - MT abre seletivo com 201 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-sao-felix-do-araguaia-mt-abre-seletivo-com-201-vagas",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 201,
+   "cadastro_reserva": false,
+   "salario": 5159.07,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-02",
+   "prazo_texto": "02/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "4a830ddd7bd99bd9",
@@ -8848,6 +8966,31 @@
    "prazo_texto": "Prorrogado até29/11/2026",
    "visto_em": "2026-11-10T17:54:51+00:00",
    "novo": false
+  },
+  {
+   "id": "70a875395e8cae65",
+   "orgao": "Prefeitura de Breves",
+   "titulo": "Prefeitura de Breves - PA abre processo seletivo com 77 vagas para a Secretaria de Saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-breves-pa-abre-processo-seletivo-com-77-vagas-para-a-secretaria-de-saude",
+   "uf": "PA",
+   "uf_nome": "Pará",
+   "vagas": 77,
+   "cadastro_reserva": false,
+   "salario": 1632.12,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-02",
+   "inscricoes_ate": "2026-12-03",
+   "prazo_texto": "02 a03/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "eae43b658c55f921",
@@ -9038,6 +9181,28 @@
    "novo": false
   },
   {
+   "id": "1890febc41532ed8",
+   "orgao": "Prefeitura de Cordeiros",
+   "titulo": "Prefeitura de Cordeiros - BA abre seleção com 22 vagas para agentes de saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiros-ba-abre-selecao-com-22-vagas-para-agentes-de-saude",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 22,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-10",
+   "prazo_texto": "10/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
+  },
+  {
    "id": "16c2b0e7da1c8bbb",
    "orgao": "Prefeitura de Formosa do Rio Preto",
    "titulo": "Prefeitura de Formosa do Rio Preto - BA abre processo seletivo para profissionais da saúde",
@@ -9127,6 +9292,28 @@
    "prazo_texto": "29/11/2026",
    "visto_em": "2026-11-04T21:56:09+00:00",
    "novo": false
+  },
+  {
+   "id": "0dc205159b6a90ec",
+   "orgao": "HRI - Hospital Regional de Itapipoca",
+   "titulo": "ISGH - CE abre processo seletivo para o Hospital Regional de Itapipoca",
+   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-o-hospital-regional-de-itapipoca",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 5616.89,
+   "salario_por_hora": false,
+   "cargos": "Analista de Laboratório",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-04",
+   "prazo_texto": "04/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "6b9b89adfbf53328",
@@ -9531,6 +9718,30 @@
    "prazo_texto": "29/11/2026",
    "visto_em": "2026-11-04T21:56:09+00:00",
    "novo": false
+  },
+  {
+   "id": "c2cdcb468a9e67c2",
+   "orgao": "AEDA - Autarquia Educacional do Araripe",
+   "titulo": "AEDA - PE abre processo seletivo com 51 vagas e salários de até R$ 1.907,40",
+   "url": "https://www.pciconcursos.com.br/noticias/aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 51,
+   "cadastro_reserva": false,
+   "salario": 1907.4,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-11",
+   "prazo_texto": "11/12/2026",
+   "visto_em": "2026-11-30T00:23:25+00:00",
+   "novo": true
   },
   {
    "id": "d2ae9b9924c3cec9",
