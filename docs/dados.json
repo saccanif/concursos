@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-06T00:10:47+00:00",
+ "gerado_em": "2026-12-06T07:42:38+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 442,
- "novos": 46,
- "encerrados": 0,
+ "total": 437,
+ "novos": 29,
+ "encerrados": 5,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -92,7 +92,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9c109bd47abb020b",
@@ -272,9 +272,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-06",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "06 a15/12/2026",
+   "prazo_texto": "15/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": true
   },
@@ -546,7 +546,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0535c45b51e5d91a",
@@ -594,7 +594,7 @@
    "inscricoes_ate": "2026-12-13",
    "prazo_texto": "13/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "33f634674101776f",
@@ -783,7 +783,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6c8f61d1dee00f32",
@@ -1037,7 +1037,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ef1e934818cd95a9",
@@ -1977,7 +1977,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9663185c95a3ebe4",
@@ -2257,7 +2257,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "613c0297c9366960",
@@ -2490,7 +2490,7 @@
    "inscricoes_ate": "2026-12-10",
    "prazo_texto": "10/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3f6a8a5539b15fdc",
@@ -3254,7 +3254,7 @@
    "inscricoes_ate": "2027-03-08",
    "prazo_texto": "04/02 a08/03/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fa813f456681f2a5",
@@ -4738,7 +4738,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "07 a17/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bb09e1d09a8713bd",
@@ -4802,9 +4802,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-06",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-06",
-   "prazo_texto": "06/12/2026 a06/01/2027",
+   "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-02T13:55:12+00:00",
    "novo": false
   },
@@ -5528,7 +5528,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "67a6318523e06465",
@@ -5780,7 +5780,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2104ae13ff60f93a",
@@ -6361,30 +6361,6 @@
    "novo": false
   },
   {
-   "id": "e9ed6fc468059819",
-   "orgao": "CEPON - Centro de Pesquisas Oncológicas",
-   "titulo": "FAHECE - SC anuncia processos seletivos para o CEPON com ganhos de até R$ 5.225,66",
-   "url": "https://www.pciconcursos.com.br/noticias/fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 4,
-   "cadastro_reserva": false,
-   "salario": 5225.66,
-   "salario_por_hora": false,
-   "cargos": "Assistente Administrativo I, Enfermeiro I, Técnico de Enfermagem I",
-   "escolaridade": "Médio / Técnico / Superior",
-   "niveis": [
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-05",
-   "prazo_texto": "05/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
-  },
-  {
    "id": "8f23f135862a1e79",
    "orgao": "CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI",
    "titulo": "CIM-AMFRI - SC abre processo seletivo para profissionais de nível superior",
@@ -6493,7 +6469,7 @@
    "inscricoes_ate": "2026-12-08",
    "prazo_texto": "08/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "09848d16dc9a3e66",
@@ -6537,31 +6513,6 @@
    "inscricoes_ate": "2026-12-22",
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
-  },
-  {
-   "id": "057f8adf852d6905",
-   "orgao": "Hospital e Maternidade Santo Antônio",
-   "titulo": "Hospital e Maternidade Santo Antônio - SC abre processo seletivo com 21 vagas e cadastro de reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 21,
-   "cadastro_reserva": false,
-   "salario": 8492.43,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-05",
-   "prazo_texto": "05/12/2026",
-   "visto_em": "2026-11-24T00:57:44+00:00",
    "novo": false
   },
   {
@@ -7211,31 +7162,6 @@
    "novo": true
   },
   {
-   "id": "a66422ffaca5b9e7",
-   "orgao": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação",
-   "titulo": "Prefeitura de Lebon Régis - SC abre seleções com 85 vagas e salários de até R$ 24,4 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 85,
-   "cadastro_reserva": false,
-   "salario": 24488.28,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-05",
-   "prazo_texto": "05/12/2026",
-   "visto_em": "2026-11-20T21:12:19+00:00",
-   "novo": false
-  },
-  {
    "id": "9a6e66d37a1e1f7c",
    "orgao": "Prefeitura de Macieira",
    "titulo": "Prefeitura de Macieira - SC abre processo seletivo com 15 vagas e salários de até R$ 24.960,42",
@@ -7695,29 +7621,6 @@
    "inscricoes_ate": "2027-01-02",
    "prazo_texto": "02/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
-  },
-  {
-   "id": "a2c11dfcc2c612d6",
-   "orgao": "Prefeitura de Urussanga",
-   "titulo": "Prefeitura de Urussanga - SC abre seleção para cadastro de reserva na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 5685.6,
-   "salario_por_hora": false,
-   "cargos": "Assistente de Sala da Educação Infantil, Auxiliar de Sala, Professor de AEE",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-05",
-   "prazo_texto": "05/12/2026",
-   "visto_em": "2026-11-06T00:21:19+00:00",
    "novo": false
   },
   {
@@ -7791,31 +7694,6 @@
    "inscricoes_ate": "2026-12-16",
    "prazo_texto": "16/12/2026",
    "visto_em": "2026-11-12T20:00:04+00:00",
-   "novo": false
-  },
-  {
-   "id": "34587235371955e5",
-   "orgao": "Prefeitura do Município de Rio Rufino",
-   "titulo": "Prefeitura de Rio Rufino - SC abre seleções para cadastro de reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5339.5,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-05",
-   "prazo_texto": "05/12/2026",
-   "visto_em": "2026-11-07T00:57:29+00:00",
    "novo": false
   },
   {
@@ -9001,7 +8879,7 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "09 a14/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f2f32a9b4a0d193f",
@@ -9284,7 +9162,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "07/12/2026 a15/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1890febc41532ed8",
