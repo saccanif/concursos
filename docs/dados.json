@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-05T18:05:34+00:00",
+ "gerado_em": "2026-12-06T00:10:47+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
  "total": 442,
- "novos": 73,
+ "novos": 46,
  "encerrados": 0,
  "concursos": [
   {
@@ -1789,7 +1789,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b45902075f0fa6a0",
@@ -2396,7 +2396,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "381f63730d98aad4",
@@ -3369,7 +3369,7 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "Prorrogado até07/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4a40517900ecc482",
@@ -3781,7 +3781,7 @@
    "inscricoes_ate": "2027-03-08",
    "prazo_texto": "04/02 a08/03/2027",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4d69fe1cc4d29008",
@@ -3828,7 +3828,7 @@
    "inscricoes_ate": "2026-12-08",
    "prazo_texto": "07 a08/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1caf58ddba5950fb",
@@ -4321,7 +4321,7 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "758643ce7e724b03",
@@ -4501,7 +4501,7 @@
    "inscricoes_ate": "2026-12-13",
    "prazo_texto": "13/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c7dec745ef105d78",
@@ -4525,7 +4525,7 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "07 a09/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "340a3eed957a7950",
@@ -4597,7 +4597,7 @@
    "inscricoes_ate": "2026-12-08",
    "prazo_texto": "08/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d8161c356413a828",
@@ -4647,7 +4647,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "09/12/2026 a14/01/2027",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "eabf586b14f117f0",
@@ -5158,7 +5158,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "09/12/2026 a10/01/2027",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "faec1c93a760715a",
@@ -5825,7 +5825,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f6e0117f0446b264",
@@ -6265,7 +6265,7 @@
    "inscricoes_ate": "2027-01-02",
    "prazo_texto": "02/01/2027",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "77d6491eec7a53e0",
@@ -6515,7 +6515,7 @@
    "inscricoes_ate": "2026-12-22",
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "545fb7e038ab96b1",
@@ -8179,7 +8179,7 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "abe6ed395c0b5d6e",
@@ -8227,7 +8227,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7bdbcf3b321bf670",
@@ -8389,7 +8389,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d01f5a9ba31ef3c9",
@@ -8413,7 +8413,7 @@
    "inscricoes_ate": "2026-12-10",
    "prazo_texto": "10/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0c4cbdcf09f641f3",
@@ -8484,7 +8484,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "305517aa796c5aeb",
@@ -8509,7 +8509,7 @@
    "inscricoes_ate": "2026-12-08",
    "prazo_texto": "08/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b4c7823d58dc1ef3",
@@ -8531,7 +8531,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ed4693084e843bb3",
@@ -8553,7 +8553,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a11b017ddf8346f9",
@@ -8620,7 +8620,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "07 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a9be3c4f356485c2",
@@ -9261,7 +9261,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "09 a11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bfcd0a171f11f6ed",
@@ -9331,7 +9331,7 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "09/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "147b2f0c966d2e40",
@@ -9569,7 +9569,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "01cb05867a42f804",
@@ -10318,7 +10318,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "08 a17/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": true
+   "novo": false
   }
  ]
 }
