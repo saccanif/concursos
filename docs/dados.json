@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-06T23:24:55+00:00",
+ "gerado_em": "2026-12-07T08:25:11+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 437,
+ "total": 419,
  "novos": 0,
- "encerrados": 0,
+ "encerrados": 18,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -47,29 +47,6 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "09/12/2026",
    "visto_em": "2026-11-25T14:29:46+00:00",
-   "novo": false
-  },
-  {
-   "id": "73d3441d74790ff6",
-   "orgao": "Câmara de Carapicuíba",
-   "titulo": "Câmara de Carapicuíba - SP abre concurso público para Oficial de Manutenção e Técnico em Tecnologia da Informação",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-carapicuiba-sp-abre-concurso-publico-para-oficial-de-manutencao-e-tecnico-em-tecnologia-da-informacao",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 5295.09,
-   "salario_por_hora": false,
-   "cargos": "Oficial de Manutenção, Técnico em Tecnologia da Informação",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-12T20:00:04+00:00",
    "novo": false
   },
   {
@@ -642,31 +619,6 @@
    "novo": false
   },
   {
-   "id": "4062d671fe450caa",
-   "orgao": "Prefeitura de Altair",
-   "titulo": "Prefeitura de Altair - SP abre três editais com 41 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 41,
-   "cadastro_reserva": false,
-   "salario": 11000.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
    "id": "51da00f5aa709bbd",
    "orgao": "Prefeitura de Altair",
    "titulo": "Prefeitura de Altair - SP abre concurso público com vagas para agentes de saúde e endemias",
@@ -779,9 +731,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
   },
@@ -1276,30 +1228,6 @@
    "novo": false
   },
   {
-   "id": "2df69325d102c1df",
-   "orgao": "Prefeitura de Itupeva",
-   "titulo": "Prefeitura de Itupeva - SP abre concurso com 72 vagas e salários de até R$ 13 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-72-vagas-e-salarios-de-ate-13-mil",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 72,
-   "cadastro_reserva": false,
-   "salario": 13289.01,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-27",
-   "prazo_texto": "27/12/2026",
-   "visto_em": "2026-11-30T23:26:28+00:00",
-   "novo": false
-  },
-  {
    "id": "0739801aa85899a1",
    "orgao": "Prefeitura de Itupeva",
    "titulo": "Prefeitura de Itupeva - SP abre concurso com 7 vagas e salários de até R$ 5.009,64",
@@ -1642,9 +1570,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "07/12/2026 a04/01/2027",
+   "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -1719,29 +1647,6 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-11-25T14:29:46+00:00",
-   "novo": false
-  },
-  {
-   "id": "03c5c4545fa96157",
-   "orgao": "Prefeitura de Sandovalina",
-   "titulo": "Prefeitura de Sandovalina - SP abre concurso público para técnicos de enfermagem",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sandovalina-sp-abre-concurso-publico-para-tecnicos-de-enfermagem",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 4,
-   "cadastro_reserva": false,
-   "salario": 1365.13,
-   "salario_por_hora": false,
-   "cargos": "Técnico de Enfermagem",
-   "escolaridade": "Médio / Técnico",
-   "niveis": [
-    "Médio",
-    "Técnico"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
   },
   {
@@ -2603,9 +2508,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-05",
-   "prazo_texto": "07/12/2026 a05/01/2027",
+   "prazo_texto": "05/01/2027",
    "visto_em": "2026-10-02T18:28:29+00:00",
    "novo": false
   },
@@ -3394,28 +3299,6 @@
    "novo": false
   },
   {
-   "id": "5efb4001be11772e",
-   "orgao": "Prefeitura de Delfim Moreira",
-   "titulo": "Prefeitura de Delfim Moreira - MG abre seleção para enfermeiro com salário de R$ 3.769,07",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-delfim-moreira-mg-abre-selecao-para-enfermeiro-com-salario-de-3769",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 3769.07,
-   "salario_por_hora": false,
-   "cargos": "Enfermeiro",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-30T23:26:28+00:00",
-   "novo": false
-  },
-  {
    "id": "9db99dd868b14292",
    "orgao": "Prefeitura de Formiga",
    "titulo": "Prefeitura de Formiga - MG abre processo seletivo para cadastro reserva na educação e engenharia",
@@ -3432,35 +3315,10 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
-   "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
-  },
-  {
-   "id": "8da9546a80fa8858",
-   "orgao": "Prefeitura de Inhapim",
-   "titulo": "Prefeitura de Inhapim - MG abre concurso público com salários de até R$ 11.232,59",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-inhapim-mg-abre-concurso-publico-com-salarios-de-ate-11232",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": 301,
-   "cadastro_reserva": false,
-   "salario": 11232.59,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-06T00:21:19+00:00",
+   "inscricoes_ate": "2026-12-11",
+   "prazo_texto": "11/12/2026",
+   "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
   },
   {
@@ -3824,9 +3682,9 @@
    "niveis": [
     "Técnico"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-08",
-   "prazo_texto": "07 a08/12/2026",
+   "prazo_texto": "08/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -3868,9 +3726,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
   },
@@ -4436,51 +4294,6 @@
    "novo": false
   },
   {
-   "id": "ccb7c8c705b4dbcf",
-   "orgao": "IDAF - Instituto de Defesa Agropecuária e Florestal do Espírito Santo",
-   "titulo": "IDAF - ES abre concurso público com salários de até R$ 8.477,66",
-   "url": "https://www.pciconcursos.com.br/noticias/idaf-es-abre-concurso-publico-com-salarios-de-ate-8477",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": 14,
-   "cadastro_reserva": false,
-   "salario": 8477.66,
-   "salario_por_hora": false,
-   "cargos": "Técnico de Fiscalização e Desenvolvimento Agropecuário, Fiscal Estadual Agropecuário",
-   "escolaridade": "Técnico / Superior",
-   "niveis": [
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-10-28T18:53:38+00:00",
-   "novo": false
-  },
-  {
-   "id": "7215fc3ec339ed2e",
-   "orgao": "Irmandade da Santa Casa de Misericórdia de Vitória",
-   "titulo": "Santa Casa de Misericórdia de Vitória - ES abre vaga para rádio operador no SAMU 192",
-   "url": "https://www.pciconcursos.com.br/noticias/santa-casa-de-misericordia-de-vitoria-es-abre-vaga-para-radio-operador-no-samu-192",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 2221.48,
-   "salario_por_hora": false,
-   "cargos": "Rádio Operador",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-24T21:18:28+00:00",
-   "novo": false
-  },
-  {
    "id": "05945a3544c6aec8",
    "orgao": "Irmandade da Santa Casa de Misericórdia de Vitória",
    "titulo": "Santa Casa de Vitória - ES abre seleção para cadastro reserva no SAMU 192",
@@ -4521,9 +4334,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-09",
-   "prazo_texto": "07 a09/12/2026",
+   "prazo_texto": "09/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -4734,9 +4547,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-17",
-   "prazo_texto": "07 a17/12/2026",
+   "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
   },
@@ -4990,9 +4803,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
   },
@@ -5292,9 +5105,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
-   "prazo_texto": "07/12/2026 a07/01/2027",
+   "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -5664,9 +5477,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-29",
-   "prazo_texto": "07 a29/12/2026",
+   "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -5715,30 +5528,6 @@
    "novo": false
   },
   {
-   "id": "46e23d2a9ef26e2e",
-   "orgao": "Prefeitura de Feliz",
-   "titulo": "Prefeitura de Feliz - RS abre processo seletivo para diversos cargos",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-feliz-rs-abre-processo-seletivo-para-diversos-cargos",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 3126.59,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-16T20:31:33+00:00",
-   "novo": false
-  },
-  {
    "id": "b3cdf0c8e173f109",
    "orgao": "Prefeitura de Flores da Cunha",
    "titulo": "Prefeitura de Flores da Cunha - RS abre seleção para médico ginecologista com salário de R$ 10.063,14",
@@ -5776,9 +5565,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
   },
@@ -5798,9 +5587,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-23",
-   "prazo_texto": "07 a23/12/2026",
+   "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -5821,9 +5610,9 @@
     "Fundamental",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -6286,9 +6075,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "07 a10/12/2026",
+   "prazo_texto": "10/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -6402,51 +6191,6 @@
    "inscricoes_ate": "2026-12-07",
    "prazo_texto": "07/12/2026",
    "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
-   "id": "6c4bd53f82bd1889",
-   "orgao": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
-   "titulo": "FAHECE - SC abre seleção para auxiliar de higienização no SAMU em Chapecó",
-   "url": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-selecao-para-auxiliar-de-higienizacao-no-samu-em-chapeco",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 2222.63,
-   "salario_por_hora": false,
-   "cargos": "Auxiliar de Higienização",
-   "escolaridade": "Fundamental",
-   "niveis": [
-    "Fundamental"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
-  },
-  {
-   "id": "a56026c682066bed",
-   "orgao": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
-   "titulo": "FAHECE - SC abre processos seletivos para atuação no SAMU em três municípios",
-   "url": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processos-seletivos-para-atuacao-no-samu-em-tres-municipios",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 10025.92,
-   "salario_por_hora": false,
-   "cargos": "Coordenador(a) de TI III, Auxiliar de Higienização",
-   "escolaridade": "Fundamental / Superior",
-   "niveis": [
-    "Fundamental",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
   },
   {
@@ -6634,55 +6378,6 @@
    "novo": false
   },
   {
-   "id": "7c9521122d7f9d2a",
-   "orgao": "Prefeitura de Araranguá",
-   "titulo": "Prefeitura de Araranguá - SC abre processos seletivos para diferentes áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 11219.13,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-16T20:31:33+00:00",
-   "novo": false
-  },
-  {
-   "id": "5cb8639f770b9d4e",
-   "orgao": "Prefeitura de Arroio Trinta",
-   "titulo": "Prefeitura de Arroio Trinta - SC abre processos seletivos com salários de até R$ 7.221,38",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 7221.38,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "niveis": [
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
    "id": "e713eed177bed234",
    "orgao": "Prefeitura de Arvoredo",
    "titulo": "Prefeitura de Arvoredo - SC abre processo seletivo para cadastro de reserva em diversas áreas",
@@ -6824,30 +6519,6 @@
    "novo": false
   },
   {
-   "id": "01391baa2e0376cb",
-   "orgao": "Prefeitura de Brusque",
-   "titulo": "Prefeitura de Brusque - SC abre seleção com 20 vagas e cadastro reserva na Educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 20,
-   "cadastro_reserva": false,
-   "salario": 5780.1,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-22T21:51:36+00:00",
-   "novo": false
-  },
-  {
    "id": "b3e0c817f184f6be",
    "orgao": "Prefeitura de Canelinha",
    "titulo": "Prefeitura de Canelinha - SC abre novo concurso público para diversos cargos",
@@ -6914,9 +6585,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
-   "prazo_texto": "07/12/2026 a07/01/2027",
+   "prazo_texto": "07/01/2027",
    "visto_em": "2026-11-25T23:39:55+00:00",
    "novo": false
   },
@@ -7133,9 +6804,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "07/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -7155,9 +6826,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-09",
-   "prazo_texto": "07 a09/12/2026",
+   "prazo_texto": "09/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -7456,30 +7127,6 @@
    "novo": false
   },
   {
-   "id": "7674968329217681",
-   "orgao": "Prefeitura de São Joaquim",
-   "titulo": "Prefeitura de São Joaquim - SC abre seleção para cadastro reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5130.63,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-22T21:51:36+00:00",
-   "novo": false
-  },
-  {
    "id": "fa03535ae3cc5d7d",
    "orgao": "Prefeitura de São Miguel do Oeste",
    "titulo": "Prefeitura de São Miguel do Oeste - SC abre seleção para cadastro de reserva em diversas áreas",
@@ -7525,30 +7172,6 @@
    "inscricoes_ate": "2026-12-09",
    "prazo_texto": "09/12/2026",
    "visto_em": "2026-11-25T04:16:26+00:00",
-   "novo": false
-  },
-  {
-   "id": "652ee1f845fb46f8",
-   "orgao": "Prefeitura de Schroeder",
-   "titulo": "Prefeitura de Schroeder - SC abre seleção para a Secretaria Municipal de Educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-selecao-para-a-secretaria-municipal-de-educacao",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 16,
-   "cadastro_reserva": false,
-   "salario": 5643.69,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-13T22:41:36+00:00",
    "novo": false
   },
   {
@@ -7646,30 +7269,6 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
-   "novo": false
-  },
-  {
-   "id": "71e1cd3ef6239e1b",
-   "orgao": "Prefeitura de Vidal Ramos",
-   "titulo": "Prefeitura de Vidal Ramos - SC abre processo seletivo para cadastro de reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vidal-ramos-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 4302.78,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-16T20:31:33+00:00",
    "novo": false
   },
   {
@@ -8101,9 +7700,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -8263,9 +7862,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -8312,9 +7911,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
-   "prazo_texto": "07/12/2026 a07/01/2027",
+   "prazo_texto": "07/01/2027",
    "visto_em": "2026-11-03T23:28:00+00:00",
    "novo": false
   },
@@ -8358,9 +7957,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -8494,9 +8093,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-11",
-   "prazo_texto": "07 a11/12/2026",
+   "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
@@ -8804,9 +8403,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-09",
-   "prazo_texto": "07 a09/12/2026",
+   "prazo_texto": "09/12/2026",
    "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
   },
@@ -8827,9 +8426,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-17",
-   "prazo_texto": "07 a17/12/2026",
+   "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-02T13:55:12+00:00",
    "novo": false
   },
@@ -9158,9 +8757,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-15",
-   "prazo_texto": "07/12/2026 a15/01/2027",
+   "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
   },
@@ -9745,9 +9344,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-07",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
-   "prazo_texto": "07/12/2026 a07/01/2027",
+   "prazo_texto": "07/01/2027",
    "visto_em": "2026-11-24T00:57:44+00:00",
    "novo": false
   },
@@ -9894,31 +9493,6 @@
    "inscricoes_ate": "2026-12-10",
    "prazo_texto": "Reaberto até10/12/2026",
    "visto_em": "2026-12-02T13:55:12+00:00",
-   "novo": false
-  },
-  {
-   "id": "7e72de4e69e9fbab",
-   "orgao": "Prefeitura de Araripina",
-   "titulo": "Prefeitura de Araripina - PE abre 1.099 vagas em processos seletivos",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
-   "uf": "PE",
-   "uf_nome": "Pernambuco",
-   "vagas": 1099,
-   "cadastro_reserva": false,
-   "salario": 16100.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-06",
-   "prazo_texto": "06/12/2026",
-   "visto_em": "2026-11-21T18:01:22+00:00",
    "novo": false
   },
   {
