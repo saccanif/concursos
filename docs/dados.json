@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-10T09:44:38+00:00",
+ "gerado_em": "2026-12-11T03:34:25+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 459,
- "novos": 61,
- "encerrados": 50,
+ "total": 464,
+ "novos": 91,
+ "encerrados": 36,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -98,6 +98,29 @@
    "novo": false
   },
   {
+   "id": "0a622c3040c97fd0",
+   "orgao": "CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista",
+   "titulo": "CIRSOP - SP abre concurso público com salários de até R$ 9.000,000",
+   "url": "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 9000.0,
+   "salario_por_hora": false,
+   "cargos": "Assistente Administrativo, Assistente Técnico",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "14/12/2026 a14/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "44ffa60d005b9612",
    "orgao": "CIS - Companhia Ituana de Saneamento",
    "titulo": "CIS Itu - SP abre concurso público com salários de até R$ 7.553,69",
@@ -167,6 +190,28 @@
    "novo": false
   },
   {
+   "id": "2fba19c9279aac8d",
+   "orgao": "FCAT - Faculdade de Ciências Agrárias e Tecnológicas da Universidade Estadual Paulista",
+   "titulo": "Unesp Dracena - SP abre concurso público com salário de R$ 6.537,74 para nível médio",
+   "url": "https://www.pciconcursos.com.br/noticias/unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6537.74,
+   "salario_por_hora": false,
+   "cargos": "Assistente Administrativo II",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-16",
+   "inscricoes_ate": "2027-01-26",
+   "prazo_texto": "16/12/2026 a26/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "2aa2aaebf51b2ffa",
    "orgao": "FCM - Faculdade de Ciências Médicas",
    "titulo": "Funcamp - SP abre processo seletivo para Médico da Família e Comunidade na FCM Unicamp",
@@ -189,26 +234,72 @@
    "novo": false
   },
   {
-   "id": "7faf6d29079ab523",
-   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
-   "titulo": "Funcamp - SP abre processo seletivo para cargo de Analista em Gestão de Concursos Júnior",
-   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-cargo-de-analista-em-gestao-de-concursos-junior",
+   "id": "4d2d2ee327b8f9f2",
+   "orgao": "FOP - Faculdade de Odontologia de Piracicaba e HES - Hospital Estadual Sumaré",
+   "titulo": "Funcamp - SP abre processos seletivos para Técnico em Saúde Bucal e Auxiliar de Arquivo Médico Hospitalar",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processos-seletivos-para-tecnico-em-saude-bucal-e-auxiliar-de-arquivo-medico-hospitalar",
    "uf": "SP",
    "uf_nome": "São Paulo",
-   "vagas": 1,
+   "vagas": 2,
    "cadastro_reserva": false,
-   "salario": 4298.27,
+   "salario": 2130.61,
    "salario_por_hora": false,
-   "cargos": "Analista em Gestão de Concursos Júnior",
+   "cargos": "Técnico em Saúde Bucal, Auxiliar de Arquivo Médico Hospitalar",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "67ec2da3f8218cd5",
+   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
+   "titulo": "Funcamp - SP abre processos seletivos para Analista Fiscal e Contábil com salários de R$ 4.659,28",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processos-seletivos-para-analista-fiscal-e-contabil-com-salarios-de-4659",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 4659.28,
+   "salario_por_hora": false,
+   "cargos": "Analista Fiscal Júnior, Analista Contábil Júnior",
    "escolaridade": "Superior",
    "niveis": [
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-24T21:18:28+00:00",
-   "novo": false
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "18/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "5d9c7d947eb0b44e",
+   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
+   "titulo": "Funcamp - SP abre seleções para os cargos de técnico de enfermagem e assistente administrativo",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-selecoes-para-os-cargos-de-tecnico-de-enfermagem-e-assistente-administrativo",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3588.07,
+   "salario_por_hora": false,
+   "cargos": "Técnico de Enfermagem, Assistente Administrativo",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "2a98784abc83d1e2",
@@ -255,6 +346,28 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
+  },
+  {
+   "id": "e9887f54a550266a",
+   "orgao": "ICT - Instituto de Ciência e Tecnologia da Unesp",
+   "titulo": "ICT Unesp São José dos Campos - SP abre concurso público para técnico em radiologia",
+   "url": "https://www.pciconcursos.com.br/noticias/ict-unesp-sao-jose-dos-campos-sp-abre-concurso-publico-para-tecnico-em-radiologia",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3268.92,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Radiologia",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-16",
+   "inscricoes_ate": "2027-01-26",
+   "prazo_texto": "16/12/2026 a26/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "4d57ba593929ff63",
@@ -325,30 +438,6 @@
    "novo": false
   },
   {
-   "id": "9242f9df8fb1756f",
-   "orgao": "Irmandade da Santa Casa de Misericórdia e Maternidade de Dracena",
-   "titulo": "Santa Casa de Dracena - SP abre processo seletivo com salários de até R$ 5.231,08",
-   "url": "https://www.pciconcursos.com.br/noticias/santa-casa-de-dracena-sp-abre-processo-seletivo-com-salarios-de-ate-5231",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 15,
-   "cadastro_reserva": false,
-   "salario": 5231.08,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "niveis": [
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-19T21:39:15+00:00",
-   "novo": false
-  },
-  {
    "id": "55dabe21d5533cf4",
    "orgao": "Prefeitura da Estância Turística de Apiaí",
    "titulo": "Prefeitura de Apiaí - SP abre processo seletivo com 105 vagas para níveis médio",
@@ -390,28 +479,6 @@
    "inscricoes_ate": "2027-01-01",
    "prazo_texto": "01/01/2027",
    "visto_em": "2026-11-09T18:52:34+00:00",
-   "novo": false
-  },
-  {
-   "id": "ff6eae6aa5751aa5",
-   "orgao": "Prefeitura da Estância Turística de Eldorado",
-   "titulo": "Prefeitura de Eldorado - SP abre concurso com salário de R$ 15.844,24 para pediatra",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-eldorado-sp-abre-concurso-com-salario-de-15844-para-pediatra",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 15844.24,
-   "salario_por_hora": false,
-   "cargos": "Médico",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
   },
   {
@@ -504,29 +571,6 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
-   "id": "7c69eca0662d4283",
-   "orgao": "Prefeitura de Alambari",
-   "titulo": "Prefeitura de Alambari - SP abre processo seletivo para cadastro de reserva na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alambari-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 4306.4,
-   "salario_por_hora": false,
-   "cargos": "Monitor de Transporte Escolar, Professor I",
-   "escolaridade": "Fundamental / Superior",
-   "niveis": [
-    "Fundamental",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-24T11:01:24+00:00",
    "novo": false
   },
   {
@@ -763,28 +807,6 @@
    "novo": false
   },
   {
-   "id": "aea0e1e69518f949",
-   "orgao": "Prefeitura de Cosmópolis",
-   "titulo": "Prefeitura de Cosmópolis - SP abre concurso público para profissionais da educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cosmopolis-sp-abre-concurso-publico-para-profissionais-da-educacao",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 1,
-   "cadastro_reserva": true,
-   "salario": 37.05,
-   "salario_por_hora": true,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-04T15:29:12+00:00",
-   "novo": false
-  },
-  {
    "id": "13518e7b2e8678b8",
    "orgao": "Prefeitura de Cruzeiro",
    "titulo": "Prefeitura de Cruzeiro - SP abre seleção para professores e técnicos escolares",
@@ -872,9 +894,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-11",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
-   "prazo_texto": "11/12/2026 a07/01/2027",
+   "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
@@ -1023,29 +1045,6 @@
    "novo": false
   },
   {
-   "id": "25e5e444d4b2749c",
-   "orgao": "Prefeitura de Igaraçu do Tietê",
-   "titulo": "Prefeitura de Igaraçu do Tietê - SP abre concurso com 10 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-igaracu-do-tiete-sp-abre-concurso-com-10-vagas-e-cadastro-reserva",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 10,
-   "cadastro_reserva": false,
-   "salario": 2067.33,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-30T23:26:28+00:00",
-   "novo": false
-  },
-  {
    "id": "efe51d16e334b57f",
    "orgao": "Prefeitura de Inúbia Paulista",
    "titulo": "Prefeitura de Inúbia Paulista - SP abre concurso público e processo seletivo para diversos cargos",
@@ -1069,6 +1068,30 @@
    "prazo_texto": "16/12/2026",
    "visto_em": "2026-11-12T20:00:04+00:00",
    "novo": false
+  },
+  {
+   "id": "fc24c5b77cc90856",
+   "orgao": "Prefeitura de Irapuã",
+   "titulo": "Prefeitura de Irapuã - SP abre processo seletivo com vagas para diversas áreas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2299.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "14/12/2026 a03/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "a21276c0f17705c9",
@@ -1184,29 +1207,6 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
-   "novo": false
-  },
-  {
-   "id": "1e922b90176fd3e7",
-   "orgao": "Prefeitura de Lutécia",
-   "titulo": "Prefeitura de Lutécia - SP abre concurso e processo seletivo para cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lutecia-sp-abre-concurso-e-processo-seletivo-para-cadastro-reserva",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 15538.96,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-24T00:57:44+00:00",
    "novo": false
   },
   {
@@ -1511,8 +1511,8 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
+   "inscricoes_ate": "2026-12-14",
+   "prazo_texto": "Prorrogado até14/12/2026",
    "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
   },
@@ -1582,28 +1582,6 @@
    "inscricoes_ate": "2026-12-13",
    "prazo_texto": "13/12/2026",
    "visto_em": "2026-11-27T19:59:54+00:00",
-   "novo": false
-  },
-  {
-   "id": "4ab1c03d3e786611",
-   "orgao": "Prefeitura de Taiaçu",
-   "titulo": "Prefeitura de Taiaçu - SP abre processo seletivo para professores e psicopedagogo",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiacu-sp-abre-processo-seletivo-para-professores-e-psicopedagogo",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5130.63,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-25T23:39:55+00:00",
    "novo": false
   },
   {
@@ -1842,29 +1820,6 @@
    "novo": false
   },
   {
-   "id": "4d6d7014bc5d9d7e",
-   "orgao": "Prefeitura do Município de Osasco",
-   "titulo": "Prefeitura de Osasco - SP abre seleção com salários de até R$ 6.781,42",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osasco-sp-abre-selecao-com-salarios-de-ate-6781",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 23,
-   "cadastro_reserva": false,
-   "salario": 6781.42,
-   "salario_por_hora": false,
-   "cargos": "Auxiliar em Saúde Bucal, Cirurgião Dentista",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-06T20:55:42+00:00",
-   "novo": false
-  },
-  {
    "id": "62855b86fdaeea03",
    "orgao": "Prefeitura do Município de Osasco",
    "titulo": "Prefeitura de Osasco - SP abre concurso com 107 vagas e salários de até R$ 8.856,70",
@@ -1980,6 +1935,28 @@
    "novo": false
   },
   {
+   "id": "c56ede47ac7d6e50",
+   "orgao": "Unesp - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
+   "titulo": "Unesp - SP abre concurso público para o cargo de assistente administrativo II na Faculdade de Ciências",
+   "url": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-publico-para-o-cargo-de-assistente-administrativo-ii-na-faculdade-de-ciencias",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6537.74,
+   "salario_por_hora": false,
+   "cargos": "Assistente Administrativo II",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-16",
+   "inscricoes_ate": "2027-01-26",
+   "prazo_texto": "16/12/2026 a26/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "613c0297c9366960",
    "orgao": "UNITAU - Universidade de Taubaté",
    "titulo": "UNITAU - SP abre concursos públicos com vagas em Taubaté e Caraguatatuba",
@@ -2027,6 +2004,30 @@
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
+  },
+  {
+   "id": "779acefb4c4f1b02",
+   "orgao": "USCS - Universidade Municipal de São Caetano do Sul",
+   "titulo": "USCS - SP abre concurso público para cadastro reserva em diversas áreas de atuação",
+   "url": "https://www.pciconcursos.com.br/noticias/uscs-sp-abre-concurso-publico-para-cadastro-reserva-em-diversas-areas-de-atuacao",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 5899.02,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-11",
+   "prazo_texto": "11/01 a11/02/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "e5ddfa83a8e7b224",
@@ -2231,30 +2232,6 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "53474451d5752b9e",
-   "orgao": "SME - Secretaria Municipal de Educação de Duque de Caxias",
-   "titulo": "Prefeitura de Duque de Caxias - RJ abre 1.350 vagas na Secretaria de Educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-duque-de-caxias-rj-abre-1350-vagas-na-secretaria-de-educacao",
-   "uf": "RJ",
-   "uf_nome": "Rio de Janeiro",
-   "vagas": 1350,
-   "cadastro_reserva": false,
-   "salario": 3463.16,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "niveis": [
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
   },
   {
@@ -2721,6 +2698,30 @@
    "novo": false
   },
   {
+   "id": "fb5278a9998c0879",
+   "orgao": "Câmara de Senhora de Oliveira",
+   "titulo": "Câmara de Senhora de Oliveira - MG abre concurso para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-senhora-de-oliveira-mg-abre-concurso-para-diversos-cargos",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 3500.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "979def87385efacf",
    "orgao": "Câmara de Serranos",
    "titulo": "Câmara de Serranos - MG abre concurso público para níveis médio e superior",
@@ -2790,6 +2791,116 @@
    "novo": false
   },
   {
+   "id": "2b7187bb2c2fb3df",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre 31 vagas para médicos com salários de até R$ 13.212,64",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 31,
+   "cadastro_reserva": false,
+   "salario": 13212.64,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "6d096cf3d50993ea",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre seleção para enfermeiro especialista com salário de R$ 6.145,38",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-enfermeiro-especialista-com-salario-de-6145",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6145.38,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro Especialista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "107696e05675758e",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre seleção com sete vagas e cadastro reserva em Sabará",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-com-sete-vagas-e-cadastro-reserva-em-sabara",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 6721.65,
+   "salario_por_hora": false,
+   "cargos": "Médico, Fisioterapeuta",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "14 a18/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "e6495d381e5e4641",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre seleção para médicos com salários de R$ 7.040,85",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 7040.85,
+   "salario_por_hora": false,
+   "cargos": "Médico Auditor",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "3ea2529c40ee2c25",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre processo seletivo para profissionais de nível superior em Bambuí",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processo-seletivo-para-profissionais-de-nivel-superior-em-bambui",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 7040.85,
+   "salario_por_hora": false,
+   "cargos": "Médico, Assistente Social",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-15",
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "15 a21/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "c0a705471df6575b",
    "orgao": "FPMZB - Fundação de Parques Municipais e Zoobotânica",
    "titulo": "FPMZB - MG abre processo seletivo para médicos veterinários com salário de R$ 6.091,63",
@@ -2812,27 +2923,26 @@
    "novo": false
   },
   {
-   "id": "8296c93db173af9c",
+   "id": "7333a4cabaa9f17f",
    "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
-   "titulo": "Hospital Metropolitano Odilon Behrens - MG anuncia processo seletivo para Técnico em Radiologia com salário de R$ 1.956,29",
-   "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-anuncia-processo-seletivo-para-tecnico-em-radiologia-com-salario-de-1956",
+   "titulo": "Hospital Metropolitano Odilon Behrens - MG abre seleção para médicos com salários de até R$ 18.067,43",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
    "uf": "MG",
    "uf_nome": "Minas Gerais",
    "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 1956.29,
+   "cadastro_reserva": true,
+   "salario": 18067.43,
    "salario_por_hora": false,
-   "cargos": "Técnico em Radiologia",
-   "escolaridade": "Técnico / Superior",
+   "cargos": "Médico",
+   "escolaridade": "Superior",
    "niveis": [
-    "Técnico",
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "5c2eec3b590c1435",
@@ -2881,28 +2991,6 @@
    "prazo_texto": "11/01 a11/02/2027",
    "visto_em": "2026-11-06T15:07:18+00:00",
    "novo": false
-  },
-  {
-   "id": "28e0fb223f5b04f1",
-   "orgao": "Prefeitura de Alpinópolis",
-   "titulo": "Prefeitura de Alpinópolis - MG abre processo seletivo para Farmacêutico com salário de R$ 4.924,94",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alpinopolis-mg-abre-processo-seletivo-para-farmaceutico-com-salario-de-4924",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 4924.94,
-   "salario_por_hora": false,
-   "cargos": "Farmacêutico",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
   },
   {
    "id": "67fd86001b1de939",
@@ -3182,6 +3270,29 @@
    "novo": false
   },
   {
+   "id": "3263ac30e27b6d26",
+   "orgao": "Prefeitura de Curvelo",
+   "titulo": "Prefeitura de Curvelo - MG abre vagas para Secretaria de Educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelo-mg-abre-vagas-para-secretaria-de-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 5852.32,
+   "salario_por_hora": false,
+   "cargos": "Neuropsicopedagogo, Tradutor Intérprete de Libras",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-16",
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "16 a21/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "ba0255d2fea0af7d",
    "orgao": "Prefeitura de Extrema",
    "titulo": "Prefeitura de Extrema - MG abre concurso público com 474 vagas e salários de até R$ 32 mil",
@@ -3228,6 +3339,28 @@
    "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
+  },
+  {
+   "id": "d0af4c6ce06e1a97",
+   "orgao": "Prefeitura de Guaxupé",
+   "titulo": "Prefeitura de Guaxupé - MG abre processo seletivo para Médico do Trabalho",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaxupe-mg-abre-processo-seletivo-para-medico-do-trabalho",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 68.88,
+   "salario_por_hora": true,
+   "cargos": "Médico I",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "14 a18/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "74994c7a586838c1",
@@ -3572,28 +3705,6 @@
    "novo": false
   },
   {
-   "id": "caba6acfc4b50b70",
-   "orgao": "Prefeitura de Monte Belo",
-   "titulo": "Prefeitura de Monte Belo - MG abre processo seletivo para cadastro reserva no setor administrativo",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-belo-mg-abre-processo-seletivo-para-cadastro-reserva-no-setor-administrativo",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 2228.98,
-   "salario_por_hora": false,
-   "cargos": "Agente Administrativo",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-01T16:12:11+00:00",
-   "novo": false
-  },
-  {
    "id": "68268781c6e8e97d",
    "orgao": "Prefeitura de Monte Sião",
    "titulo": "Prefeitura de Monte Sião - MG abre processo seletivo para formação de cadastro reserva na saúde",
@@ -3636,6 +3747,30 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-09-23T06:28:27+00:00",
    "novo": false
+  },
+  {
+   "id": "5cda3177d492d038",
+   "orgao": "Prefeitura de Nova Resende",
+   "titulo": "Prefeitura de Nova Resende - MG abre seleção com 42 vagas e salários de até R$ 3.847,96",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-resende-mg-abre-selecao-com-42-vagas-e-salarios-de-ate-3847",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 42,
+   "cadastro_reserva": false,
+   "salario": 3847.96,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "2ae50becdea073be",
@@ -3992,6 +4127,28 @@
    "novo": false
   },
   {
+   "id": "68aef36ea9057d31",
+   "orgao": "Prefeitura de São José da Lapa",
+   "titulo": "Prefeitura de São José da Lapa - MG abre seleção para enfermeiro responsável técnico",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-lapa-mg-abre-selecao-para-enfermeiro-responsavel-tecnico",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6194.46,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro Responsável Técnico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2026-12-16",
+   "prazo_texto": "14 a16/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "db678a6373d20c3b",
    "orgao": "Prefeitura de São José do Divino",
    "titulo": "Prefeitura de São José do Divino - MG abre concurso público para diversos cargos",
@@ -4064,6 +4221,28 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
    "novo": false
+  },
+  {
+   "id": "b701a789e8641522",
+   "orgao": "Prefeitura de São Pedro da União",
+   "titulo": "Prefeitura de São Pedro da União - MG abre seleções para agentes de saúde e endemias",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-da-uniao-mg-abre-selecoes-para-agentes-de-saude-e-endemias",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente de Combate a Endemias, Agente Comunitário de Saúde",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "f58b7150eb11dece",
@@ -4249,6 +4428,29 @@
    "novo": false
   },
   {
+   "id": "fa4ec584639c30ce",
+   "orgao": "Secretaria Municipal de Educação de Eugenópolis",
+   "titulo": "Secretaria Municipal de Educação de Eugenópolis - MG abre seleção para profissionais de ensino",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-eugenopolis-mg-abre-selecao-para-profissionais-de-ensino",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-14",
+   "prazo_texto": "14/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "e6f2a60184f697ec",
    "orgao": "Secretaria Municipal de Educação de Matutina",
    "titulo": "Prefeitura de Matutina - MG abre processo seletivo para profissionais da educação e saúde",
@@ -4288,35 +4490,10 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-11",
-   "inscricoes_ate": "2026-12-14",
-   "prazo_texto": "11 a14/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "f9818f80b65a781c",
-   "orgao": "Secretaria Municipal de Educação de Sete Lagoas",
-   "titulo": "Secretaria Municipal de Educação de Sete Lagoas - MG abre seleção para profissionais de todos os níveis de escolaridade",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-sete-lagoas-mg-abre-selecao-para-profissionais-de-todos-os-niveis-de-escolaridade",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": null,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-07T22:57:25+00:00",
+   "inscricoes_ate": "2026-12-14",
+   "prazo_texto": "14/12/2026",
+   "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
   {
@@ -4362,29 +4539,6 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": false
-  },
-  {
-   "id": "758643ce7e724b03",
-   "orgao": "Semusa - Secretaria Municipal de Saúde de Divinópolis",
-   "titulo": "Prefeitura de Divinópolis - MG abre seleção para Técnico de Enfermagem",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinopolis-mg-abre-selecao-para-tecnico-de-enfermagem",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 2115.05,
-   "salario_por_hora": false,
-   "cargos": "Técnico de Enfermagem",
-   "escolaridade": "Médio / Técnico",
-   "niveis": [
-    "Médio",
-    "Técnico"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
   },
   {
@@ -4592,7 +4746,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "490748cb5bb540bf",
@@ -4640,30 +4794,6 @@
    "novo": false
   },
   {
-   "id": "b77c4ce030c7d446",
-   "orgao": "Prefeitura de Marataízes",
-   "titulo": "Prefeitura de Marataízes - ES abre seleção com 57 vagas e salários de até R$ 4,2 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-57-vagas-e-salarios-de-ate-4-2-mil",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": 57,
-   "cadastro_reserva": false,
-   "salario": 4285.18,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
    "id": "77157a9c6af479a1",
    "orgao": "Prefeitura de Mucurici",
    "titulo": "Prefeitura de Mucurici - ES abre processo seletivo com 45 vagas na educação",
@@ -4684,7 +4814,7 @@
    "inscricoes_ate": "2026-12-11",
    "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c2b413b12e0ca5d0",
@@ -4710,29 +4840,6 @@
    "prazo_texto": "Reaberto até21/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": true
-  },
-  {
-   "id": "f318436dcb22484e",
-   "orgao": "Prefeitura de Piúma",
-   "titulo": "Prefeitura de Piúma - ES abre seleção com 24 vagas para guarda-vidas e coordenador",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piuma-es-abre-selecao-com-24-vagas-para-guarda-vidas-e-coordenador",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": 24,
-   "cadastro_reserva": false,
-   "salario": 2261.01,
-   "salario_por_hora": false,
-   "cargos": "Guarda-vidas, Coordenador de Guarda-vidas",
-   "escolaridade": "Fundamental / Médio",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
   },
   {
    "id": "9eef0bc355732d8b",
@@ -4783,6 +4890,29 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-11-10T23:27:25+00:00",
    "novo": false
+  },
+  {
+   "id": "6ffada1f2f46ad5d",
+   "orgao": "Prefeitura de Sooretama",
+   "titulo": "Prefeitura de Sooretama - ES abre seleções para profissionais da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-selecoes-para-profissionais-da-educacao",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-17",
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "17 a22/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "d02acb5988de4466",
@@ -4850,7 +4980,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5feb5570ea2b6310",
@@ -4872,6 +5002,30 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
+   "novo": false
+  },
+  {
+   "id": "4bbf594f096b2d1a",
+   "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de João Neiva",
+   "titulo": "SAAE de João Neiva - ES abre processo seletivo com 11 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 2296.12,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "21/12/2026 a08/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": true
   },
   {
@@ -4894,7 +5048,7 @@
    "inscricoes_ate": "2026-12-15",
    "prazo_texto": "14 a15/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "21247940d82f43ba",
@@ -4916,28 +5070,6 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
-   "novo": false
-  },
-  {
-   "id": "55f734cc6197ab11",
-   "orgao": "Semed - Secretaria Municipal de Educação de Fundão",
-   "titulo": "Semed de Fundão - ES abre processo seletivo para profissionais da educação",
-   "url": "https://www.pciconcursos.com.br/noticias/semed-de-fundao-es-abre-processo-seletivo-para-profissionais-da-educacao",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5503.94,
-   "salario_por_hora": false,
-   "cargos": "Técnico-Pedagógico MaTP, Professor MaPA, Professor MaPB",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
   {
@@ -5101,6 +5233,30 @@
    "novo": false
   },
   {
+   "id": "735ba4499e5248f0",
+   "orgao": "FEAS - Fundação Estatal de Atenção à Saúde",
+   "titulo": "Feas de Curitiba - PR abre dois processos seletivos com 31 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/feas-de-curitiba-pr-abre-dois-processos-seletivos-com-31-vagas-e-cadastro-reserva",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 31,
+   "cadastro_reserva": false,
+   "salario": 11788.93,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "dba572d6716f94d1",
    "orgao": "Prefeitura de Abatiá",
    "titulo": "Prefeitura de Abatiá - PR abre seleção com 9 vagas e salários de até R$ 4.689,33",
@@ -5187,9 +5343,9 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-11",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-05",
-   "prazo_texto": "11/12/2026 a05/01/2027",
+   "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
@@ -5217,6 +5373,30 @@
    "prazo_texto": "11/12/2026",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
+  },
+  {
+   "id": "30efb13e15ff1f5a",
+   "orgao": "Prefeitura de Itambaracá",
+   "titulo": "Prefeitura de Itambaracá - PR abre seleção com salários de até R$ 6.800,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itambaraca-pr-abre-selecao-com-salarios-de-ate-6800",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 6800.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-11",
+   "prazo_texto": "Reaberto até11/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "948e05536ae88e78",
@@ -5332,6 +5512,29 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-25T14:29:46+00:00",
    "novo": false
+  },
+  {
+   "id": "48855b10970d44bc",
+   "orgao": "Prefeitura de São João do Caiuá",
+   "titulo": "Prefeitura de São João do Caiuá - PR abre processo seletivo com 12 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-caiua-pr-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 12,
+   "cadastro_reserva": false,
+   "salario": 4154.08,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-20",
+   "prazo_texto": "20/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "b6667fecd5aef4fc",
@@ -5591,29 +5794,6 @@
    "novo": false
   },
   {
-   "id": "24586f3ba883742e",
-   "orgao": "FURG - Universidade Federal do Rio Grande",
-   "titulo": "FURG - RS abre concurso público para cargos de níveis técnico e superior em Rio Grande",
-   "url": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": 5,
-   "cadastro_reserva": false,
-   "salario": 5215.39,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Técnico / Superior",
-   "niveis": [
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": "2026-12-14",
-   "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "14/12/2026 a04/01/2027",
-   "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
    "id": "b35607398ef704c5",
    "orgao": "IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha",
    "titulo": "IFFar - RS abre concurso público para cargos de níveis médio e superior",
@@ -5772,6 +5952,50 @@
    "novo": true
   },
   {
+   "id": "8ec7291413a98d6b",
+   "orgao": "Prefeitura de Arroio do Tigre",
+   "titulo": "Prefeitura de Arroio do Tigre - RS abre seleção para Técnico em Segurança do Trabalho",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-tigre-rs-abre-selecao-para-tecnico-em-seguranca-do-trabalho",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2667.0,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Segurança do Trabalho",
+   "escolaridade": "Ensino Técnico",
+   "niveis": [
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-15",
+   "prazo_texto": "15/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
+   "id": "bec9d7d804ecb945",
+   "orgao": "Prefeitura de Augusto Pestana",
+   "titulo": "Prefeitura de Augusto Pestana - RS abre seleção para agente de combate a endemias",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-augusto-pestana-rs-abre-selecao-para-agente-de-combate-a-endemias",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente de Combate a Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-16",
+   "prazo_texto": "16/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "3b9255e0ad987508",
    "orgao": "Prefeitura de Campinas do Sul",
    "titulo": "Prefeitura de Campinas do Sul - RS abre concurso com 44 vagas e cadastro reserva",
@@ -5840,7 +6064,7 @@
    "inscricoes_ate": "2026-12-16",
    "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3e44e5e2b1b029f2",
@@ -6183,6 +6407,28 @@
    "novo": false
   },
   {
+   "id": "93dc40866a4f1ccb",
+   "orgao": "Prefeitura de Santa Clara do Sul",
+   "titulo": "Prefeitura de Santa Clara do Sul - RS abre processo seletivo para o cargo de operário",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-clara-do-sul-rs-abre-processo-seletivo-para-o-cargo-de-operario",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 1757.95,
+   "salario_por_hora": false,
+   "cargos": "Operário",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-11",
+   "prazo_texto": "11/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "23f5a2a0f3893824",
    "orgao": "Prefeitura de Santana da Boa Vista",
    "titulo": "Prefeitura de Santana da Boa Vista - RS prorroga prazo para Médico Pediatra e Fonoaudiólogo",
@@ -6395,51 +6641,6 @@
    "novo": false
   },
   {
-   "id": "f3ecd3249eefc001",
-   "orgao": "Prefeitura de Tiradentes do Sul",
-   "titulo": "Prefeitura de Tiradentes do Sul - RS abre seleção para Agente de Apoio Pedagógico",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tiradentes-do-sul-rs-abre-selecao-para-agente-de-apoio-pedagogico",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 2409.44,
-   "salario_por_hora": false,
-   "cargos": "Agente de Apoio Pedagógico",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-07T22:57:25+00:00",
-   "novo": false
-  },
-  {
-   "id": "f463211e531857d1",
-   "orgao": "Prefeitura de Torres",
-   "titulo": "Prefeitura de Torres - RS abre processo seletivo para diretores e vice-diretores escolares",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-processo-seletivo-para-diretores-e-vice-diretores-escolares",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": null,
-   "salario_por_hora": false,
-   "cargos": "Diretor escolar, Vice-diretor escolar",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
    "id": "54a43fb4df8450ca",
    "orgao": "Prefeitura de Três Arroios",
    "titulo": "Prefeitura de Três Arroios - RS abre concurso com 88 vagas imediatas e formação de cadastro reserva",
@@ -6509,7 +6710,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "085da4ae2618acf6",
@@ -6581,31 +6782,6 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "15 a30/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "77d6491eec7a53e0",
-   "orgao": "Prefeitura do Chuí",
-   "titulo": "Prefeitura do Chuí - RS abre seleção para diversos cargos e formação de cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-chui-rs-abre-selecao-para-diversos-cargos-e-formacao-de-cadastro-reserva",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5138.36,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
   {
@@ -6719,7 +6895,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "23/12/2026 a11/01/2027",
    "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "09848d16dc9a3e66",
@@ -6864,30 +7040,6 @@
    "novo": false
   },
   {
-   "id": "e713eed177bed234",
-   "orgao": "Prefeitura de Arvoredo",
-   "titulo": "Prefeitura de Arvoredo - SC abre processo seletivo para cadastro de reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arvoredo-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5519.19,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-30T23:26:28+00:00",
-   "novo": false
-  },
-  {
    "id": "62f0f69cf14d0e6d",
    "orgao": "Prefeitura de Belmonte",
    "titulo": "Prefeitura de Belmonte - SC abre concurso e processo seletivo com salários de até R$ 5.937,60",
@@ -6938,6 +7090,28 @@
    "novo": false
   },
   {
+   "id": "4ad9a8010bccfdfb",
+   "orgao": "Prefeitura de Braço do Norte",
+   "titulo": "Prefeitura de Braço do Norte - SC abre vaga para biblioteconomista",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-norte-sc-abre-vaga-para-biblioteconomista",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2209.5,
+   "salario_por_hora": false,
+   "cargos": "Biblioteconomista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "c79698db5d9b25aa",
    "orgao": "Prefeitura de Braço do Trombudo",
    "titulo": "Prefeitura de Braço do Trombudo - SC abre concurso com salários de até R$ 8.981,90",
@@ -6959,28 +7133,6 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
-   "id": "d2e2d551ac61b660",
-   "orgao": "Prefeitura de Brusque",
-   "titulo": "Prefeitura de Brusque - SC abre vagas emergenciais na Fundação Zoobotânica",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-vagas-emergenciais-na-fundacao-zoobotanica",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 3,
-   "cadastro_reserva": false,
-   "salario": 1944.73,
-   "salario_por_hora": false,
-   "cargos": "Agente de Serviços Especiais Zoobotânico",
-   "escolaridade": "Fundamental",
-   "niveis": [
-    "Fundamental"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
   {
@@ -7343,28 +7495,6 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
-   "novo": false
-  },
-  {
-   "id": "df6e10ff22fa0a8c",
-   "orgao": "Prefeitura de Nova Trento",
-   "titulo": "Prefeitura de Nova Trento - SC anuncia vaga para Auxiliar de Serviços Gerais com salário de R$ 1.688,93",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-anuncia-vaga-para-auxiliar-de-servicos-gerais-com-salario-de-1688",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 1688.93,
-   "salario_por_hora": false,
-   "cargos": "Auxiliar de Serviços Gerais",
-   "escolaridade": "Fundamental",
-   "niveis": [
-    "Fundamental"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
   {
@@ -7831,6 +7961,30 @@
    "prazo_texto": "16/12/2026",
    "visto_em": "2026-11-12T20:00:04+00:00",
    "novo": false
+  },
+  {
+   "id": "eef6eaa2ab0588f6",
+   "orgao": "Prefeitura do Município de Riqueza",
+   "titulo": "Prefeitura de Riqueza - SC abre processos seletivos para educação e saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-processos-seletivos-para-educacao-e-saude",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3731.0,
+   "salario_por_hora": false,
+   "cargos": "Professor, Técnico em Enfermagem, Enfermeira de Sobreaviso",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-14",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "14/12/2026 a14/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "d6e5bae9ff3a56cb",
@@ -8317,30 +8471,6 @@
    "novo": false
   },
   {
-   "id": "d01f5a9ba31ef3c9",
-   "orgao": "Prefeitura de Santo Antônio do Descoberto",
-   "titulo": "Prefeitura de Santo Antônio do Descoberto - GO abre 217 vagas na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-descoberto-go-abre-217-vagas-na-educacao",
-   "uf": "GO",
-   "uf_nome": "Goiás",
-   "vagas": 217,
-   "cadastro_reserva": false,
-   "salario": 5000.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": false
-  },
-  {
    "id": "0c4cbdcf09f641f3",
    "orgao": "Prefeitura de São Francisco de Goiás",
    "titulo": "Prefeitura de São Francisco de Goiás - GO abre concurso público com salários de até R$ 10.500,00",
@@ -8500,29 +8630,6 @@
    "novo": false
   },
   {
-   "id": "ee70ad24847f4dbd",
-   "orgao": "Prefeitura de Laguna Carapã",
-   "titulo": "Prefeitura de Laguna Carapã - MS abre seleção para professores e auxiliares",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-laguna-carapa-ms-abre-selecao-para-professores-e-auxiliares",
-   "uf": "MS",
-   "uf_nome": "Mato Grosso do Sul",
-   "vagas": 43,
-   "cadastro_reserva": false,
-   "salario": 3466.46,
-   "salario_por_hora": false,
-   "cargos": "Professor, Auxiliar de Educação Infantil",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "Prorrogado até10/12/2026",
-   "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": true
-  },
-  {
    "id": "74dae48072c39a9e",
    "orgao": "Prefeitura de Tacuru",
    "titulo": "Prefeitura de Tacuru - MS abre concurso público com 154 vagas e cadastro reserva",
@@ -8592,6 +8699,31 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
+  },
+  {
+   "id": "1f9e5a0fc0ffe1ad",
+   "orgao": "Secretaria Municipal de Saúde e Saneamento e Secretaria Municipal de Assistência Social de Taquarussu",
+   "titulo": "Prefeitura de Taquarussu - MS abre seleção para profissionais de saúde e assistência social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquarussu-ms-abre-selecao-para-profissionais-de-saude-e-assistencia-social",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 4388.61,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "18/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "721324da3d19cd3c",
@@ -8683,31 +8815,6 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "20/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
-   "novo": false
-  },
-  {
-   "id": "1a62c8449e15d582",
-   "orgao": "Prefeitura de Itaúba",
-   "titulo": "Prefeitura de Itaúba - MT abre processo seletivo com 51 vagas e iniciais de até R$ 5.798,38",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itauba-mt-abre-processo-seletivo-com-51-vagas-e-iniciais-de-ate-5798",
-   "uf": "MT",
-   "uf_nome": "Mato Grosso",
-   "vagas": 51,
-   "cadastro_reserva": false,
-   "salario": 5798.38,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-25T23:39:55+00:00",
    "novo": false
   },
   {
@@ -9133,6 +9240,28 @@
    "novo": false
   },
   {
+   "id": "704366ee8dfae50a",
+   "orgao": "SEMUSA - Secretaria Municipal de Saúde de São Felipe D'Oeste",
+   "titulo": "SEMUSA de São Felipe D'Oeste - RO abre seleção para motorista e auxiliar",
+   "url": "https://www.pciconcursos.com.br/noticias/semusa-de-sao-felipe-doeste-ro-abre-selecao-para-motorista-e-auxiliar",
+   "uf": "RO",
+   "uf_nome": "Rondônia",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Motorista, Auxiliar em Saúde Bucal",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-11",
+   "prazo_texto": "11/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
+  },
+  {
    "id": "d39bfb54f41793f9",
    "orgao": "Prefeitura de Amajarí",
    "titulo": "Prefeitura de Amajarí - RR abre processos seletivos com 8 vagas para atendimento aos povos Yanomami",
@@ -9154,6 +9283,26 @@
    "prazo_texto": "14 a18/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "2abd27b58df9af11",
+   "orgao": "UERR - Universidade Estadual de Roraima",
+   "titulo": "UERR - RR abre seleção para 500 vagas em cursos de graduação",
+   "url": "https://www.pciconcursos.com.br/noticias/uerr-rr-abre-selecao-para-500-vagas-em-cursos-de-graduacao",
+   "uf": "RR",
+   "uf_nome": "Roraima",
+   "vagas": 500,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Não informada",
+   "niveis": [],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "6cc33da7b4cac246",
@@ -9201,29 +9350,6 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-11-27T19:59:54+00:00",
-   "novo": false
-  },
-  {
-   "id": "29915f8db26ec320",
-   "orgao": "Prefeitura de Penedo",
-   "titulo": "Prefeitura de Penedo - AL abre seleção para profissionais da educação e formação de cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-penedo-al-abre-selecao-para-profissionais-da-educacao-e-formacao-de-cadastro-reserva",
-   "uf": "AL",
-   "uf_nome": "Alagoas",
-   "vagas": 127,
-   "cadastro_reserva": false,
-   "salario": 2565.31,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
   },
   {
@@ -9297,28 +9423,6 @@
    "novo": false
   },
   {
-   "id": "1890febc41532ed8",
-   "orgao": "Prefeitura de Cordeiros",
-   "titulo": "Prefeitura de Cordeiros - BA abre seleção com 22 vagas para agentes de saúde",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiros-ba-abre-selecao-com-22-vagas-para-agentes-de-saude",
-   "uf": "BA",
-   "uf_nome": "Bahia",
-   "vagas": 22,
-   "cadastro_reserva": false,
-   "salario": 3242.0,
-   "salario_por_hora": false,
-   "cargos": "Agente Comunitário de Saúde",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-30T00:23:25+00:00",
-   "novo": false
-  },
-  {
    "id": "9b096bf47b3c5140",
    "orgao": "Prefeitura de Curaçá",
    "titulo": "Prefeitura de Curaçá - BA abre processo seletivo na educação com 217 vagas",
@@ -9342,27 +9446,26 @@
    "novo": false
   },
   {
-   "id": "f67c4ba9358d06da",
-   "orgao": "Prefeitura de Ourolândia",
-   "titulo": "Prefeitura de Ourolândia - BA abre concursos com 13 vagas e salários de até R$ 3.500,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ourolandia-ba-abre-concursos-com-13-vagas-e-salarios-de-ate-3500",
+   "id": "294f54514429ef65",
+   "orgao": "Prefeitura de Teixeira de Freitas",
+   "titulo": "Prefeitura de Teixeira de Freitas - BA abre seleção com 62 vagas para diretores escolares",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-teixeira-de-freitas-ba-abre-selecao-com-62-vagas-para-diretores-escolares",
    "uf": "BA",
    "uf_nome": "Bahia",
-   "vagas": 13,
+   "vagas": 62,
    "cadastro_reserva": false,
-   "salario": 3500.0,
+   "salario": null,
    "salario_por_hora": false,
-   "cargos": "Técnica de Enfermagem, Técnica de Radiologia, Geólogo",
-   "escolaridade": "Técnico / Superior",
+   "cargos": "Diretor Escolar",
+   "escolaridade": "Superior",
    "niveis": [
-    "Técnico",
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-25T14:29:46+00:00",
-   "novo": false
+   "inscricoes_ate": "2026-12-15",
+   "prazo_texto": "15/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "019a8c978f1e9166",
@@ -9436,29 +9539,28 @@
    "novo": false
   },
   {
-   "id": "b3638b0e6022bfbd",
-   "orgao": "Prefeitura de Juazeiro do Norte",
-   "titulo": "Prefeitura de Juazeiro do Norte - CE abre processo seletivo para a Secretaria de Saúde",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juazeiro-do-norte-ce-abre-processo-seletivo-para-a-secretaria-de-saude",
+   "id": "b18045db36d7de8c",
+   "orgao": "Prefeitura de Boa Viagem",
+   "titulo": "Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
    "uf": "CE",
    "uf_nome": "Ceará",
-   "vagas": 672,
+   "vagas": 1001,
    "cadastro_reserva": false,
-   "salario": 12000.0,
+   "salario": 14718.92,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental / Médio / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
-    "Técnico",
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-11-19T21:39:15+00:00",
-   "novo": false
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "Prorrogado até17/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "1024146d2463267c",
@@ -9549,10 +9651,35 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-11",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-10",
-   "prazo_texto": "11/12/2026 a10/01/2027",
+   "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
+   "novo": true
+  },
+  {
+   "id": "d32c6a7926e6d49c",
+   "orgao": "Prefeitura de Quixadá",
+   "titulo": "Prefeitura de Quixadá - CE abre processo seletivo com vagas imediatas e cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quixada-ce-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 406,
+   "cadastro_reserva": false,
+   "salario": 3138.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-13",
+   "prazo_texto": "Reaberto até13/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": true
   },
   {
@@ -9674,25 +9801,27 @@
    "novo": false
   },
   {
-   "id": "18d31db2d5c52488",
-   "orgao": "SPT - Secretaria Municipal de Patrimônio e Transporte",
-   "titulo": "Secretaria Municipal de Patrimônio e Transporte de Caucaia - CE abre 85 vagas temporárias",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-patrimonio-e-transporte-de-caucaia-ce-abre-85-vagas-temporarias",
-   "uf": "CE",
-   "uf_nome": "Ceará",
-   "vagas": 85,
+   "id": "19a8372e7ccdffc5",
+   "orgao": "Câmara de Itaipava do Grajaú",
+   "titulo": "Câmara de Itaipava do Grajaú - MA anuncia concurso com salários de até R$ 5.495,80",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": 7,
    "cadastro_reserva": false,
-   "salario": 1741.0,
+   "salario": 5495.8,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental",
+   "escolaridade": "Fundamental / Médio / Superior",
    "niveis": [
-    "Fundamental"
+    "Fundamental",
+    "Médio",
+    "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-12-09T05:52:41+00:00",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": true
   },
   {
@@ -10140,29 +10269,6 @@
    "novo": false
   },
   {
-   "id": "707e63b9bf07f653",
-   "orgao": "PMPE - Polícia Militar de Pernambuco",
-   "titulo": "PMPE - PE abre concurso público com 1.320 vagas e salários de até R$ 12.937,33",
-   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
-   "uf": "PE",
-   "uf_nome": "Pernambuco",
-   "vagas": 1320,
-   "cadastro_reserva": false,
-   "salario": 12937.33,
-   "salario_por_hora": false,
-   "cargos": "Soldado, 2º Tenente",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "Reaberto até10/12/2026",
-   "visto_em": "2026-12-02T13:55:12+00:00",
-   "novo": false
-  },
-  {
    "id": "242ec26565018342",
    "orgao": "Prefeitura de Custódia",
    "titulo": "Prefeitura de Custódia - PE abre concurso público com diversas vagas",
@@ -10259,27 +10365,26 @@
    "novo": true
   },
   {
-   "id": "5a97116219f5c845",
-   "orgao": "Prefeitura de São Caetano",
-   "titulo": "Prefeitura de São Caetano - PE abre concurso público com salários de até R$ 3.242,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242",
+   "id": "7c1b475124492e73",
+   "orgao": "Prefeitura de Triunfo",
+   "titulo": "Prefeitura de Triunfo - PE abre seleção com 11 vagas de nível superior na saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
    "uf": "PE",
    "uf_nome": "Pernambuco",
-   "vagas": 46,
+   "vagas": 11,
    "cadastro_reserva": false,
-   "salario": 3242.0,
+   "salario": 3500.0,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
+   "escolaridade": "Superior",
    "niveis": [
-    "Médio",
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-10",
-   "prazo_texto": "10/12/2026",
-   "visto_em": "2026-10-29T21:50:03+00:00",
-   "novo": false
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
+   "novo": true
   },
   {
    "id": "34c5901a0525eec4",
@@ -10349,28 +10454,6 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-11-28T20:12:55+00:00",
-   "novo": false
-  },
-  {
-   "id": "69e2ced0fa3f8c5e",
-   "orgao": "Secretaria Municipal de Saúde de Jataúba",
-   "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
-   "uf": "PE",
-   "uf_nome": "Pernambuco",
-   "vagas": 13,
-   "cadastro_reserva": false,
-   "salario": 1621.0,
-   "salario_por_hora": false,
-   "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "15/12/2026",
-   "visto_em": "2026-11-29T01:21:10+00:00",
    "novo": false
   },
   {
@@ -10676,6 +10759,28 @@
    "inscricoes_ate": "2026-12-15",
    "prazo_texto": "14 a15/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
+   "novo": true
+  },
+  {
+   "id": "4c9068b6be0d5a5b",
+   "orgao": "Secretaria Municipal de Educação de São José de Mipibu",
+   "titulo": "Prefeitura de São José de Mipibu - RN abre processo seletivo com 178 vagas para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-mipibu-rn-abre-processo-seletivo-com-178-vagas-para-a-educacao",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 178,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "professores da Educação Básica, Coordenação Pedagógica",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-15",
+   "inscricoes_ate": "2026-12-16",
+   "prazo_texto": "15 a16/12/2026",
+   "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": true
   },
   {
