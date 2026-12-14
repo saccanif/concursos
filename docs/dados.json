@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-13T17:54:41+00:00",
+ "gerado_em": "2026-12-14T07:59:26+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 515,
- "novos": 47,
- "encerrados": 4,
+ "total": 503,
+ "novos": 30,
+ "encerrados": 15,
  "concursos": [
   {
    "id": "245ef79c5e2829f8",
@@ -113,9 +113,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-02-04",
-   "prazo_texto": "14/12/2026 a04/02/2027",
+   "prazo_texto": "04/02/2027",
    "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
   },
@@ -142,7 +142,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0a622c3040c97fd0",
@@ -161,9 +161,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -257,7 +257,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2fba19c9279aac8d",
@@ -643,29 +643,6 @@
    "novo": false
   },
   {
-   "id": "f72af33d5d2a8407",
-   "orgao": "Prefeitura da Estância Turística de Tupã",
-   "titulo": "Prefeitura de Tupã - SP abre processo seletivo para o setor da educação com diversas vagas para cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tupa-sp-abre-processo-seletivo-para-o-setor-da-educacao-com-diversas-vagas-para-cadastro-reserva",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 5136.99,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": false
-  },
-  {
    "id": "33f634674101776f",
    "orgao": "Prefeitura de Adolfo",
    "titulo": "Prefeitura de Adolfo - SP abre concurso público para o cargo de contador",
@@ -685,28 +662,6 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
-   "id": "51da00f5aa709bbd",
-   "orgao": "Prefeitura de Altair",
-   "titulo": "Prefeitura de Altair - SP abre concurso público com vagas para agentes de saúde e endemias",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altair-sp-abre-concurso-publico-com-vagas-para-agentes-de-saude-e-endemias",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 3242.0,
-   "salario_por_hora": false,
-   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-11-26T19:05:15+00:00",
    "novo": false
   },
   {
@@ -782,7 +737,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "Prorrogado até07/01/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a31afb1a29ec47a5",
@@ -1130,7 +1085,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "684f9caf02db4500",
@@ -1316,9 +1271,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-03",
-   "prazo_texto": "14/12/2026 a03/01/2027",
+   "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -1437,28 +1392,6 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
-  },
-  {
-   "id": "c3010e976af2c253",
-   "orgao": "Prefeitura de Mauá",
-   "titulo": "Prefeitura de Mauá - SP abre processo seletivo para diversas especialidades médicas com salários por hora",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maua-sp-abre-processo-seletivo-para-diversas-especialidades-medicas-com-salarios-por-hora",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 130.0,
-   "salario_por_hora": true,
-   "cargos": "Médico, Médico Plantonista",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-13T02:59:07+00:00",
-   "novo": true
   },
   {
    "id": "2f50c9d2cde6b204",
@@ -1692,7 +1625,7 @@
    "inscricoes_ate": "2026-12-20",
    "prazo_texto": "20/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "beacbad27bb83e5c",
@@ -1863,29 +1796,6 @@
    "novo": false
   },
   {
-   "id": "1e7b455d0e32210f",
-   "orgao": "Prefeitura de Taciba",
-   "titulo": "Prefeitura de Taciba - SP abre processo seletivo para cadastro reserva em cargos de todos os níveis",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taciba-sp-abre-processo-seletivo-para-cadastro-reserva-em-cargos-de-todos-os-niveis",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 4232.77,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Superior",
-   "niveis": [
-    "Fundamental",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-11-27T19:59:54+00:00",
-   "novo": false
-  },
-  {
    "id": "b90fcd009f6f8fff",
    "orgao": "Prefeitura de Taiaçu",
    "titulo": "Prefeitura de Taiaçu - SP abre concurso público com salários de R$ 5.130,63 na área da educação",
@@ -1955,30 +1865,6 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-11-11T15:18:59+00:00",
-   "novo": false
-  },
-  {
-   "id": "81b58981bbb636d2",
-   "orgao": "Prefeitura de Tarabai",
-   "titulo": "Prefeitura de Tarabai - SP abre processo seletivo para formação de cadastro reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tarabai-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 3096.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-11-24T21:18:28+00:00",
    "novo": false
   },
   {
@@ -2353,28 +2239,6 @@
    "novo": false
   },
   {
-   "id": "e5ddfa83a8e7b224",
-   "orgao": "USCS - Universidade Municipal de São Caetano do Sul, HFASP e Barueri",
-   "titulo": "FAUSCS - SP abre seleção com 58 vagas para programas de residência médica em diversas especialidades",
-   "url": "https://www.pciconcursos.com.br/noticias/fauscs-sp-abre-selecao-com-58-vagas-para-programas-de-residencia-medica-em-diversas-especialidades",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 58,
-   "cadastro_reserva": false,
-   "salario": null,
-   "salario_por_hora": false,
-   "cargos": "Médico Residente",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "Prorrogado até13/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
-  },
-  {
    "id": "f0978eb4f81f210e",
    "orgao": "USP - Universidade de São Paulo",
    "titulo": "USP - SP abre 10 novos concursos públicos para diversos cargos",
@@ -2466,7 +2330,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "15 a18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "32b6d138559b28a8",
@@ -2649,9 +2513,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-10-13T19:19:47+00:00",
    "novo": false
   },
@@ -2693,9 +2557,9 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-10-13T19:19:47+00:00",
    "novo": false
   },
@@ -3198,9 +3062,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -3408,9 +3272,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "14 a21/12/2026",
+   "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -3430,9 +3294,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "14 a21/12/2026",
+   "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -3459,7 +3323,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "282136ef22604aec",
@@ -3522,9 +3386,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-28",
-   "prazo_texto": "14 a28/12/2026",
+   "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
   },
@@ -3566,9 +3430,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "14/12/2026 a04/01/2027",
+   "prazo_texto": "04/01/2027",
    "visto_em": "2026-09-23T06:28:27+00:00",
    "novo": false
   },
@@ -3705,9 +3569,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -3863,9 +3727,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-13T02:59:07+00:00",
    "novo": true
   },
@@ -3907,9 +3771,9 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-29",
-   "prazo_texto": "14 a29/12/2026",
+   "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
@@ -4023,11 +3887,11 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "abf6de741e7c337b",
@@ -4074,7 +3938,7 @@
    "inscricoes_ate": "2026-12-20",
    "prazo_texto": "15 a20/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "40310717d84e5c5e",
@@ -4139,9 +4003,9 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
@@ -4161,11 +4025,11 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1bd20bc92e1f5a3d",
@@ -4372,9 +4236,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "14 a15/12/2026",
+   "prazo_texto": "15/12/2026",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
   },
@@ -4591,7 +4455,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "68aef36ea9057d31",
@@ -4609,9 +4473,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -4889,9 +4753,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
   },
@@ -4958,9 +4822,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
   },
@@ -4980,9 +4844,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "14 a21/12/2026",
+   "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -5008,7 +4872,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d449814a64a5550c",
@@ -5101,28 +4965,6 @@
    "novo": false
   },
   {
-   "id": "c0ea5d2fcbe43d4c",
-   "orgao": "SEE - Secretaria de Estado de Educação de Minas Gerais",
-   "titulo": "SEE - MG abre inscrições extemporâneas para processos seletivos de cadastro reserva no estado",
-   "url": "https://www.pciconcursos.com.br/noticias/see-mg-abre-inscricoes-extemporaneas-para-processos-seletivos-de-cadastro-reserva-no-estado",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": null,
-   "salario_por_hora": false,
-   "cargos": "Professor de Educação Básica",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-13T17:54:41+00:00",
-   "novo": true
-  },
-  {
    "id": "1da4f10f8b3ed4e5",
    "orgao": "SEMED - Secretaria Municipal de Educação de Arcos",
    "titulo": "Prefeitura de Arcos - MG abre processo seletivo para cadastro reserva na educação",
@@ -5139,9 +4981,9 @@
     "Fundamental",
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "14 a21/12/2026",
+   "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-13T02:59:07+00:00",
    "novo": true
   },
@@ -5166,29 +5008,6 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
-   "novo": false
-  },
-  {
-   "id": "77772ae483618c3a",
-   "orgao": "SMED - Secretaria Municipal de Educação de Ribeirão das Neves",
-   "titulo": "Prefeitura de Ribeirão das Neves - MG abre seleção para cadastro reserva na educação com salários de até R$ 4,4 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeirao-das-neves-mg-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-4-4-mil",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 4417.58,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-02T13:55:12+00:00",
    "novo": false
   },
   {
@@ -5278,29 +5097,6 @@
    "inscricoes_ate": "2026-12-14",
    "prazo_texto": "14/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
-   "novo": false
-  },
-  {
-   "id": "05945a3544c6aec8",
-   "orgao": "Irmandade da Santa Casa de Misericórdia de Vitória",
-   "titulo": "Santa Casa de Vitória - ES abre seleção para cadastro reserva no SAMU 192",
-   "url": "https://www.pciconcursos.com.br/noticias/santa-casa-de-vitoria-es-abre-selecao-para-cadastro-reserva-no-samu-192",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 2243.26,
-   "salario_por_hora": false,
-   "cargos": "Técnico em Enfermagem Socorrista",
-   "escolaridade": "Médio / Técnico",
-   "niveis": [
-    "Médio",
-    "Técnico"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
   {
@@ -5414,9 +5210,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-17",
-   "prazo_texto": "14 a17/12/2026",
+   "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
   },
@@ -5437,32 +5233,10 @@
     "Fundamental",
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
-   "inscricoes_ate": "2026-12-17",
-   "prazo_texto": "14 a17/12/2026",
-   "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "bc5bd30714aa3fc1",
-   "orgao": "Prefeitura de Marataízes",
-   "titulo": "Prefeitura de Marataízes - ES abre seleção para 40 vagas de guarda-vidas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-para-40-vagas-de-guarda-vidas",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": 40,
-   "cadastro_reserva": false,
-   "salario": 1758.06,
-   "salario_por_hora": false,
-   "cargos": "Guarda-Vidas",
-   "escolaridade": "Fundamental",
-   "niveis": [
-    "Fundamental"
-   ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-11T20:58:51+00:00",
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
   {
@@ -5716,9 +5490,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "14 a15/12/2026",
+   "prazo_texto": "15/12/2026",
    "visto_em": "2026-12-09T05:52:41+00:00",
    "novo": false
   },
@@ -5804,9 +5578,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
   },
@@ -6247,11 +6021,11 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-02-11",
-   "prazo_texto": "14/12/2026 a11/02/2027",
+   "prazo_texto": "11/02/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1c1b65f8bc1141f8",
@@ -6433,9 +6207,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "14/12/2026 a04/01/2027",
+   "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
@@ -6616,9 +6390,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -6775,9 +6549,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-11-28T02:45:00+00:00",
    "novo": false
   },
@@ -6802,6 +6576,29 @@
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-11-28T02:45:00+00:00",
    "novo": false
+  },
+  {
+   "id": "d44f4e13b1ea2751",
+   "orgao": "Prefeitura de Herveiras",
+   "titulo": "Prefeitura de Herveiras - RS abre processo seletivo para profissionais da educação com 27 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": 2657.31,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Educação, Professor",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-14T07:59:26+00:00",
+   "novo": true
   },
   {
    "id": "2104ae13ff60f93a",
@@ -6843,11 +6640,11 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b79ed17fcce6f0f8",
@@ -6865,11 +6662,11 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "420191877182b722",
@@ -6887,9 +6684,9 @@
    "niveis": [
     "Técnico"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
   },
@@ -6911,9 +6708,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-23",
-   "prazo_texto": "14 a23/12/2026",
+   "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -6982,9 +6779,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-29",
-   "prazo_texto": "Reabertura de14 a29/12/2026",
+   "prazo_texto": "Reaberto até29/12/2026",
    "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
   },
@@ -7220,11 +7017,11 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-23",
-   "prazo_texto": "14 a23/12/2026",
+   "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "de393385208672b3",
@@ -7289,11 +7086,34 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-23",
-   "prazo_texto": "14 a23/12/2026",
+   "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "3017d9f8b4890d96",
+   "orgao": "Prefeitura de Tunas",
+   "titulo": "Prefeitura de Tunas - RS anuncia seleção para cadastro reserva de monitor escolar com salário de R$ 1.590,52",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1590.52,
+   "salario_por_hora": false,
+   "cargos": "Monitor Escolar",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-15",
+   "prazo_texto": "15/12/2026",
+   "visto_em": "2026-12-14T07:59:26+00:00",
+   "novo": true
   },
   {
    "id": "4ea91b5624f643db",
@@ -7523,9 +7343,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "14 a15/12/2026",
+   "prazo_texto": "15/12/2026",
    "visto_em": "2026-12-13T02:59:07+00:00",
    "novo": true
   },
@@ -8148,6 +7968,31 @@
    "novo": false
   },
   {
+   "id": "29f3cb4c5dd94f7a",
+   "orgao": "Prefeitura de Leoberto Leal",
+   "titulo": "Prefeitura de Leoberto Leal - SC abre processo seletivo com salários de até R$ 7.352,95",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leoberto-leal-sc-abre-processo-seletivo-com-salarios-de-ate-7352",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 7352.95,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "18/12/2026",
+   "visto_em": "2026-12-14T07:59:26+00:00",
+   "novo": true
+  },
+  {
    "id": "1f1b6175aa6acd95",
    "orgao": "Prefeitura de Major Gercino",
    "titulo": "Prefeitura de Major Gercino - SC abre concurso público com salários de até R$ 5.000,00",
@@ -8259,9 +8104,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -8431,9 +8276,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
   },
@@ -8601,9 +8446,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-03",
-   "prazo_texto": "14/12/2026 a03/01/2027",
+   "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -8791,9 +8636,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "14/12/2026 a04/01/2027",
+   "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -8839,9 +8684,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/12/2026 a14/01/2027",
+   "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
@@ -8885,9 +8730,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-15",
-   "prazo_texto": "14/12/2026 a15/01/2027",
+   "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -9458,9 +9303,9 @@
    "niveis": [
     "Médio"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-10",
-   "prazo_texto": "14/12/2026 a10/01/2027",
+   "prazo_texto": "10/01/2027",
    "visto_em": "2026-11-30T23:26:28+00:00",
    "novo": false
   },
@@ -9882,9 +9727,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-29",
-   "prazo_texto": "14 a29/12/2026",
+   "prazo_texto": "29/12/2026",
    "visto_em": "2026-11-26T19:05:15+00:00",
    "novo": false
   },
@@ -10140,9 +9985,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -10255,9 +10100,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-15",
-   "prazo_texto": "14/12/2026 a15/01/2027",
+   "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -10323,9 +10168,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
   },
@@ -10345,9 +10190,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-13T17:54:41+00:00",
    "novo": true
   },
@@ -10420,28 +10265,6 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
-   "visto_em": "2026-12-11T20:58:51+00:00",
-   "novo": false
-  },
-  {
-   "id": "e3bbdff92e09dbf4",
-   "orgao": "Ufal - Universidade Federal de Alagoas",
-   "titulo": "UFAL - AL abre seleção para bolsistas com 20 vagas e cadastro reserva no Ctec/Paespe",
-   "url": "https://www.pciconcursos.com.br/noticias/ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe",
-   "uf": "AL",
-   "uf_nome": "Alagoas",
-   "vagas": 20,
-   "cadastro_reserva": false,
-   "salario": 700.0,
-   "salario_por_hora": false,
-   "cargos": "Instrutor",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
   },
@@ -10554,9 +10377,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-16",
-   "prazo_texto": "14 a16/12/2026",
+   "prazo_texto": "16/12/2026",
    "visto_em": "2026-12-13T17:54:41+00:00",
    "novo": true
   },
@@ -10783,9 +10606,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-17",
-   "prazo_texto": "14 a17/12/2026",
+   "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-13T02:59:07+00:00",
    "novo": true
   },
@@ -10805,36 +10628,11 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-18",
-   "prazo_texto": "14 a18/12/2026",
+   "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
-  },
-  {
-   "id": "ce7cd286febd7e54",
-   "orgao": "Prefeitura de Iracema",
-   "titulo": "Prefeitura de Iracema - CE abre seleção com 254 vagas e salários de até R$ 11.520,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iracema-ce-abre-selecao-com-254-vagas-e-salarios-de-ate-11520",
-   "uf": "CE",
-   "uf_nome": "Ceará",
-   "vagas": 254,
-   "cadastro_reserva": false,
-   "salario": 11520.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-12-13T02:59:07+00:00",
-   "novo": true
   },
   {
    "id": "b3638b0e6022bfbd",
@@ -10954,31 +10752,6 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": false
-  },
-  {
-   "id": "d32c6a7926e6d49c",
-   "orgao": "Prefeitura de Quixadá",
-   "titulo": "Prefeitura de Quixadá - CE abre processo seletivo com vagas imediatas e cadastro de reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quixada-ce-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
-   "uf": "CE",
-   "uf_nome": "Ceará",
-   "vagas": 406,
-   "cadastro_reserva": false,
-   "salario": 3138.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "Reaberto até13/12/2026",
-   "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
   },
   {
@@ -11286,30 +11059,6 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
-  },
-  {
-   "id": "cff1b691218ba080",
-   "orgao": "Prefeitura de Natuba",
-   "titulo": "Prefeitura de Natuba - PB abre concurso público para diversos cargos",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-natuba-pb-abre-concurso-publico-para-diversos-cargos",
-   "uf": "PB",
-   "uf_nome": "Paraíba",
-   "vagas": 141,
-   "cadastro_reserva": false,
-   "salario": 3988.96,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-11-11T15:18:59+00:00",
    "novo": false
   },
   {
@@ -11736,7 +11485,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "17 a28/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0eeaf5afafcc379e",
@@ -11781,29 +11530,6 @@
    "inscricoes_ate": "2027-03-01",
    "prazo_texto": "01/03/2027",
    "visto_em": "2026-12-01T16:12:11+00:00",
-   "novo": false
-  },
-  {
-   "id": "0f2ee29f7ad4ab78",
-   "orgao": "Câmara de Alto do Rodrigues",
-   "titulo": "Câmara de Alto do Rodrigues - RN abre concurso público com 12 vagas",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-alto-do-rodrigues-rn-abre-concurso-publico-com-12-vagas",
-   "uf": "RN",
-   "uf_nome": "Rio Grande do Norte",
-   "vagas": 12,
-   "cadastro_reserva": false,
-   "salario": 2500.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-13",
-   "prazo_texto": "13/12/2026",
-   "visto_em": "2026-11-10T23:27:25+00:00",
    "novo": false
   },
   {
@@ -11940,9 +11666,9 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-14",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-15",
-   "prazo_texto": "14 a15/12/2026",
+   "prazo_texto": "15/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
   },
