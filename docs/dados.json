@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T16:39:24+00:00",
+ "gerado_em": "2026-12-17T21:17:19+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 557,
- "novos": 64,
- "encerrados": 0,
+ "total": 562,
+ "novos": 73,
+ "encerrados": 4,
  "concursos": [
   {
    "id": "11e5c802b05d1017",
@@ -2311,31 +2311,6 @@
    "novo": false
   },
   {
-   "id": "62855b86fdaeea03",
-   "orgao": "Prefeitura do Município de Osasco",
-   "titulo": "Prefeitura de Osasco - SP abre concurso com 107 vagas e salários de até R$ 8.856,70",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 107,
-   "cadastro_reserva": false,
-   "salario": 8856.7,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-18",
-   "prazo_texto": "18/01/2027",
-   "visto_em": "2026-11-24T21:18:28+00:00",
-   "novo": false
-  },
-  {
    "id": "f3fed01c9b542209",
    "orgao": "Prefeitura do Município de Santana de Parnaíba",
    "titulo": "Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de R$ 3.587,62",
@@ -2657,28 +2632,6 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
-   "novo": false
-  },
-  {
-   "id": "32b6d138559b28a8",
-   "orgao": "Prefeitura de Angra dos Reis",
-   "titulo": "Prefeitura de Angra dos Reis - RJ abre concurso para Guarda Civil Municipal com 450 vagas totalizadas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
-   "uf": "RJ",
-   "uf_nome": "Rio de Janeiro",
-   "vagas": 200,
-   "cadastro_reserva": false,
-   "salario": 3872.27,
-   "salario_por_hora": false,
-   "cargos": "Guarda Civil Municipal",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "21/12/2026",
-   "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
   {
@@ -5515,6 +5468,28 @@
    "novo": true
   },
   {
+   "id": "386657e86577e0bd",
+   "orgao": "ICEPi - Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde",
+   "titulo": "ICEPi - ES abre seleção para mediador de orientação de TCC com bolsa de R$ 2.500,00",
+   "url": "https://www.pciconcursos.com.br/noticias/icepi-es-abre-selecao-para-mediador-de-orientacao-de-tcc-com-bolsa-de-2500",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2500.0,
+   "salario_por_hora": false,
+   "cargos": "Mediador de orientação de TCC",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
+  },
+  {
    "id": "01cbc9f7cd15ffe3",
    "orgao": "Prefeitura de Afonso Cláudio",
    "titulo": "Prefeitura de Afonso Cláudio - ES abre seleção para cadastro reserva em diversos cargos",
@@ -7991,6 +7966,28 @@
    "novo": false
   },
   {
+   "id": "2b3b63bc21748ecd",
+   "orgao": "Câmara de Celso Ramos",
+   "titulo": "Câmara de Celso Ramos - SC abre concurso para controlador interno",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2498.49,
+   "salario_por_hora": false,
+   "cargos": "Controlador Interno",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "15/01/2027",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
+  },
+  {
    "id": "2a71f93a8169685c",
    "orgao": "Câmara de Vereadores de Matos Costa",
    "titulo": "Câmara de Matos Costa - SC abre concurso público com salários de até R$ 4.209,63",
@@ -8288,6 +8285,30 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "0087b38128f7f01b",
+   "orgao": "Prefeitura de Antônio Carlos",
+   "titulo": "Prefeitura de Antônio Carlos - SC abre processo seletivo com salários de até R$ 5.130,63",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
   },
   {
    "id": "0a96f169e35b6017",
@@ -9648,6 +9669,29 @@
    "novo": true
   },
   {
+   "id": "84f9980436bf48ca",
+   "orgao": "UNC - Universidade do Contestado",
+   "titulo": "UNC - SC abre processos seletivos para cargos de níveis médio e superior em Mafra",
+   "url": "https://www.pciconcursos.com.br/noticias/unc-sc-abre-processos-seletivos-para-cargos-de-niveis-medio-e-superior-em-mafra",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 4637.99,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar Administrativo I, Analista Administrativo I",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-02",
+   "prazo_texto": "02/02/2027",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
+  },
+  {
    "id": "5682a416f367356e",
    "orgao": "UNESC - Universidade do Extremo Sul Catarinense",
    "titulo": "UNESC - SC abre processo seletivo para mestrado em Ciência e Engenharia de Materiais com oferta de bolsas",
@@ -9991,31 +10035,6 @@
    "novo": false
   },
   {
-   "id": "09dd3ee8138c2562",
-   "orgao": "Prefeitura de Corumbaíba",
-   "titulo": "Prefeitura de Corumbaíba - GO abre concurso público com 838 vagas no total",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
-   "uf": "GO",
-   "uf_nome": "Goiás",
-   "vagas": 209,
-   "cadastro_reserva": false,
-   "salario": 11912.14,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": "2027-01-04",
-   "inscricoes_ate": "2027-01-26",
-   "prazo_texto": "04 a26/01/2027",
-   "visto_em": "2026-11-24T21:18:28+00:00",
-   "novo": false
-  },
-  {
    "id": "854645f3e5415b8d",
    "orgao": "Prefeitura de Santa Cruz de Goiás",
    "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre seleção para Professor e Cuidador Infantil",
@@ -10037,6 +10056,28 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "2cf12647eefa6e18",
+   "orgao": "Prefeitura de Santa Cruz de Goiás",
+   "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre vaga para Motorista de Transporte Escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-goias-go-abre-vaga-para-motorista-de-transporte-escolar",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Motorista",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "04 a07/01/2027",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
   },
   {
    "id": "0c4cbdcf09f641f3",
@@ -10741,6 +10782,31 @@
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-11-26T19:05:15+00:00",
    "novo": false
+  },
+  {
+   "id": "6131436ddeed10b7",
+   "orgao": "Prefeitura de Terra Nova do Norte",
+   "titulo": "Prefeitura de Terra Nova do Norte - MT abre processo seletivo com 38 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 38,
+   "cadastro_reserva": false,
+   "salario": 16104.5,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "28/12/2026 a05/01/2027",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
   },
   {
    "id": "23cda05cb988f5c7",
@@ -12212,29 +12278,6 @@
    "novo": false
   },
   {
-   "id": "14bee16767a33785",
-   "orgao": "CRC - Conselho Regional de Contabilidade de Pernambuco",
-   "titulo": "CRC-PE abre concurso público com vagas para níveis médio e superior em Recife",
-   "url": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
-   "uf": "PE",
-   "uf_nome": "Pernambuco",
-   "vagas": 4,
-   "cadastro_reserva": false,
-   "salario": 4908.39,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-19",
-   "prazo_texto": "19/01/2027",
-   "visto_em": "2026-12-07T22:57:25+00:00",
-   "novo": false
-  },
-  {
    "id": "9940a65ee5afe968",
    "orgao": "Prefeitura de Altinho",
    "titulo": "Prefeitura de Altinho - PE abre 50 vagas para cuidador escolar",
@@ -12398,6 +12441,29 @@
    "prazo_texto": "Prorrogado até07/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "f39aa160f3f1b440",
+   "orgao": "Prefeitura de Serra Talhada",
+   "titulo": "Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3052.4,
+   "salario_por_hora": false,
+   "cargos": "Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-26",
+   "prazo_texto": "26/12/2026",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
   },
   {
    "id": "7c1b475124492e73",
@@ -12730,6 +12796,31 @@
    "novo": false
   },
   {
+   "id": "9118701b0eceede4",
+   "orgao": "Prefeitura de São Julião",
+   "titulo": "Prefeitura de São Julião - PI retoma concurso público com 110 vagas efetivas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 110,
+   "cadastro_reserva": false,
+   "salario": 6000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-01-22",
+   "prazo_texto": "Reabertura de22/12/2026 a22/01/2027",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
+  },
+  {
    "id": "16b650f7721d6b01",
    "orgao": "Secretaria Municipal de Educação de Dom Expedito Lopes",
    "titulo": "Secretaria Municipal de Educação de Dom Expedito Lopes - PI abre seleção com 27 vagas",
@@ -12913,6 +13004,30 @@
    "prazo_texto": "Reaberto até07/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "2b0c2025be6b81bc",
+   "orgao": "Prefeitura de Passa e Fica",
+   "titulo": "Prefeitura de Passa e Fica - RN abre processo seletivo com 60 vagas em diversos níveis",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 60,
+   "cadastro_reserva": false,
+   "salario": 3000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "21 a29/12/2026",
+   "visto_em": "2026-12-17T21:17:19+00:00",
+   "novo": true
   },
   {
    "id": "40eec7d914637940",
