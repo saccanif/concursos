@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T21:48:10+00:00",
+ "gerado_em": "2026-12-17T02:30:02+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 575,
- "novos": 90,
- "encerrados": 1,
+ "total": 580,
+ "novos": 95,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "11e5c802b05d1017",
@@ -4036,6 +4036,29 @@
    "novo": false
   },
   {
+   "id": "c313e113de89386e",
+   "orgao": "Prefeitura de Itabira",
+   "titulo": "Prefeitura de Itabira - MG abre processo seletivo para áreas de saúde e administração",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itabira-mg-abre-processo-seletivo-para-areas-de-saude-e-administracao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 5184.57,
+   "salario_por_hora": false,
+   "cargos": "Especialista em Saúde, Analista, Assistente Técnico Especializado",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "21/12/2026 a04/01/2027",
+   "visto_em": "2026-12-17T02:30:02+00:00",
+   "novo": true
+  },
+  {
    "id": "8b72186e70cb4e19",
    "orgao": "Prefeitura de Itamarandiba",
    "titulo": "Prefeitura de Itamarandiba - MG abre seleção para o cargo de motorista",
@@ -5626,6 +5649,28 @@
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-11-05T18:47:57+00:00",
    "novo": false
+  },
+  {
+   "id": "c33838f6d3178dee",
+   "orgao": "HIFA - Hospital Materno Infantil Francisco de Assis",
+   "titulo": "Hospital Materno Infantil Francisco de Assis - ES abre 11 vagas para residência multiprofissional",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 4106.09,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-17T02:30:02+00:00",
+   "novo": true
   },
   {
    "id": "01cbc9f7cd15ffe3",
@@ -8918,6 +8963,31 @@
    "novo": true
   },
   {
+   "id": "121fc7dce2ae3c26",
+   "orgao": "Prefeitura de Ituporanga",
+   "titulo": "Prefeitura de Ituporanga - SC abre três novos editais para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 22234.71,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-17",
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "17 a30/12/2026",
+   "visto_em": "2026-12-17T02:30:02+00:00",
+   "novo": true
+  },
+  {
    "id": "ec27dce0e75d73c6",
    "orgao": "Prefeitura de Jacinto Machado",
    "titulo": "Município de Jacinto Machado - SC abre 4 processos seletivos com 94 vagas e salários de até R$ 16 mil",
@@ -9937,6 +10007,28 @@
    "prazo_texto": "25/02/2027",
    "visto_em": "2026-11-24T00:57:44+00:00",
    "novo": false
+  },
+  {
+   "id": "18f2f6fbdfa3abd3",
+   "orgao": "UNESC - Universidade do Extremo Sul Catarinense",
+   "titulo": "UNESC - SC abre 36 vagas de residência multiprofissional com bolsa superior a R$ 4 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/unesc-sc-abre-36-vagas-de-residencia-multiprofissional-com-bolsa-superior-a-4-mil",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 36,
+   "cadastro_reserva": false,
+   "salario": 4106.09,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-04",
+   "prazo_texto": "04/02/2027",
+   "visto_em": "2026-12-17T02:30:02+00:00",
+   "novo": true
   },
   {
    "id": "8ed478f58d5cc3c1",
@@ -12296,7 +12388,7 @@
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-governador-eugenio-barros-ma-abre-selecao-para-diversas-areas-com-salarios-de-ate-2120",
    "uf": "MA",
    "uf_nome": "Maranhão",
-   "vagas": 125,
+   "vagas": 174,
    "cadastro_reserva": false,
    "salario": 2120.0,
    "salario_por_hora": false,
@@ -12382,6 +12474,28 @@
    "prazo_texto": "24/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "ea5dd1b80f183819",
+   "orgao": "SEMED - Secretaria Municipal de Educação de São Luís",
+   "titulo": "SEMED de São Luís - MA abre seletivo para banco de até 350 gestores escolares",
+   "url": "https://www.pciconcursos.com.br/noticias/semed-de-sao-luis-ma-abre-seletivo-para-banco-de-ate-350-gestores-escolares",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 8612.22,
+   "salario_por_hora": false,
+   "cargos": "Diretor de Unidade de Ensino, Diretor-Adjunto de Unidade de Ensino",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-17",
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "17 a30/12/2026",
+   "visto_em": "2026-12-17T02:30:02+00:00",
+   "novo": true
   },
   {
    "id": "4c0c5b1e1e2183d2",
