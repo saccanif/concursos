@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T09:58:33+00:00",
+ "gerado_em": "2026-12-17T16:39:24+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 542,
- "novos": 95,
- "encerrados": 41,
+ "total": 557,
+ "novos": 64,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "11e5c802b05d1017",
@@ -25,7 +25,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "245ef79c5e2829f8",
@@ -188,7 +188,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0a622c3040c97fd0",
@@ -234,7 +234,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3735b0d0f7e148dc",
@@ -305,7 +305,7 @@
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "18 a27/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "69c46c77d3a9142c",
@@ -327,7 +327,7 @@
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "18 a27/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3f677d8356fb943d",
@@ -395,7 +395,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2fba19c9279aac8d",
@@ -783,6 +783,30 @@
    "novo": false
   },
   {
+   "id": "d8c98191ba59d3df",
+   "orgao": "Prefeitura de Álvares Florence",
+   "titulo": "Prefeitura de Álvares Florence - SP abre processo seletivo para diversos níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alvares-florence-sp-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 8,
+   "cadastro_reserva": false,
+   "salario": 2860.34,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "11/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "b9bfe49734493066",
    "orgao": "Prefeitura de Anhumas",
    "titulo": "Prefeitura de Anhumas - SP abre processo seletivo para Agente de Desenvolvimento Infantil",
@@ -803,6 +827,52 @@
    "prazo_texto": "27/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "a678683a3cc3f57a",
+   "orgao": "Prefeitura de Aparecida",
+   "titulo": "Prefeitura de Aparecida - SP abre concurso público com 15 vagas e salários de até R$ 7.607,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-concurso-publico-com-15-vagas-e-salarios-de-ate-7607",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 15,
+   "cadastro_reserva": false,
+   "salario": 7607.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
+   "id": "5eab679f88b03178",
+   "orgao": "Prefeitura de Aparecida",
+   "titulo": "Prefeitura de Aparecida - SP abre seleção para Agente de Combate às Endemias",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-selecao-para-agente-de-combate-as-endemias",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
   },
   {
    "id": "007d352c37696f7d",
@@ -899,7 +969,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a31afb1a29ec47a5",
@@ -1512,6 +1582,28 @@
    "novo": false
   },
   {
+   "id": "3a96240e5a9ade2a",
+   "orgao": "Prefeitura de Itapira",
+   "titulo": "Prefeitura de Itapira - SP abre concurso público para cadastro reserva de nível médio",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-publico-para-cadastro-reserva-de-nivel-medio",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-02-04",
+   "prazo_texto": "04/01 a04/02/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "0739801aa85899a1",
    "orgao": "Prefeitura de Itupeva",
    "titulo": "Prefeitura de Itupeva - SP abre concurso com 7 vagas e salários de até R$ 5.009,64",
@@ -1671,7 +1763,7 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "19/12/2026 a17/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b4819306fc1ee635",
@@ -2655,7 +2747,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a57b10f402366efb",
@@ -2677,7 +2769,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3f6a8a5539b15fdc",
@@ -4077,7 +4169,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0b8f0603b42653da",
@@ -4217,7 +4309,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "68268781c6e8e97d",
@@ -4262,7 +4354,7 @@
    "inscricoes_ate": "2026-12-22",
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1fa4bd405aa29e00",
@@ -4635,7 +4727,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "21 a23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "02b699512be03d5a",
@@ -4780,7 +4872,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0e7f39841b552781",
@@ -4851,7 +4943,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "db678a6373d20c3b",
@@ -5151,7 +5243,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d9797ef82cbd1da4",
@@ -5196,6 +5288,29 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "Reaberto até17/12/2026",
    "visto_em": "2026-12-16T12:29:01+00:00",
+   "novo": true
+  },
+  {
+   "id": "4dc63e4ad6aaeca1",
+   "orgao": "Secretaria Municipal de Educação de Jequitinhonha",
+   "titulo": "Prefeitura de Jequitinhonha - MG abre processo seletivo para profissionais da educação de nível médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequitinhonha-mg-abre-processo-seletivo-para-profissionais-da-educacao-de-nivel-medio-e-superior",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": true
   },
   {
@@ -5353,7 +5468,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f24294b1c36b665e",
@@ -5419,7 +5534,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a9e0e2d7df552617",
@@ -5465,7 +5580,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e36a2184aca41102",
@@ -5489,7 +5604,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8f965ffa85a41fc1",
@@ -5558,7 +5673,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8775b3cc8f5432b1",
@@ -5603,7 +5718,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "490748cb5bb540bf",
@@ -5793,6 +5908,28 @@
    "novo": false
   },
   {
+   "id": "314cf29059ce1955",
+   "orgao": "Prefeitura de Sooretama",
+   "titulo": "Prefeitura de Sooretama - ES abre processo seletivo para operador de máquina",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-operador-de-maquina",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 13,
+   "cadastro_reserva": false,
+   "salario": 3335.0,
+   "salario_por_hora": false,
+   "cargos": "Operador de Máquina",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "21 a28/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "d02acb5988de4466",
    "orgao": "Prefeitura de Vila Pavão",
    "titulo": "Prefeitura de Vila Pavão - ES abre processo seletivo para cadastro reserva na educação",
@@ -5927,7 +6064,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a1dacc4872996a05",
@@ -5949,7 +6086,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "17afd13ff1f9f76a",
@@ -5972,7 +6109,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "be39837055898fb6",
@@ -6153,7 +6290,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1fabc64953bccc12",
@@ -6360,7 +6497,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "18/12/2026 a14/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9cd0e2ba7bc7d4fc",
@@ -6739,6 +6876,53 @@
    "novo": false
   },
   {
+   "id": "fbc19e93abef7ec0",
+   "orgao": "UEM - Universidade Estadual de Maringá",
+   "titulo": "UEM - PR abre concurso público com 60 vagas em diferentes áreas profissionais",
+   "url": "https://www.pciconcursos.com.br/noticias/uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 60,
+   "cadastro_reserva": false,
+   "salario": 7997.72,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-02-12",
+   "inscricoes_ate": "2027-03-04",
+   "prazo_texto": "12/02 a04/03/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
+   "id": "c11fb773664e7ac2",
+   "orgao": "FHSTE - Fundação Hospitalar Santa Terezinha de Erechim",
+   "titulo": "Fundação Hospitalar Santa Terezinha de Erechim - RS abre seleção para cadastro reserva e preenchimento imediato",
+   "url": "https://www.pciconcursos.com.br/noticias/fundacao-hospitalar-santa-terezinha-de-erechim-rs-abre-selecao-para-cadastro-reserva-e-preenchimento-imediato",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2886.92,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Copa e Cozinha, Auxiliar de Serviços Gerais, Cozinheiro",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "5ba61b85d6054f6d",
    "orgao": "FMS-SL - Fundação Municipal de Saúde de São Leopoldo",
    "titulo": "FMS de São Leopoldo - RS abre seleção com 23 vagas e salários de até R$ 19.574,72",
@@ -6967,7 +7151,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ef40514a76e964dd",
@@ -7013,7 +7197,7 @@
    "inscricoes_ate": "2026-12-25",
    "prazo_texto": "25/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "59e86b869232c27c",
@@ -7193,6 +7377,31 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
+   "novo": false
+  },
+  {
+   "id": "851edd02d2baac1a",
+   "orgao": "Prefeitura de Jaquirana",
+   "titulo": "Prefeitura de Jaquirana - RS abre concurso com 66 vagas e salários de até R$ 11.023,87",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaquirana-rs-abre-concurso-com-66-vagas-e-salarios-de-ate-11023",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 66,
+   "cadastro_reserva": false,
+   "salario": 11023.87,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "10/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": true
   },
   {
@@ -7429,6 +7638,28 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "d39bf108daeec831",
+   "orgao": "Prefeitura de São Sebastião do Caí",
+   "titulo": "Prefeitura de São Sebastião do Caí - RS abre processo seletivo para Fiscal Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3657.02,
+   "salario_por_hora": false,
+   "cargos": "Fiscal Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-17",
+   "prazo_texto": "17/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
   },
   {
    "id": "136314be2070af60",
@@ -7806,6 +8037,28 @@
    "novo": false
   },
   {
+   "id": "ec1c73d16daf1c18",
+   "orgao": "Consórcio Intermunicipal do Serviço Socioassistencial de Alta Complexidade, Casa Lar Pequeno Príncipe",
+   "titulo": "Casa Lar Pequeno Príncipe - SC abre processo seletivo para cargo de psicóloga com salário de R$ 4.942,63",
+   "url": "https://www.pciconcursos.com.br/noticias/casa-lar-pequeno-principe-sc-abre-processo-seletivo-para-cargo-de-psicologa-com-salario-de-4942",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 4942.63,
+   "salario_por_hora": false,
+   "cargos": "Psicóloga",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "6933afe5158a483d",
    "orgao": "FEBE - Fundação Educacional de Brusque",
    "titulo": "FEBE - SC abre processo seletivo para cargo de nível superior",
@@ -7936,7 +8189,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a2de708e2cda979c",
@@ -8367,7 +8620,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "014a96c10e366c41",
@@ -9572,7 +9825,7 @@
    "inscricoes_ate": "2026-12-24",
    "prazo_texto": "24/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fd57ab958062bb61",
@@ -9854,7 +10107,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b4c7823d58dc1ef3",
@@ -10174,7 +10427,7 @@
    "inscricoes_ate": "2027-02-22",
    "prazo_texto": "18/01 a22/02/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e93aa3a5003ed163",
@@ -10270,7 +10523,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "04 a12/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "51f27916eb76c068",
@@ -10617,9 +10870,10 @@
    "salario": 3242.0,
    "salario_por_hora": false,
    "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias, Microscopista",
-   "escolaridade": "Ensino Médio",
+   "escolaridade": "Médio / Técnico",
    "niveis": [
-    "Médio"
+    "Médio",
+    "Técnico"
    ],
    "inscricoes_de": null,
    "inscricoes_ate": "2026-12-23",
@@ -10723,7 +10977,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "04 a11/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5fcf70c7eda1efb7",
@@ -10746,7 +11000,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "13/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6cf4e690d7f4afca",
@@ -10838,7 +11092,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "029e9fe54fc8e53e",
@@ -10979,6 +11233,30 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "cfb2d4f4ecbf946f",
+   "orgao": "SEMECD - Secretaria Municipal de Educação, Cultura e Desporto",
+   "titulo": "SEMECD de Uiramutã - RR abre 337 vagas em processos seletivos para educação",
+   "url": "https://www.pciconcursos.com.br/noticias/semecd-de-uiramuta-rr-abre-337-vagas-em-processos-seletivos-para-educacao",
+   "uf": "RR",
+   "uf_nome": "Roraima",
+   "vagas": 337,
+   "cadastro_reserva": false,
+   "salario": 3847.97,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "28 a30/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
   },
   {
    "id": "6cc33da7b4cac246",
@@ -11210,6 +11488,31 @@
    "prazo_texto": "Reaberto até28/12/2026",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "cccc95e18a181114",
+   "orgao": "CGIRS-RMS - Consórcio de Gestão Integrada de Resíduos Sólidos da Região Metropolitana de Sobral",
+   "titulo": "CGIRS-RMS - CE abre processo seletivo com 32 vagas e cadastro reserva em diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/cgirs-rms-ce-abre-processo-seletivo-com-32-vagas-e-cadastro-reserva-em-diversas-areas",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 32,
+   "cadastro_reserva": false,
+   "salario": 3300.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
   },
   {
    "id": "c43f27201762529a",
@@ -11557,6 +11860,28 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "18 a23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
+   "novo": false
+  },
+  {
+   "id": "9af3612ecaa39b83",
+   "orgao": "SME - Secretaria Municipal de Educação de Guaraciaba do Norte",
+   "titulo": "Guaraciaba do Norte - CE abre seleção para apoio escolar e suporte pedagógico",
+   "url": "https://www.pciconcursos.com.br/noticias/guaraciaba-do-norte-ce-abre-selecao-para-apoio-escolar-e-suporte-pedagogico",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar, Auxiliar de Suporte Pedagógico",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-18",
+   "prazo_texto": "18/12/2026",
+   "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": true
   },
   {
@@ -11910,6 +12235,28 @@
    "novo": false
   },
   {
+   "id": "9940a65ee5afe968",
+   "orgao": "Prefeitura de Altinho",
+   "titulo": "Prefeitura de Altinho - PE abre 50 vagas para cuidador escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altinho-pe-abre-50-vagas-para-cuidador-escolar",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 50,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Cuidador Escolar (Profissional de Apoio)",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "23/12/2026 a08/01/2027",
+   "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
    "id": "242ec26565018342",
    "orgao": "Prefeitura de Custódia",
    "titulo": "Prefeitura de Custódia - PE abre concurso público com diversas vagas",
@@ -12050,7 +12397,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "Prorrogado até07/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7c1b475124492e73",
@@ -12141,7 +12488,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d043f38b4c9b69f5",
@@ -12166,7 +12513,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4270361e49f32d21",
@@ -12494,7 +12841,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4c66c7f8333fc99f",
@@ -12590,7 +12937,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "903c8304ef83b601",
