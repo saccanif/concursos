@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T21:17:19+00:00",
+ "gerado_em": "2026-12-18T00:42:05+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 562,
- "novos": 73,
- "encerrados": 4,
+ "total": 567,
+ "novos": 72,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "11e5c802b05d1017",
@@ -48,6 +48,28 @@
    "prazo_texto": "17/12/2026",
    "visto_em": "2026-11-13T22:41:36+00:00",
    "novo": false
+  },
+  {
+   "id": "3e832b0f3be37ef9",
+   "orgao": "Marinha do Brasil",
+   "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 1000,
+   "cadastro_reserva": false,
+   "salario": 2505.1,
+   "salario_por_hora": false,
+   "cargos": "Militar da ativa",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-25",
+   "inscricoes_ate": "2027-02-24",
+   "prazo_texto": "25/01 a24/02/2027",
+   "visto_em": "2026-12-18T00:42:05+00:00",
+   "novo": true
   },
   {
    "id": "98fe5a22a0a53be6",
@@ -259,7 +281,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "21/12/2026 a03/02/2027",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ee2864d87572b9af",
@@ -2076,6 +2098,31 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "5fb6c48fcac0df4e",
+   "orgao": "Prefeitura de Santópolis do Aguapeí",
+   "titulo": "Prefeitura de Santópolis do Aguapeí - SP abre concurso e processo seletivo para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3708.83,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-09",
+   "prazo_texto": "21/12/2026 a09/01/2027",
+   "visto_em": "2026-12-18T00:42:05+00:00",
+   "novo": true
   },
   {
    "id": "19f1d200067c111e",
@@ -5241,7 +5288,7 @@
    "inscricoes_ate": "2026-12-17",
    "prazo_texto": "Reaberto até17/12/2026",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4dc63e4ad6aaeca1",
@@ -5601,7 +5648,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Reaberto até21/12/2026",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0d2ef45ed98a243d",
@@ -6496,7 +6543,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "21/12/2026 a03/02/2027",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "89d98a12e27b1827",
@@ -8287,6 +8334,30 @@
    "novo": false
   },
   {
+   "id": "528458a8eb3de974",
+   "orgao": "Prefeitura de Anita Garibaldi",
+   "titulo": "Prefeitura de Anita Garibaldi - SC abre processo seletivo para diversos níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 4668.99,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "23/12/2026 a08/01/2027",
+   "visto_em": "2026-12-18T00:42:05+00:00",
+   "novo": true
+  },
+  {
    "id": "0087b38128f7f01b",
    "orgao": "Prefeitura de Antônio Carlos",
    "titulo": "Prefeitura de Antônio Carlos - SC abre processo seletivo com salários de até R$ 5.130,63",
@@ -8879,6 +8950,31 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
+  },
+  {
+   "id": "304926ba8c68d36b",
+   "orgao": "Prefeitura de Maracajá",
+   "titulo": "Prefeitura de Maracajá - SC abre processo seletivo com 29 vagas e salários de até R$ 9.807,87",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 29,
+   "cadastro_reserva": false,
+   "salario": 9807.87,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-18T00:42:05+00:00",
+   "novo": true
   },
   {
    "id": "24823d266e047357",
@@ -9553,6 +9649,28 @@
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "274d6b89e1a1aa13",
+   "orgao": "Secretaria Municipal de Assistência Social de Braço do Norte",
+   "titulo": "Prefeitura de Braço do Norte - SC abre vaga para orientador social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-norte-sc-abre-vaga-para-orientador-social",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3796.74,
+   "salario_por_hora": false,
+   "cargos": "Orientador Social",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-18",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "18/12/2026 a08/01/2027",
+   "visto_em": "2026-12-18T00:42:05+00:00",
+   "novo": true
   },
   {
    "id": "cd67ef88bf9c3c21",
@@ -10898,7 +11016,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4a830ddd7bd99bd9",
@@ -11904,7 +12022,7 @@
    "inscricoes_ate": "2026-12-18",
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-16T12:29:01+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f38ae106b37e3d2c",
