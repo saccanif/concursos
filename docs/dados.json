@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-18T18:58:30+00:00",
+ "gerado_em": "2026-12-18T22:50:59+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 562,
- "novos": 72,
+ "total": 579,
+ "novos": 87,
  "encerrados": 1,
  "concursos": [
   {
@@ -69,6 +69,31 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "21/12/2026 a04/02/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
+   "novo": true
+  },
+  {
+   "id": "02e6095ecd17dd2d",
+   "orgao": "BERTPREV - Instituto de Previdência Social dos Servidores Públicos do Município de Bertioga",
+   "titulo": "BERTPREV - SP abre concurso público com salários de até R$ 5.818,36",
+   "url": "https://www.pciconcursos.com.br/noticias/bertprev-sp-abre-concurso-publico-com-salarios-de-ate-5818",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 5818.36,
+   "salario_por_hora": false,
+   "cargos": "Agente Administrativo, Técnico em Contabilidade, Contador",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-01-26",
+   "prazo_texto": "22/12/2026 a26/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
    "novo": true
   },
   {
@@ -668,6 +693,28 @@
    "novo": false
   },
   {
+   "id": "419112ebb64901e2",
+   "orgao": "IMPREV - Instituto Municipal de Previdência de Viradouro",
+   "titulo": "IMPREV Viradouro - SP abre concurso para Analista Previdenciário",
+   "url": "https://www.pciconcursos.com.br/noticias/imprev-viradouro-sp-abre-concurso-para-analista-previdenciario",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 4000.0,
+   "salario_por_hora": false,
+   "cargos": "Analista Previdenciário",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-22",
+   "prazo_texto": "21/12/2026 a22/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "7dddd3cdd72c45f7",
    "orgao": "IPA - Instituto de Pesquisas Ambientais",
    "titulo": "IPA - SP abre concurso público para pesquisadores científicos",
@@ -1131,6 +1178,31 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
+   "id": "4615a452391bfbdc",
+   "orgao": "Prefeitura de Capela do Alto",
+   "titulo": "Prefeitura de Capela do Alto - SP abre concurso com 24 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-24-vagas-e-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 24,
+   "cadastro_reserva": false,
+   "salario": 5905.07,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
    "novo": true
   },
   {
@@ -2336,6 +2408,29 @@
    "novo": false
   },
   {
+   "id": "00911bc055109c67",
+   "orgao": "Prefeitura de Sorocaba",
+   "titulo": "Prefeitura de Sorocaba - SP abre concurso com 37 vagas e salários de até R$ 9.842,77",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 37,
+   "cadastro_reserva": false,
+   "salario": 9842.77,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-02-12",
+   "prazo_texto": "06/01 a12/02/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "b90fcd009f6f8fff",
    "orgao": "Prefeitura de Taiaçu",
    "titulo": "Prefeitura de Taiaçu - SP abre concurso público com salários de R$ 5.130,63 na área da educação",
@@ -2406,6 +2501,31 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
+  },
+  {
+   "id": "6ea09ee51ac34a3d",
+   "orgao": "Prefeitura de Tatuí",
+   "titulo": "Prefeitura de Tatuí - SP abre concurso público com 40 vagas e salários de até R$ 18.960,98",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tatui-sp-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-18960",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 40,
+   "cadastro_reserva": false,
+   "salario": 18960.98,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-18",
+   "inscricoes_ate": "2027-02-15",
+   "prazo_texto": "18/01 a15/02/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "97a661fc08df8a58",
@@ -2543,7 +2663,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-17T09:58:33+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c07ef68ae9778b9f",
@@ -3173,6 +3293,29 @@
    "prazo_texto": "28/12/2026 a04/02/2027",
    "visto_em": "2026-10-27T20:07:10+00:00",
    "novo": false
+  },
+  {
+   "id": "244b3fe7f3aead7b",
+   "orgao": "Câmara de Juvenília",
+   "titulo": "Câmara de Juvenília - MG abre concurso público com vagas para diversos níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-juvenilia-mg-abre-concurso-publico-com-vagas-para-diversos-niveis-de-escolaridade",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 1900.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2027-03-04",
+   "inscricoes_ate": "2027-04-02",
+   "prazo_texto": "04/03 a02/04/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "ee13e4996fbf8c83",
@@ -4604,7 +4747,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "21 a28/12/2026",
    "visto_em": "2026-12-17T09:58:33+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "87bbdd45fdc3d4a8",
@@ -5323,6 +5466,28 @@
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "28cb2b6098bed2fd",
+   "orgao": "Câmara de Cachoeiro de Itapemirim",
+   "titulo": "Câmara de Cachoeiro de Itapemirim - ES prorroga concurso público com salários de até R$ 7.046,62",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-cachoeiro-de-itapemirim-es-prorroga-concurso-publico-com-salarios-de-ate-7046",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 15,
+   "cadastro_reserva": false,
+   "salario": 7046.62,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "Prorrogado até14/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "c33838f6d3178dee",
@@ -6376,15 +6541,15 @@
    "novo": false
   },
   {
-   "id": "89d98a12e27b1827",
+   "id": "4c24199a2d21963d",
    "orgao": "Prefeitura de Mallet",
-   "titulo": "Prefeitura de Mallet - PR abre seleção para Assistente Social com salário de R$ 5.501,10",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-selecao-para-assistente-social-com-salario-de-5501",
+   "titulo": "Prefeitura de Mallet - PR abre seleção para Assistente Social com salário de R$ 5.051,10",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-selecao-para-assistente-social-com-salario-de-5051",
    "uf": "PR",
    "uf_nome": "Paraná",
    "vagas": 1,
    "cadastro_reserva": false,
-   "salario": 5501.1,
+   "salario": 5051.1,
    "salario_por_hora": false,
    "cargos": "Assistente Social",
    "escolaridade": "Superior",
@@ -6394,8 +6559,8 @@
    "inscricoes_de": "2027-01-05",
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "05 a12/01/2027",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "9427f51e19ccdd90",
@@ -7345,6 +7510,29 @@
    "novo": false
   },
   {
+   "id": "94ca410df41aeb0d",
+   "orgao": "Prefeitura de Nova Petrópolis",
+   "titulo": "Prefeitura de Nova Petrópolis - RS abre processo seletivo para motorista e professor de alemão",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-petropolis-rs-abre-processo-seletivo-para-motorista-e-professor-de-alemao",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3180.08,
+   "salario_por_hora": false,
+   "cargos": "Motorista, Professor",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "21 a29/12/2026",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "5069c06908c3a99b",
    "orgao": "Prefeitura de Paraí",
    "titulo": "Prefeitura de Paraí - RS abre seleção com salários de até R$ 7,3 mil",
@@ -7555,6 +7743,29 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "082900d266d1999a",
+   "orgao": "Prefeitura de São Vicente do Sul",
+   "titulo": "Prefeitura de São Vicente do Sul - RS abre seleção para profissionais da educação com 28 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-vicente-do-sul-rs-abre-selecao-para-profissionais-da-educacao-com-28-vagas-e-cadastro-reserva",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 28,
+   "cadastro_reserva": false,
+   "salario": 6971.06,
+   "salario_por_hora": false,
+   "cargos": "Professor, Supervisor Escolar",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "21 a28/12/2026",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "136314be2070af60",
@@ -7819,6 +8030,28 @@
    "novo": false
   },
   {
+   "id": "82667b105391f143",
+   "orgao": "AMUREL - Associação de Municípios da Região de Laguna",
+   "titulo": "AMUREL - SC abre processo seletivo com salários de R$ 13.668,31 para profissionais de nível superior",
+   "url": "https://www.pciconcursos.com.br/noticias/amurel-sc-abre-processo-seletivo-com-salarios-de-13668-para-profissionais-de-nivel-superior",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 13668.31,
+   "salario_por_hora": false,
+   "cargos": "Engenheiro Civil, Engenheiro Agrimensor, Arquiteto e Urbanista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-01-24",
+   "prazo_texto": "22/12/2026 a24/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "935ffea7b06544b9",
    "orgao": "Câmara de Águas Frias",
    "titulo": "Câmara de Águas Frias - SC abre concurso para Tesoureiro, Contador e Controle Interno",
@@ -7888,6 +8121,28 @@
    "novo": false
   },
   {
+   "id": "c81e7bd1f6bdf9f6",
+   "orgao": "Câmara de Vereadores do Município de Vidal Ramos",
+   "titulo": "Câmara de Vidal Ramos - SC abre processo seletivo para Auxiliar de Serviços Gerais",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-vidal-ramos-sc-abre-processo-seletivo-para-auxiliar-de-servicos-gerais",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2526.36,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Serviços Gerais",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-28",
+   "prazo_texto": "21/12/2026 a28/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "b06caaeabf7530a5",
    "orgao": "CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI",
    "titulo": "CIM-AMFRI - SC abre processo seletivo com salários de R$ 11.569,13 para nível superior",
@@ -7929,6 +8184,28 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-17T16:39:24+00:00",
+   "novo": true
+  },
+  {
+   "id": "4b8e98e75fa87dab",
+   "orgao": "FAMAT - Fundação do Meio Ambiente de Tijucas",
+   "titulo": "FAMAT - SC abre concurso público e processo seletivo para profissionais de nível superior com iniciais de R$ 2.786,65",
+   "url": "https://www.pciconcursos.com.br/noticias/famat-sc-abre-concurso-publico-e-processo-seletivo-para-profissionais-de-nivel-superior-com-iniciais-de-2786",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 2786.65,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-27",
+   "prazo_texto": "28/12/2026 a27/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
    "novo": true
   },
   {
@@ -9173,6 +9450,31 @@
    "novo": false
   },
   {
+   "id": "bbda050f5d88e7bf",
+   "orgao": "Prefeitura de São João do Itaperiú",
+   "titulo": "Prefeitura de São João do Itaperiú - SC abre processo seletivo com 161 vagas e cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-itaperiu-sc-abre-processo-seletivo-com-161-vagas-e-cadastro-de-reserva",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 161,
+   "cadastro_reserva": false,
+   "salario": 18749.08,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "20/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "49618ecad46ee688",
    "orgao": "Prefeitura de São Martinho",
    "titulo": "Prefeitura de São Martinho - SC abre processo seletivo para cadastro de reserva em diversas áreas",
@@ -9218,6 +9520,30 @@
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "6f5ea9504c76d63b",
+   "orgao": "Prefeitura de Schroeder",
+   "titulo": "Prefeitura de Schroeder - SC abre processo seletivo para 23 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-processo-seletivo-para-23-vagas-na-educacao",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 23,
+   "cadastro_reserva": false,
+   "salario": 5643.69,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "04 a12/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "dc876de61f91d4ac",
@@ -9434,6 +9760,28 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "999c4e4bb1b6c31a",
+   "orgao": "Prefeitura de Xavantina",
+   "titulo": "Prefeitura de Xavantina - SC abre seleção para auxiliar de odontólogo com salários de até R$ 3.060,04",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-xavantina-sc-abre-selecao-para-auxiliar-de-odontologo-com-salarios-de-ate-3060",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3060.04,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Odontólogo",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "21/12/2026 a05/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "eef6eaa2ab0588f6",
@@ -10429,6 +10777,29 @@
    "novo": false
   },
   {
+   "id": "63eb19fe804504fd",
+   "orgao": "SMDHASTH - Secretaria Municipal de Direitos Humanos, Assistência Social, Trabalho e Habitação de Caracol",
+   "titulo": "Prefeitura de Caracol - MS abre 25 vagas com salários de até R$ 5.449,69",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caracol-ms-abre-25-vagas-com-salarios-de-ate-5449",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": 25,
+   "cadastro_reserva": false,
+   "salario": 5449.69,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-12",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "12 a14/01/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
    "id": "2657afbcad2cdf48",
    "orgao": "Prefeitura de Barra do Garças",
    "titulo": "Prefeitura de Barra do Garças - MT abre concurso público para médicos",
@@ -10973,7 +11344,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "22/12/2026 a08/01/2027",
    "visto_em": "2026-12-17T09:58:33+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cd342330adb49212",
@@ -11509,6 +11880,28 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "91bcdba783d72bc6",
+   "orgao": "CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia",
+   "titulo": "CREF13 - BA abre concurso público com salários de até R$ 3.851,00 em Salvador",
+   "url": "https://www.pciconcursos.com.br/noticias/cref13-ba-abre-concurso-publico-com-salarios-de-ate-3851-em-salvador",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 3851.0,
+   "salario_por_hora": false,
+   "cargos": "Advogado, Agente de Orientação e Fiscalização, Assistente Financeiro",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-02-11",
+   "prazo_texto": "04/01 a11/02/2027",
+   "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
   },
   {
    "id": "bfcd0a171f11f6ed",
