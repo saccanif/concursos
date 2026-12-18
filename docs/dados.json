@@ -1,20 +1,20 @@
 {
- "gerado_em": "2026-12-18T13:57:48+00:00",
+ "gerado_em": "2026-12-18T18:58:30+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 542,
- "novos": 56,
- "encerrados": 0,
+ "total": 562,
+ "novos": 72,
+ "encerrados": 1,
  "concursos": [
   {
-   "id": "11e5c802b05d1017",
+   "id": "948c494d0f127692",
    "orgao": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
-   "titulo": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 15.750,00",
-   "url": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
+   "titulo": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 17.269,66",
+   "url": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269",
    "uf": "NACIONAL",
    "uf_nome": "Nacional",
    "vagas": 500,
    "cadastro_reserva": false,
-   "salario": 15750.0,
+   "salario": 17269.66,
    "salario_por_hora": false,
    "cargos": "Médico",
    "escolaridade": "Superior",
@@ -24,8 +24,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
-   "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": false
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "3e832b0f3be37ef9",
@@ -69,6 +69,28 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "21/12/2026 a04/02/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
+   "novo": true
+  },
+  {
+   "id": "e0616ee22a742353",
+   "orgao": "Câmara de Alumínio",
+   "titulo": "Câmara de Alumínio - SP abre concurso público para o cargo de Contador",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-aluminio-sp-abre-concurso-publico-para-o-cargo-de-contador",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6890.0,
+   "salario_por_hora": false,
+   "cargos": "Contador",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-22",
+   "prazo_texto": "11/01 a22/02/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
    "novo": true
   },
   {
@@ -187,6 +209,29 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
    "novo": false
+  },
+  {
+   "id": "d4df3924b51f5028",
+   "orgao": "CDHU - Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo",
+   "titulo": "CDHU - SP abre concurso público com 100 vagas e salários de até R$ 16.388,66",
+   "url": "https://www.pciconcursos.com.br/noticias/cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 100,
+   "cadastro_reserva": false,
+   "salario": 16388.66,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-18",
+   "prazo_texto": "11/01 a18/02/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "c81ea8da3f77bd4b",
@@ -1067,6 +1112,28 @@
    "novo": false
   },
   {
+   "id": "a7e35a77f4088508",
+   "orgao": "Prefeitura de Capela do Alto",
+   "titulo": "Prefeitura de Capela do Alto - SP abre concurso com salário de R$ 3.242,00 para agentes de saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-salario-de-3242-para-agentes-de-saude",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "6c8f61d1dee00f32",
    "orgao": "Prefeitura de Catiguá",
    "titulo": "Prefeitura de Catiguá - SP abre concurso público com salários de até R$ 14.750,00",
@@ -1369,6 +1436,28 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-12-12T11:11:52+00:00",
    "novo": false
+  },
+  {
+   "id": "ff6deb78b055d2e9",
+   "orgao": "Prefeitura de Emilianópolis",
+   "titulo": "Prefeitura de Emilianópolis - SP abre processo seletivo para professores e enfermeiro",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-emilianopolis-sp-abre-processo-seletivo-para-professores-e-enfermeiro",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 4536.52,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "684f9caf02db4500",
@@ -2178,6 +2267,30 @@
    "novo": true
   },
   {
+   "id": "77e0bec74162fa3b",
+   "orgao": "Prefeitura de São Francisco",
+   "titulo": "Prefeitura de São Francisco - SP abre concurso com salários de até R$ 12.719,44",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-sp-abre-concurso-com-salarios-de-ate-12719",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 8,
+   "cadastro_reserva": false,
+   "salario": 12719.44,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "21/12/2026 a12/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "19f1d200067c111e",
    "orgao": "Prefeitura de São Miguel Arcanjo",
    "titulo": "Prefeitura de São Miguel Arcanjo - SP abre seleção para fonoaudiólogo com registro profissional",
@@ -2734,6 +2847,30 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-11-10T23:27:25+00:00",
    "novo": false
+  },
+  {
+   "id": "0929c80b472063f8",
+   "orgao": "SEMEDE - Secretaria Municipal de Educação, Esporte e Lazer de Rio das Ostras",
+   "titulo": "Rio das Ostras - RJ abre seleção na Educação com 650 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/rio-das-ostras-rj-abre-selecao-na-educacao-com-650-vagas-e-cadastro-reserva",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 650,
+   "cadastro_reserva": false,
+   "salario": 3544.31,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "21 a23/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "a57b10f402366efb",
@@ -3842,7 +3979,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "21/12/2026 a04/01/2027",
    "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d2953aee6bf0e370",
@@ -5207,7 +5344,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "386657e86577e0bd",
@@ -5370,6 +5507,29 @@
    "novo": false
   },
   {
+   "id": "f2c3eae3ac289981",
+   "orgao": "Prefeitura de Castelo",
+   "titulo": "Prefeitura de Castelo - ES abre processo seletivo para formação de cadastro reserva em diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3127.8,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "Prorrogado até21/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "8775b3cc8f5432b1",
    "orgao": "Prefeitura de Fundão",
    "titulo": "Prefeitura de Fundão - ES abre seleção para instrutores de nível médio e superior",
@@ -5413,6 +5573,50 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "cc81111daa48c785",
+   "orgao": "Prefeitura de Marataízes",
+   "titulo": "Prefeitura de Marataízes - ES abre seleção com 290 vagas para profissionais da educação com salários de até R$ 5.307,67",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-290-vagas-para-profissionais-da-educacao-com-salarios-de-ate-5307",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 290,
+   "cadastro_reserva": false,
+   "salario": 5307.67,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "23/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
+   "id": "e05753e7c1e330d9",
+   "orgao": "Prefeitura de Marataízes",
+   "titulo": "Prefeitura de Marataízes - ES abre seleção com 134 vagas para professores e pedagogos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-134-vagas-para-professores-e-pedagogos",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 134,
+   "cadastro_reserva": false,
+   "salario": 5307.67,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "23/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "c2b413b12e0ca5d0",
@@ -5692,6 +5896,29 @@
    "novo": false
   },
   {
+   "id": "e852937418da3d5e",
+   "orgao": "SEMED - Secretaria Municipal da Educação de Guarapari",
+   "titulo": "Guarapari - ES abre seleção temporária para auxiliar escolar e assistente administrativo",
+   "url": "https://www.pciconcursos.com.br/noticias/guarapari-es-abre-selecao-temporaria-para-auxiliar-escolar-e-assistente-administrativo",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1764.5,
+   "salario_por_hora": false,
+   "cargos": "Agente de Serviço Operacional I, Técnico Administrativo Contábil",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "23 a28/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "17afd13ff1f9f76a",
    "orgao": "Semed - Secretaria Municipal de Educação de Fundão",
    "titulo": "Prefeitura de Fundão - ES abre processo seletivo para cadastro reserva na educação",
@@ -5779,6 +6006,28 @@
    "prazo_texto": "18/12/2026",
    "visto_em": "2026-11-16T20:31:33+00:00",
    "novo": false
+  },
+  {
+   "id": "90ce59d318139a3e",
+   "orgao": "TJES - Tribunal de Justiça do Estado do Espírito Santo",
+   "titulo": "TJES - ES abre processo seletivo para o cargo de juiz leigo",
+   "url": "https://www.pciconcursos.com.br/noticias/tjes-es-abre-processo-seletivo-para-o-cargo-de-juiz-leigo",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Juiz leigo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-27",
+   "prazo_texto": "21/12/2026 a27/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "c27f1ed1f32e2745",
@@ -6313,6 +6562,29 @@
    "novo": false
   },
   {
+   "id": "982be69a72abf617",
+   "orgao": "Prefeitura de São João do Triunfo",
+   "titulo": "Prefeitura de São João do Triunfo - PR abre processo seletivo para saúde com salários de até R$ 5.794,18",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-triunfo-pr-abre-processo-seletivo-para-saude-com-salarios-de-ate-5794",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 5794.18,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-24",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "24/12/2026 a05/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "b6667fecd5aef4fc",
    "orgao": "Prefeitura de São Jorge do Ivaí",
    "titulo": "Prefeitura de São Jorge do Ivaí - PR abre concurso público com salários de até R$ 10.314,75",
@@ -6685,6 +6957,28 @@
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "aff9ab98d5cc828e",
+   "orgao": "Prefeitura de Arroio do Padre",
+   "titulo": "Prefeitura de Arroio do Padre - RS abre processo seletivo para enfermeiro",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 5884.5,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "21 a29/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "011ab01748207e6f",
@@ -7119,6 +7413,29 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-11-26T19:05:15+00:00",
    "novo": false
+  },
+  {
+   "id": "d75e4f905bdbabd5",
+   "orgao": "Prefeitura de Passo Fundo",
+   "titulo": "Prefeitura de Passo Fundo - RS abre seleção para profissionais de saúde com salários de até R$ 17.937,33",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passo-fundo-rs-abre-selecao-para-profissionais-de-saude-com-salarios-de-ate-17937",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 17937.33,
+   "salario_por_hora": false,
+   "cargos": "Médico especialista, Médico, Auxiliar em Saúde Bucal",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "28/12/2026 a05/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "bb034714c64974ad",
@@ -8296,7 +8613,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ec27dce0e75d73c6",
@@ -8440,6 +8757,30 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
+  },
+  {
+   "id": "26bf2f0315e2fce7",
+   "orgao": "Prefeitura de Major Vieira",
+   "titulo": "Major Vieira - SC abre seleção com cinco vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 23087.45,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "21/12/2026 a11/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "304926ba8c68d36b",
@@ -8951,6 +9292,29 @@
    "novo": false
   },
   {
+   "id": "90f829b0beb95142",
+   "orgao": "Prefeitura de Trombudo Central",
+   "titulo": "Prefeitura de Trombudo Central - SC abre processo seletivo na área da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-trombudo-central-sc-abre-processo-seletivo-na-area-da-educacao",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2330.71,
+   "salario_por_hora": false,
+   "cargos": "Professor, Auxiliar de Sala",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "8f8106d9194e2e8a",
    "orgao": "Prefeitura de Turvo",
    "titulo": "Prefeitura de Turvo - SC abre processo seletivo com salários de até R$ 3.809,96",
@@ -9319,7 +9683,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "04/02/2027",
    "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "92c9c77efd137578",
@@ -9737,6 +10101,56 @@
    "prazo_texto": "Reaberto até18/12/2026",
    "visto_em": "2026-11-25T23:39:55+00:00",
    "novo": false
+  },
+  {
+   "id": "e8ea43a1dd4de6a8",
+   "orgao": "Prefeitura de Silvânia",
+   "titulo": "Prefeitura de Silvânia - GO abre concurso público com 261 vagas imediatas e 783 em cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": 261,
+   "cadastro_reserva": false,
+   "salario": 4648.64,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-02-10",
+   "inscricoes_ate": "2027-03-04",
+   "prazo_texto": "10/02 a04/03/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
+   "id": "1b0222ea9e8327a9",
+   "orgao": "Prefeitura e Câmara de Inaciolândia",
+   "titulo": "Prefeitura e Câmara de Inaciolândia - GO reabrem inscrições para concurso com 74 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": 74,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-24",
+   "prazo_texto": "Reaberto até24/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "e84465f36e758aa7",
@@ -10937,6 +11351,28 @@
    "novo": true
   },
   {
+   "id": "b28f841c40ca7ce1",
+   "orgao": "PCTO - Polícia Civil do Estado do Tocantins",
+   "titulo": "Polícia Civil do Estado do Tocantins (PCTO) abre 452 vagas para nível superior",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "uf": "TO",
+   "uf_nome": "Tocantins",
+   "vagas": 452,
+   "cadastro_reserva": false,
+   "salario": 21901.7,
+   "salario_por_hora": false,
+   "cargos": "Oficial Investigador de Polícia Civil, Delegado de Polícia Civil, Perito Oficial de Polícia Civil",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-01",
+   "prazo_texto": "11/01 a01/02/2027",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
+  },
+  {
    "id": "3d53f07cedb4e6e2",
    "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de Santa Fé do Araguaia",
    "titulo": "Prefeitura de Santa Fé do Araguaia - TO abre concurso para o SAAE",
@@ -10982,6 +11418,30 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "575bea2abe364f30",
+   "orgao": "SEMED - Secretaria Municipal de Educação de Delmiro Gouveia",
+   "titulo": "SEMED de Delmiro Gouveia - AL abre seleção para 111 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/semed-de-delmiro-gouveia-al-abre-selecao-para-111-vagas-na-educacao",
+   "uf": "AL",
+   "uf_nome": "Alagoas",
+   "vagas": 111,
+   "cadastro_reserva": false,
+   "salario": 2200.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2026-12-27",
+   "prazo_texto": "22 a27/12/2026",
+   "visto_em": "2026-12-18T18:58:30+00:00",
+   "novo": true
   },
   {
    "id": "615bac337dfd4bdc",
@@ -11608,7 +12068,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4c0c5b1e1e2183d2",
