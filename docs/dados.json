@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-19T14:16:01+00:00",
+ "gerado_em": "2026-12-19T18:30:00+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 525,
- "novos": 67,
+ "total": 530,
+ "novos": 72,
  "encerrados": 0,
  "concursos": [
   {
@@ -1837,6 +1837,30 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "66841ba694b9be8c",
+   "orgao": "Prefeitura de Mendonça",
+   "titulo": "Prefeitura de Mendonça - SP abre processo seletivo para diversos cargos e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mendonca-sp-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3123.92,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "22/12/2026 a04/01/2027",
+   "visto_em": "2026-12-19T18:30:00+00:00",
+   "novo": true
   },
   {
    "id": "2f50c9d2cde6b204",
@@ -4853,6 +4877,30 @@
    "novo": false
   },
   {
+   "id": "50388c861145f04a",
+   "orgao": "Prefeitura de Virgem da Lapa",
+   "titulo": "Prefeitura de Virgem da Lapa - MG abre processo seletivo com 103 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 103,
+   "cadastro_reserva": false,
+   "salario": 5130.66,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "21/12/2026 a05/01/2027",
+   "visto_em": "2026-12-19T18:30:00+00:00",
+   "novo": true
+  },
+  {
    "id": "bf49f115166ec8aa",
    "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de Guanhães",
    "titulo": "SAAE de Guanhães - MG abre processo seletivo para o cargo de fiscal com salário de R$ 2.229,06",
@@ -4917,6 +4965,30 @@
    "prazo_texto": "20/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "959fd03088e57f00",
+   "orgao": "Secretaria Municipal de Educação de Itacarambi",
+   "titulo": "Prefeitura de Itacarambi - MG abre processo seletivo para cadastro reserva em diversos níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis-de-escolaridade",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-25",
+   "prazo_texto": "25/12/2026",
+   "visto_em": "2026-12-19T18:30:00+00:00",
+   "novo": true
   },
   {
    "id": "4dc63e4ad6aaeca1",
@@ -9600,6 +9672,30 @@
    "novo": true
   },
   {
+   "id": "6373c608f137db88",
+   "orgao": "Prefeitura de Terezópolis de Goiás, Fundo Municipal de Saúde e Fundo Municipal de Assistência Social",
+   "titulo": "Prefeitura de Terezópolis de Goiás - GO abre seleção para 37 vagas imediatas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terezopolis-de-goias-go-abre-selecao-para-37-vagas-imediatas-e-cadastro-reserva",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": 37,
+   "cadastro_reserva": false,
+   "salario": 4590.44,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "29 a30/12/2026",
+   "visto_em": "2026-12-19T18:30:00+00:00",
+   "novo": true
+  },
+  {
    "id": "1b0222ea9e8327a9",
    "orgao": "Prefeitura e Câmara de Inaciolândia",
    "titulo": "Prefeitura e Câmara de Inaciolândia - GO reabrem inscrições para concurso com 74 vagas",
@@ -10866,6 +10962,28 @@
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
+  },
+  {
+   "id": "3bd558a6fd2a9aa8",
+   "orgao": "Prefeitura de Riachão das Neves",
+   "titulo": "Prefeitura de Riachão das Neves - BA abre seleção para 9 vagas e cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 9,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-24",
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "24/12/2026 a10/01/2027",
+   "visto_em": "2026-12-19T18:30:00+00:00",
+   "novo": true
   },
   {
    "id": "20b5ea25c8e7ea87",
