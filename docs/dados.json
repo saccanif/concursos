@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-19T18:30:00+00:00",
+ "gerado_em": "2026-12-19T22:14:23+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 530,
- "novos": 72,
- "encerrados": 0,
+ "total": 531,
+ "novos": 71,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -302,7 +302,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-18T06:41:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0a622c3040c97fd0",
@@ -1672,7 +1672,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "21 a30/12/2026",
    "visto_em": "2026-12-18T06:41:02+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f8e738c271a55220",
@@ -3780,6 +3780,28 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "e29123045d9b5c95",
+   "orgao": "Prefeitura de Cássia",
+   "titulo": "Prefeitura de Cássia - MG abre processo seletivo para Farmacêutico",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cassia-mg-abre-processo-seletivo-para-farmaceutico",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 7122.05,
+   "salario_por_hora": false,
+   "cargos": "Farmacêutico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "28/12/2026 a03/01/2027",
+   "visto_em": "2026-12-19T22:14:23+00:00",
+   "novo": true
   },
   {
    "id": "a8167cd8cd3b30b3",
@@ -10639,15 +10661,15 @@
    "novo": false
   },
   {
-   "id": "c97eaa7c61d6c217",
+   "id": "7170bb566e3aa31b",
    "orgao": "Prefeitura de Alto Paraíso",
-   "titulo": "Prefeitura de Alto Paraíso - RO abre processo seletivo com 16 vagas e salários de até R$ 5,3 mil na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5-3-mil-na-educacao",
+   "titulo": "Prefeitura de Alto Paraíso - RO abre processo seletivo com 16 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-na-educacao",
    "uf": "RO",
    "uf_nome": "Rondônia",
    "vagas": 16,
    "cadastro_reserva": false,
-   "salario": 5387.16,
+   "salario": null,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Superior",
@@ -10658,7 +10680,7 @@
    "inscricoes_de": "2026-12-22",
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "22/12/2026 a04/01/2027",
-   "visto_em": "2026-12-19T14:16:01+00:00",
+   "visto_em": "2026-12-19T22:14:23+00:00",
    "novo": true
   },
   {
