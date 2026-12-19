@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-19T07:59:23+00:00",
+ "gerado_em": "2026-12-19T14:16:01+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 522,
- "novos": 78,
- "encerrados": 64,
+ "total": 525,
+ "novos": 67,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -47,7 +47,7 @@
    "inscricoes_ate": "2027-02-24",
    "prazo_texto": "25/01 a24/02/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2af61da20b43cb2c",
@@ -2291,7 +2291,7 @@
    "inscricoes_ate": "2027-01-09",
    "prazo_texto": "21/12/2026 a09/01/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "77e0bec74162fa3b",
@@ -5031,6 +5031,31 @@
    "novo": false
   },
   {
+   "id": "0c40d16e46487a4c",
+   "orgao": "SEMED - Secretaria Municipal de Educação de Buritizeiro",
+   "titulo": "Secretaria Municipal de Educação de Buritizeiro - MG abre processo seletivo com salários de até R$ 3.885,11",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-buritizeiro-mg-abre-processo-seletivo-com-salarios-de-ate-3885",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3885.11,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-21",
+   "prazo_texto": "21/12/2026",
+   "visto_em": "2026-12-19T14:16:01+00:00",
+   "novo": true
+  },
+  {
    "id": "aaee7e195b4ccf0c",
    "orgao": "Semusa - Secretaria Municipal de Saúde de Divinópolis",
    "titulo": "Secretaria Municipal de Saúde de Divinópolis - MG abre seleção para cirurgiões-dentistas",
@@ -5116,7 +5141,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "01cbc9f7cd15ffe3",
@@ -7332,7 +7357,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2a71f93a8169685c",
@@ -7677,7 +7702,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "23/12/2026 a08/01/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0087b38128f7f01b",
@@ -7701,7 +7726,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0a96f169e35b6017",
@@ -7820,6 +7845,30 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-24T00:57:44+00:00",
    "novo": false
+  },
+  {
+   "id": "a23ae80265e43a01",
+   "orgao": "Prefeitura de Brusque",
+   "titulo": "Prefeitura de Brusque - SC abre seleções para níveis fundamental, médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecoes-para-niveis-fundamental-medio-e-superior",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 23336.6,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "14/01/2027",
+   "visto_em": "2026-12-19T14:16:01+00:00",
+   "novo": true
   },
   {
    "id": "57cda5b3e8d2a88a",
@@ -8295,7 +8344,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1d250437eaebb324",
@@ -8995,7 +9044,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cd67ef88bf9c3c21",
@@ -9110,7 +9159,7 @@
    "inscricoes_ate": "2027-02-02",
    "prazo_texto": "02/02/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5682a416f367356e",
@@ -9498,7 +9547,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "04 a07/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0c4cbdcf09f641f3",
@@ -10165,7 +10214,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "28/12/2026 a05/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "13427a1b1b49110d",
@@ -10492,6 +10541,29 @@
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "c97eaa7c61d6c217",
+   "orgao": "Prefeitura de Alto Paraíso",
+   "titulo": "Prefeitura de Alto Paraíso - RO abre processo seletivo com 16 vagas e salários de até R$ 5,3 mil na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5-3-mil-na-educacao",
+   "uf": "RO",
+   "uf_nome": "Rondônia",
+   "vagas": 16,
+   "cadastro_reserva": false,
+   "salario": 5387.16,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "22/12/2026 a04/01/2027",
+   "visto_em": "2026-12-19T14:16:01+00:00",
+   "novo": true
   },
   {
    "id": "2311c194fb519205",
@@ -11568,7 +11640,7 @@
    "inscricoes_ate": "2026-12-26",
    "prazo_texto": "26/12/2026",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7c1b475124492e73",
@@ -11921,7 +11993,7 @@
    "inscricoes_ate": "2027-01-22",
    "prazo_texto": "Reabertura de22/12/2026 a22/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "16b650f7721d6b01",
@@ -12153,7 +12225,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "21 a29/12/2026",
    "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "40eec7d914637940",
