@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T06:29:25+00:00",
+ "gerado_em": "2026-12-20T13:27:46+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 540,
- "novos": 66,
- "encerrados": 1,
+ "total": 544,
+ "novos": 31,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -25,7 +25,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3e832b0f3be37ef9",
@@ -94,7 +94,7 @@
    "inscricoes_ate": "2027-01-26",
    "prazo_texto": "22/12/2026 a26/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e0616ee22a742353",
@@ -116,7 +116,7 @@
    "inscricoes_ate": "2027-02-22",
    "prazo_texto": "11/01 a22/02/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "98fe5a22a0a53be6",
@@ -256,7 +256,7 @@
    "inscricoes_ate": "2027-02-18",
    "prazo_texto": "11/01 a18/02/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c81ea8da3f77bd4b",
@@ -690,7 +690,7 @@
    "inscricoes_ate": "2027-01-22",
    "prazo_texto": "21/12/2026 a22/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7dddd3cdd72c45f7",
@@ -1156,7 +1156,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4615a452391bfbdc",
@@ -1181,7 +1181,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6c8f61d1dee00f32",
@@ -1484,7 +1484,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "684f9caf02db4500",
@@ -2339,7 +2339,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "21/12/2026 a12/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "19f1d200067c111e",
@@ -2407,7 +2407,7 @@
    "inscricoes_ate": "2027-02-12",
    "prazo_texto": "06/01 a12/02/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "78f14173135e16b3",
@@ -2482,7 +2482,7 @@
    "inscricoes_ate": "2027-02-15",
    "prazo_texto": "18/01 a15/02/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "97a661fc08df8a58",
@@ -2923,7 +2923,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "21 a23/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a57b10f402366efb",
@@ -3248,7 +3248,7 @@
    "inscricoes_ate": "2027-04-02",
    "prazo_texto": "04/03 a02/04/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ee13e4996fbf8c83",
@@ -3456,6 +3456,28 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
+  },
+  {
+   "id": "2b5ff8718c606d2d",
+   "orgao": "CISMIV - Consórcio Intermunicipal de Saúde da Microrregião de Viçosa",
+   "titulo": "CISMIV - MG abre processo seletivo para o cargo de Operador de Controle de Vetores",
+   "url": "https://www.pciconcursos.com.br/noticias/cismiv-mg-abre-processo-seletivo-para-o-cargo-de-operador-de-controle-de-vetores",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2435.6,
+   "salario_por_hora": false,
+   "cargos": "Operador de Controle de Vetores",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-20T13:27:46+00:00",
+   "novo": true
   },
   {
    "id": "2fce7f9d97695c64",
@@ -4568,6 +4590,29 @@
    "novo": false
   },
   {
+   "id": "f093a886b90669c7",
+   "orgao": "Prefeitura de Santana da Vargem",
+   "titulo": "Prefeitura de Santana da Vargem - MG abre 14 vagas para monitor e motorista de transporte escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-vargem-mg-abre-14-vagas-para-monitor-e-motorista-de-transporte-escolar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 14,
+   "cadastro_reserva": false,
+   "salario": 2421.0,
+   "salario_por_hora": false,
+   "cargos": "Monitor(a) de Transporte Escolar, Motorista de Transporte Escolar",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-20T13:27:46+00:00",
+   "novo": true
+  },
+  {
    "id": "7af28be0304fc2ba",
    "orgao": "Prefeitura de Santana do Paraíso",
    "titulo": "Prefeitura de Santana do Paraíso - MG abre processo seletivo com 244 vagas na educação",
@@ -5213,7 +5258,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "Prorrogado até14/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c33838f6d3178dee",
@@ -5418,7 +5463,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8775b3cc8f5432b1",
@@ -5485,7 +5530,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e05753e7c1e330d9",
@@ -5507,7 +5552,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c2b413b12e0ca5d0",
@@ -5715,7 +5760,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "23 a28/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "17afd13ff1f9f76a",
@@ -5804,7 +5849,7 @@
    "inscricoes_ate": "2027-01-27",
    "prazo_texto": "21/12/2026 a27/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c27f1ed1f32e2745",
@@ -6150,7 +6195,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "05 a12/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a6d5077c8057c934",
@@ -6313,7 +6358,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "24/12/2026 a05/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b6667fecd5aef4fc",
@@ -6554,6 +6599,29 @@
    "novo": false
   },
   {
+   "id": "a93abec20da13d3d",
+   "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Campus Farroupilha",
+   "titulo": "IFRS - RS abre seleção para estágio de níveis médio e superior em Farroupilha com bolsas de até R$ 1.055,89",
+   "url": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-selecao-para-estagio-de-niveis-medio-e-superior-em-farroupilha-com-bolsas-de-ate-1055",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 1055.89,
+   "salario_por_hora": false,
+   "cargos": "Estagiário",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "21/12/2026 a20/01/2027",
+   "visto_em": "2026-12-20T13:27:46+00:00",
+   "novo": true
+  },
+  {
    "id": "2964b1b1646c6917",
    "orgao": "IPREC - Instituto de Previdência dos Servidores Públicos Municipais de Cachoeirinha",
    "titulo": "IPREC de Cachoeirinha - RS abre concurso para Agente Previdenciário",
@@ -6640,7 +6708,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "21 a29/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "011ab01748207e6f",
@@ -6957,7 +7025,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "21 a29/12/2026",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5069c06908c3a99b",
@@ -7050,7 +7118,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "28/12/2026 a05/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bb034714c64974ad",
@@ -7192,7 +7260,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "21 a28/12/2026",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "136314be2070af60",
@@ -7428,7 +7496,7 @@
    "inscricoes_ate": "2027-01-24",
    "prazo_texto": "22/12/2026 a24/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "935ffea7b06544b9",
@@ -7519,7 +7587,7 @@
    "inscricoes_ate": "2027-01-28",
    "prazo_texto": "21/12/2026 a28/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "43a78bcd877f4af2",
@@ -7586,7 +7654,7 @@
    "inscricoes_ate": "2027-01-27",
    "prazo_texto": "28/12/2026 a27/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6933afe5158a483d",
@@ -8458,7 +8526,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "21/12/2026 a11/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "304926ba8c68d36b",
@@ -8802,7 +8870,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "20/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "49618ecad46ee688",
@@ -8873,7 +8941,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "04 a12/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dc876de61f91d4ac",
@@ -9017,7 +9085,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f74d96ca8c8af4cb",
@@ -9136,7 +9204,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "21/12/2026 a05/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "eef6eaa2ab0588f6",
@@ -9758,7 +9826,7 @@
    "inscricoes_ate": "2027-03-04",
    "prazo_texto": "10/02 a04/03/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6373c608f137db88",
@@ -9807,7 +9875,7 @@
    "inscricoes_ate": "2026-12-24",
    "prazo_texto": "Reaberto até24/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e84465f36e758aa7",
@@ -10036,7 +10104,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "12 a14/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2657afbcad2cdf48",
@@ -10422,6 +10490,28 @@
    "prazo_texto": "28/12/2026 a05/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
    "novo": false
+  },
+  {
+   "id": "f61a6e63079d4222",
+   "orgao": "SMEEL - Secretaria Municipal de Educação, Esporte e Lazer de Barra do Garças",
+   "titulo": "Prefeitura de Barra do Garças - MT abre 133 vagas na educação com salários de até R$ 2.800,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-133-vagas-na-educacao-com-salarios-de-ate-2800",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 133,
+   "cadastro_reserva": false,
+   "salario": 2800.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio à Inclusão Escolar, Profissional de Apoio à Educação Infantil",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "28/12/2026 a04/01/2027",
+   "visto_em": "2026-12-20T13:27:46+00:00",
+   "novo": true
   },
   {
    "id": "13427a1b1b49110d",
@@ -10954,7 +11044,7 @@
    "inscricoes_ate": "2027-02-01",
    "prazo_texto": "11/01 a01/02/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3d53f07cedb4e6e2",
@@ -11025,7 +11115,7 @@
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "22 a27/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "615bac337dfd4bdc",
@@ -11092,7 +11182,7 @@
    "inscricoes_ate": "2027-02-11",
    "prazo_texto": "04/01 a11/02/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bfcd0a171f11f6ed",
