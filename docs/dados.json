@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-19T22:14:23+00:00",
+ "gerado_em": "2026-12-20T01:03:14+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 531,
- "novos": 71,
+ "total": 540,
+ "novos": 81,
  "encerrados": 1,
  "concursos": [
   {
@@ -2555,6 +2555,29 @@
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
+  },
+  {
+   "id": "5b6352190e9b02f1",
+   "orgao": "Prefeitura de Vera Cruz",
+   "titulo": "Prefeitura de Vera Cruz - SP abre concurso com salários de até R$ 3.405,96",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-salarios-de-ate-3405",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 3405.96,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Saúde Bucal, Agente Comunitário de Saúde, Operador de Máquinas",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-17",
+   "prazo_texto": "17/01/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "e6daf1043ee8667f",
@@ -5170,6 +5193,28 @@
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "3ac3ac13589541e7",
+   "orgao": "SMS - Secretaria Municipal de Saúde de Sete Lagoas",
+   "titulo": "Prefeitura de Sete Lagoas - MG abre processo seletivo para médico generalista na área de radiologia",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2043.83,
+   "salario_por_hora": false,
+   "cargos": "Médico generalista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "28cb2b6098bed2fd",
@@ -7995,7 +8040,7 @@
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
-   "vagas": 9,
+   "vagas": 21,
    "cadastro_reserva": false,
    "salario": 21291.71,
    "salario_por_hora": false,
@@ -8489,6 +8534,28 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-01T16:12:11+00:00",
    "novo": false
+  },
+  {
+   "id": "23eef687bbb5811a",
+   "orgao": "Prefeitura de Peritiba",
+   "titulo": "Prefeitura de Peritiba - SC abre vaga para Farmacêutico com salário de R$ 7.194,51",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-peritiba-sc-abre-vaga-para-farmaceutico-com-salario-de-7194",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 7194.51,
+   "salario_por_hora": false,
+   "cargos": "Farmacêutico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "23/12/2026",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "136443ddcf386ab5",
@@ -9994,6 +10061,28 @@
    "novo": false
   },
   {
+   "id": "0c3c393eeca90d9d",
+   "orgao": "Prefeitura de Boa Esperança do Norte",
+   "titulo": "Prefeitura de Boa Esperança do Norte - MT abre processo seletivo para conselheiro tutelar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-esperanca-do-norte-mt-abre-processo-seletivo-para-conselheiro-tutelar",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 3500.0,
+   "salario_por_hora": false,
+   "cargos": "Conselheiro Tutelar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
+  },
+  {
    "id": "2a671a2122b69ad4",
    "orgao": "Prefeitura de Brasnorte",
    "titulo": "Prefeitura de Brasnorte - MT abre processo seletivo com 14 vagas na saúde",
@@ -10547,28 +10636,26 @@
    "novo": false
   },
   {
-   "id": "6cf4e690d7f4afca",
-   "orgao": "Prefeitura de Pedra Branca do Amapari",
-   "titulo": "Prefeitura de Pedra Branca do Amapari - AP abre concurso público com salários de até R$ 6.000,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-abre-concurso-publico-com-salarios-de-ate-6000",
-   "uf": "AP",
-   "uf_nome": "Amapá",
-   "vagas": 171,
+   "id": "f764c80b6f76c031",
+   "orgao": "Ufac - Universidade Federal do Acre",
+   "titulo": "Ufac - AC abre processo seletivo para mediadores pedagógicos bolsistas",
+   "url": "https://www.pciconcursos.com.br/noticias/ufac-ac-abre-processo-seletivo-para-mediadores-pedagogicos-bolsistas",
+   "uf": "AC",
+   "uf_nome": "Acre",
+   "vagas": 6,
    "cadastro_reserva": false,
-   "salario": 6000.0,
+   "salario": 1100.0,
    "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
+   "cargos": "Mediador pedagógico",
+   "escolaridade": "Superior",
    "niveis": [
-    "Médio",
-    "Técnico",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-23",
-   "prazo_texto": "23/12/2026",
-   "visto_em": "2026-11-09T18:52:34+00:00",
-   "novo": false
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "21/12/2026 a04/01/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "015ae321470e4dd0",
@@ -10732,6 +10819,29 @@
    "novo": false
   },
   {
+   "id": "bdd0ad44558749d2",
+   "orgao": "Prefeitura de Vilhena",
+   "titulo": "Prefeitura de Vilhena - RO abre processo seletivo com salários de até R$ 7.500,00 para engenheiros e técnicos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vilhena-ro-abre-processo-seletivo-com-salarios-de-ate-7500-para-engenheiros-e-tecnicos",
+   "uf": "RO",
+   "uf_nome": "Rondônia",
+   "vagas": 8,
+   "cadastro_reserva": false,
+   "salario": 7500.0,
+   "salario_por_hora": false,
+   "cargos": "Engenheiro Civil, Engenheiro Eletricista, Técnico em Edificações",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "29/12/2026 a15/01/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
+  },
+  {
    "id": "71c93487cb8797df",
    "orgao": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
    "titulo": "AgSUS - RR abre seleção para o projeto Saúde nas Fronteiras com salários de até R$ 17 mil",
@@ -10778,6 +10888,28 @@
    "prazo_texto": "28 a30/12/2026",
    "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": false
+  },
+  {
+   "id": "dd160facbd56654d",
+   "orgao": "UERR - Universidade Estadual de Roraima",
+   "titulo": "UERR - RR reabre seleção com 40 vagas de preceptores para o curso de Medicina",
+   "url": "https://www.pciconcursos.com.br/noticias/uerr-rr-reabre-selecao-com-40-vagas-de-preceptores-para-o-curso-de-medicina",
+   "uf": "RR",
+   "uf_nome": "Roraima",
+   "vagas": 40,
+   "cadastro_reserva": false,
+   "salario": 3000.0,
+   "salario_por_hora": false,
+   "cargos": "Preceptor",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-22",
+   "prazo_texto": "Reaberto até22/01/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "3ee031b0cc62725b",
@@ -10984,6 +11116,51 @@
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
+  },
+  {
+   "id": "8dafd969c85ca61d",
+   "orgao": "PGE - Procuradoria Geral do Estado da Bahia",
+   "titulo": "PGE - BA abre concurso público com 20 vagas para Procurador do Estado",
+   "url": "https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-20-vagas-para-procurador-do-estado",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 20,
+   "cadastro_reserva": false,
+   "salario": 11256.87,
+   "salario_por_hora": false,
+   "cargos": "Procurador do Estado",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-19",
+   "prazo_texto": "11/01 a19/02/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "5f0ac7518cbac804",
+   "orgao": "PGE - Procuradoria Geral do Estado da Bahia",
+   "titulo": "PGE - BA abre concurso público com 115 vagas de níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 115,
+   "cadastro_reserva": false,
+   "salario": 5534.14,
+   "salario_por_hora": false,
+   "cargos": "Analista de Procuradoria, Assistente de Procuradoria",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-02-19",
+   "prazo_texto": "11/01 a19/02/2027",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "3bd558a6fd2a9aa8",
@@ -12134,6 +12311,30 @@
    "prazo_texto": "Reabertura de22/12/2026 a22/01/2027",
    "visto_em": "2026-12-17T21:17:19+00:00",
    "novo": false
+  },
+  {
+   "id": "e5f3e2d7bf580ef4",
+   "orgao": "Prefeitura de São Raimundo Nonato",
+   "titulo": "Prefeitura de São Raimundo Nonato - PI abre seleção com 199 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-raimundo-nonato-pi-abre-selecao-com-199-vagas-e-cadastro-reserva",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 199,
+   "cadastro_reserva": false,
+   "salario": 2600.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "21 a29/12/2026",
+   "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
   },
   {
    "id": "16b650f7721d6b01",
