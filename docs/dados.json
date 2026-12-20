@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T13:27:46+00:00",
+ "gerado_em": "2026-12-20T18:31:20+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 544,
- "novos": 31,
- "encerrados": 0,
+ "total": 547,
+ "novos": 35,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -4122,6 +4122,29 @@
    "novo": false
   },
   {
+   "id": "49868dca2549f075",
+   "orgao": "Prefeitura de Jequitaí",
+   "titulo": "Prefeitura de Jequitaí - MG abre processo seletivo com sete vagas temporárias",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequitai-mg-abre-processo-seletivo-com-sete-vagas-temporarias",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 4625.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-20T18:31:20+00:00",
+   "novo": true
+  },
+  {
    "id": "0b8f0603b42653da",
    "orgao": "Prefeitura de Juruaia",
    "titulo": "Prefeitura de Juruaia - MG abre processo seletivo com vagas para educação especial",
@@ -5464,6 +5487,28 @@
    "prazo_texto": "Prorrogado até21/12/2026",
    "visto_em": "2026-12-18T18:58:30+00:00",
    "novo": false
+  },
+  {
+   "id": "6c590e2e96522bc4",
+   "orgao": "Prefeitura de Divino de São Lourenço",
+   "titulo": "Prefeitura de Divino de São Lourenço - ES abre seleção para tratorista",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divino-de-sao-lourenco-es-abre-selecao-para-tratorista",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2308.11,
+   "salario_por_hora": false,
+   "cargos": "tratorista",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "Apenas dia04/01/2027",
+   "visto_em": "2026-12-20T18:31:20+00:00",
+   "novo": true
   },
   {
    "id": "8775b3cc8f5432b1",
@@ -7003,6 +7048,29 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "0985f767a2189a5f",
+   "orgao": "Prefeitura de Nova Bréscia",
+   "titulo": "Nova Bréscia - RS abre seleções para professores e monitor de escola",
+   "url": "https://www.pciconcursos.com.br/noticias/nova-brescia-rs-abre-selecoes-para-professores-e-monitor-de-escola",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 5507.46,
+   "salario_por_hora": false,
+   "cargos": "Professor, Monitor de Escola",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-20T18:31:20+00:00",
+   "novo": true
   },
   {
    "id": "94ca410df41aeb0d",
@@ -11467,7 +11535,7 @@
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juazeiro-do-norte-ce-abre-processo-seletivo-para-a-secretaria-de-saude",
    "uf": "CE",
    "uf_nome": "Ceará",
-   "vagas": 561,
+   "vagas": 559,
    "cadastro_reserva": false,
    "salario": 12000.0,
    "salario_por_hora": false,
@@ -11766,15 +11834,15 @@
    "novo": false
   },
   {
-   "id": "bc0212d991a1f7a7",
+   "id": "71fa23c3831b9e96",
    "orgao": "Prefeitura de Gurjão",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 40 vagas e salários de até R$ 14.000,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000",
+   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
    "uf": "PB",
    "uf_nome": "Paraíba",
    "vagas": 42,
    "cadastro_reserva": false,
-   "salario": 14000.0,
+   "salario": 6400.0,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
@@ -11787,8 +11855,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
-   "visto_em": "2026-11-24T00:57:44+00:00",
-   "novo": false
+   "visto_em": "2026-12-20T18:31:20+00:00",
+   "novo": true
   },
   {
    "id": "02646faa6a576f4f",
@@ -12467,9 +12535,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-18",
-   "prazo_texto": "18/01/2027",
+   "inscricoes_de": "2026-12-21",
+   "inscricoes_ate": "2027-01-21",
+   "prazo_texto": "21/12/2026 a21/01/2027",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
   },
