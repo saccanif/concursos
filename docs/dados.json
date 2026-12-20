@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T18:31:20+00:00",
+ "gerado_em": "2026-12-20T22:30:00+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 547,
- "novos": 35,
- "encerrados": 1,
+ "total": 550,
+ "novos": 31,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -3981,7 +3981,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ba0255d2fea0af7d",
@@ -6820,7 +6820,7 @@
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "27/12/2026",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ef40514a76e964dd",
@@ -7351,6 +7351,31 @@
    "prazo_texto": "17/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "5d800b983d493b3f",
+   "orgao": "Prefeitura de Sede Nova",
+   "titulo": "Prefeitura de Sede Nova - RS prorroga inscrições de concurso público e processo seletivo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 45,
+   "cadastro_reserva": false,
+   "salario": 9339.29,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "Prorrogado até18/01/2027",
+   "visto_em": "2026-12-20T22:30:00+00:00",
+   "novo": true
   },
   {
    "id": "d5d3920e5c0f5065",
@@ -8309,7 +8334,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "540df7ac71a389a7",
@@ -8814,7 +8839,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "21/12/2026 a11/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6174ff1cb052c8e0",
@@ -9081,7 +9106,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b90490966b8d9f63",
@@ -9106,7 +9131,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0199f53636e37949",
@@ -9822,7 +9847,7 @@
    "inscricoes_ate": "2027-03-05",
    "prazo_texto": "11/02 a05/03/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2cf12647eefa6e18",
@@ -11412,6 +11437,30 @@
    "novo": false
   },
   {
+   "id": "8e93b2c4a15c0c20",
+   "orgao": "Câmara de Banabuiú",
+   "titulo": "Câmara de Banabuiú - CE reabre inscrições de concurso público",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-banabuiu-ce-reabre-inscricoes-de-concurso-publico",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 4271.6,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "Reaberto até05/01/2027",
+   "visto_em": "2026-12-20T22:30:00+00:00",
+   "novo": true
+  },
+  {
    "id": "322f6691bb7ff4bc",
    "orgao": "Câmara de Graça",
    "titulo": "Câmara de Graça - CE abre concurso público com 11 vagas e cadastro de reserva",
@@ -11856,6 +11905,30 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-20T18:31:20+00:00",
+   "novo": true
+  },
+  {
+   "id": "cff1b691218ba080",
+   "orgao": "Prefeitura de Natuba",
+   "titulo": "Prefeitura de Natuba - PB abre concurso público para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-natuba-pb-abre-concurso-publico-para-diversos-cargos",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 141,
+   "cadastro_reserva": false,
+   "salario": 3988.96,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-20",
+   "prazo_texto": "Prorrogado até20/12/2026",
+   "visto_em": "2026-12-20T22:30:00+00:00",
    "novo": true
   },
   {
