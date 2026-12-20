@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-20T01:03:14+00:00",
+ "gerado_em": "2026-12-20T06:29:25+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
  "total": 540,
- "novos": 81,
+ "novos": 66,
  "encerrados": 1,
  "concursos": [
   {
@@ -69,7 +69,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "21/12/2026 a04/02/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "02e6095ecd17dd2d",
@@ -988,7 +988,7 @@
    "inscricoes_ate": "2026-12-23",
    "prazo_texto": "23/12/2026",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "95be36b831811bb4",
@@ -1604,7 +1604,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "61080f2fc504774a",
@@ -2027,7 +2027,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "21/12/2026 a05/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "89d946137e12bb49",
@@ -2829,29 +2829,6 @@
    "inscricoes_ate": "2027-02-05",
    "prazo_texto": "04/01 a05/02/2027",
    "visto_em": "2026-12-13T02:59:07+00:00",
-   "novo": false
-  },
-  {
-   "id": "39e938c7180f5fc0",
-   "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-   "titulo": "Mobi-Rio - RJ abre processo seletivo com 49 vagas e salários de até R$ 5.960,63",
-   "url": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-49-vagas-e-salarios-de-ate-5960",
-   "uf": "RJ",
-   "uf_nome": "Rio de Janeiro",
-   "vagas": 49,
-   "cadastro_reserva": false,
-   "salario": 5960.63,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-19",
-   "prazo_texto": "19/12/2026",
-   "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
   },
   {
@@ -6058,7 +6035,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "06 a21/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7043f643a782bd4e",
@@ -6618,7 +6595,7 @@
    "inscricoes_ate": "2026-12-21",
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fe4aedaafe784201",
@@ -7542,6 +7519,29 @@
    "inscricoes_ate": "2027-01-28",
    "prazo_texto": "21/12/2026 a28/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
+   "novo": true
+  },
+  {
+   "id": "43a78bcd877f4af2",
+   "orgao": "CIT Floripa - Central de Inteligência em Turismo",
+   "titulo": "CIT Floripa - SC abre 27 vagas para pesquisadores de campo com foco em estudantes",
+   "url": "https://www.pciconcursos.com.br/noticias/cit-floripa-sc-abre-27-vagas-para-pesquisadores-de-campo-com-foco-em-estudantes",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Pesquisador de campo",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-20",
+   "prazo_texto": "20/12/2026",
+   "visto_em": "2026-12-20T06:29:25+00:00",
    "novo": true
   },
   {
@@ -9500,7 +9500,7 @@
    "inscricoes_ate": "2026-12-26",
    "prazo_texto": "26/12/2026",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fd57ab958062bb61",
@@ -9546,7 +9546,7 @@
    "inscricoes_ate": "2027-02-17",
    "prazo_texto": "18/01 a17/02/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a8e43e9920503737",
@@ -9944,7 +9944,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "Prorrogado até10/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d42f4bcadaa0628f",
@@ -10373,7 +10373,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "22/12/2026 a04/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "25d4037a8632dfb2",
@@ -10723,7 +10723,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "24/12/2026 a03/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "029e9fe54fc8e53e",
@@ -10932,7 +10932,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "23 a30/12/2026",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b28f841c40ca7ce1",
@@ -11228,7 +11228,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ed3b180a63fcf13b",
@@ -11838,7 +11838,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "28/12/2026 a08/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bc43dfdbed0f717b",
@@ -12285,7 +12285,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9118701b0eceede4",
@@ -12493,7 +12493,7 @@
    "inscricoes_ate": "2026-12-24",
    "prazo_texto": "21 a24/12/2026",
    "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "db5c83f11a0b13ec",
