@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T22:30:00+00:00",
+ "gerado_em": "2026-12-21T02:15:28+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 550,
- "novos": 31,
- "encerrados": 0,
+ "total": 559,
+ "novos": 42,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -624,6 +624,72 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
+  },
+  {
+   "id": "562cb960797a5ca9",
+   "orgao": "Hospital Dr. Arnaldo",
+   "titulo": "Hospital Dr. Arnaldo - SP abre vaga para residência médica em Oncologia Clínica",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-dr-arnaldo-sp-abre-vaga-para-residencia-medica-em-oncologia-clinica",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 4106.09,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-27",
+   "prazo_texto": "27/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
+  },
+  {
+   "id": "49c691080d663e84",
+   "orgao": "Hospital Regional de Sorocaba Dr. Adib Domingos Jatene",
+   "titulo": "Hospital Regional de Sorocaba - SP abre vagas para residência em Neurocirurgia e Cardiologia",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-regional-de-sorocaba-sp-abre-vagas-para-residencia-em-neurocirurgia-e-cardiologia",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-02",
+   "prazo_texto": "02/01/2027",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
+  },
+  {
+   "id": "2ea1d38e38d0d1a9",
+   "orgao": "HSFA - Hospital São Francisco de Assis",
+   "titulo": "Hospital São Francisco de Assis - SP abre seleção para programas de residência médica com 7 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-sao-francisco-de-assis-sp-abre-selecao-para-programas-de-residencia-medica-com-7-vagas",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "médicos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-02",
+   "prazo_texto": "02/01/2027",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
   },
   {
    "id": "e9887f54a550266a",
@@ -2692,6 +2758,28 @@
    "novo": false
   },
   {
+   "id": "c40dd195c77e8309",
+   "orgao": "Santa Casa de São José dos Campos",
+   "titulo": "Santa Casa de São José dos Campos - SP abre seleção para residência médica com 27 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/santa-casa-de-sao-jose-dos-campos-sp-abre-selecao-para-residencia-medica-com-27-vagas",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-20",
+   "prazo_texto": "20/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
+  },
+  {
    "id": "c95609112cf2381a",
    "orgao": "TCA - Serviço Municipal de Transportes Coletivos de Araras",
    "titulo": "TCA de Araras - SP abre 11 vagas para motorista de ônibus com inscrições gratuitas",
@@ -3477,6 +3565,28 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-20T13:27:46+00:00",
+   "novo": true
+  },
+  {
+   "id": "f4535ee97f595475",
+   "orgao": "CMDCA - Conselho Municipal dos Direitos da Criança e do Adolescente de São Sebastião do Oeste",
+   "titulo": "CMDCA de São Sebastião do Oeste - MG abre seleção para Conselheiros Tutelares Suplentes",
+   "url": "https://www.pciconcursos.com.br/noticias/cmdca-de-sao-sebastiao-do-oeste-mg-abre-selecao-para-conselheiros-tutelares-suplentes",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2209.45,
+   "salario_por_hora": false,
+   "cargos": "Conselheiro Tutelar Suplente",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
    "novo": true
   },
   {
@@ -5511,6 +5621,30 @@
    "novo": true
   },
   {
+   "id": "1b94182a725e398c",
+   "orgao": "Prefeitura de Divino de São Lourenço",
+   "titulo": "Prefeitura de Divino de São Lourenço - ES abre processo seletivo para diversos cargos na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divino-de-sao-lourenco-es-abre-processo-seletivo-para-diversos-cargos-na-educacao",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-31",
+   "prazo_texto": "31/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
+  },
+  {
    "id": "8775b3cc8f5432b1",
    "orgao": "Prefeitura de Fundão",
    "titulo": "Prefeitura de Fundão - ES abre seleção para instrutores de nível médio e superior",
@@ -6454,6 +6588,29 @@
    "prazo_texto": "11/02/2027",
    "visto_em": "2026-12-12T11:11:52+00:00",
    "novo": false
+  },
+  {
+   "id": "9f2a9a6c0d9f91c2",
+   "orgao": "Prefeitura de São Miguel do Iguaçu",
+   "titulo": "Prefeitura de São Miguel do Iguaçu - PR abre seleções para cadastro reserva na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-do-iguacu-pr-abre-selecoes-para-cadastro-reserva-na-educacao",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-23",
+   "prazo_texto": "23/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
   },
   {
    "id": "1c1b65f8bc1141f8",
@@ -7860,10 +8017,10 @@
    "novo": false
   },
   {
-   "id": "f751ebf3f1fdca78",
+   "id": "c09021493426c070",
    "orgao": "IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
-   "titulo": "IMA - SC abre concurso público com salários de até R$ 12.300,00",
-   "url": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
+   "titulo": "IMA - SC suspende inscrições do concurso e anuncia reabertura",
+   "url": "https://www.pciconcursos.com.br/noticias/ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
    "vagas": 18,
@@ -7876,11 +8033,11 @@
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-21",
-   "prazo_texto": "Prorrogado até21/12/2026",
-   "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": false
+   "inscricoes_de": "2027-01-05",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "05 a11/01/2027",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
   },
   {
    "id": "a2de708e2cda979c",
@@ -10537,6 +10694,28 @@
    "novo": false
   },
   {
+   "id": "e19f21c47d8ce603",
+   "orgao": "Prefeitura de São José dos Quatro Marcos",
+   "titulo": "Prefeitura de São José dos Quatro Marcos - MT abre seleção para monitores de oficinas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-para-monitores-de-oficinas",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "03/01/2027",
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
+  },
+  {
    "id": "25d4037a8632dfb2",
    "orgao": "Prefeitura de Sorriso",
    "titulo": "Prefeitura de Sorriso - MT abre processo seletivo com 64 vagas na educação",
@@ -11187,13 +11366,13 @@
    "novo": false
   },
   {
-   "id": "575bea2abe364f30",
+   "id": "e0021ccd358c4b08",
    "orgao": "SEMED - Secretaria Municipal de Educação de Delmiro Gouveia",
-   "titulo": "SEMED de Delmiro Gouveia - AL abre seleção para 111 vagas na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/semed-de-delmiro-gouveia-al-abre-selecao-para-111-vagas-na-educacao",
+   "titulo": "SEMED de Delmiro Gouveia - AL abre seleção para 104 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/semed-de-delmiro-gouveia-al-abre-selecao-para-104-vagas-na-educacao",
    "uf": "AL",
    "uf_nome": "Alagoas",
-   "vagas": 111,
+   "vagas": 104,
    "cadastro_reserva": false,
    "salario": 2200.0,
    "salario_por_hora": false,
@@ -11207,8 +11386,8 @@
    "inscricoes_de": "2026-12-22",
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "22 a27/12/2026",
-   "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": false
+   "visto_em": "2026-12-21T02:15:28+00:00",
+   "novo": true
   },
   {
    "id": "615bac337dfd4bdc",
@@ -11343,6 +11522,31 @@
    "inscricoes_ate": "2027-02-19",
    "prazo_texto": "11/01 a19/02/2027",
    "visto_em": "2026-12-20T01:03:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "071ddd5f5d7c3237",
+   "orgao": "Prefeitura de Campo Formoso",
+   "titulo": "Prefeitura de Campo Formoso - BA abre processo seletivo com 1.257 vagas em diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 257,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-22",
+   "prazo_texto": "22/12/2026",
+   "visto_em": "2026-12-21T02:15:28+00:00",
    "novo": true
   },
   {
