@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-22T16:53:36+00:00",
+ "gerado_em": "2026-12-22T22:04:50+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 553,
- "novos": 68,
- "encerrados": 1,
+ "total": 569,
+ "novos": 86,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -48,6 +48,30 @@
    "prazo_texto": "25/01 a24/02/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
    "novo": false
+  },
+  {
+   "id": "09540f14c802fa70",
+   "orgao": "Marinha do Brasil",
+   "titulo": "Marinha do Brasil abre seleção com 678 vagas de praças temporários para diversos níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-diversos-niveis-de-escolaridade",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 678,
+   "cadastro_reserva": false,
+   "salario": 3835.42,
+   "salario_por_hora": false,
+   "cargos": "Marinheiro Especializado, Cabo",
+   "escolaridade": "Fundamental / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "02e6095ecd17dd2d",
@@ -421,6 +445,30 @@
    "prazo_texto": "27/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "2eff9deac5f932e9",
+   "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
+   "titulo": "FAMESP - SP abre seleções para Médico Radiologista e Técnico de Manutenção em Botucatu",
+   "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-selecoes-para-medico-radiologista-e-tecnico-de-manutencao-em-botucatu",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 6577.1,
+   "salario_por_hora": false,
+   "cargos": "Médico Radiologista, Técnico de Manutenção",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "28/12/2026 a06/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "03b7c80c0267c251",
@@ -3985,6 +4033,31 @@
    "novo": true
   },
   {
+   "id": "4995c7b631cd4b35",
+   "orgao": "Prefeitura de Ibiá",
+   "titulo": "Prefeitura de Ibiá - MG abre seleção com 395 vagas e salários de até R$ 23 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibia-mg-abre-selecao-com-395-vagas-e-salarios-de-ate-23-mil",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 395,
+   "cadastro_reserva": false,
+   "salario": 23857.72,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "05/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
    "id": "c313e113de89386e",
    "orgao": "Prefeitura de Itabira",
    "titulo": "Prefeitura de Itabira - MG abre processo seletivo para áreas de saúde e administração",
@@ -5052,6 +5125,28 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-20T01:03:14+00:00",
    "novo": false
+  },
+  {
+   "id": "748e0ad856644db9",
+   "orgao": "SMSA - Secretaria Municipal de Saúde e HOB - Hospital Metropolitano Odilon Behrens",
+   "titulo": "SMSA e Hospital Odilon Behrens - MG abrem concurso com 45 vagas para médicos",
+   "url": "https://www.pciconcursos.com.br/noticias/smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 45,
+   "cadastro_reserva": false,
+   "salario": 13221.08,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-04-12",
+   "inscricoes_ate": "2027-05-12",
+   "prazo_texto": "12/04 a12/05/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "c994ce31991d0430",
@@ -8321,6 +8416,28 @@
    "novo": false
   },
   {
+   "id": "23bd900dabc9fbc3",
+   "orgao": "Prefeitura de Maravilha",
+   "titulo": "Prefeitura de Maravilha - SC abre processo seletivo para agente comunitário de saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-de-saude",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "06/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
    "id": "1d250437eaebb324",
    "orgao": "Prefeitura de Matos Costa",
    "titulo": "Prefeitura de Matos Costa - SC abre seleção com salários de até R$ 5.529,01",
@@ -8442,6 +8559,28 @@
    "novo": false
   },
   {
+   "id": "d28c7d45da804f97",
+   "orgao": "Prefeitura de Presidente Getúlio",
+   "titulo": "Prefeitura de Presidente Getúlio - SC abre seleção para Assistente Social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-presidente-getulio-sc-abre-selecao-para-assistente-social",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 5528.28,
+   "salario_por_hora": false,
+   "cargos": "Assistente Social",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
    "id": "57d09405f70cdce7",
    "orgao": "Prefeitura de Princesa",
    "titulo": "Prefeitura de Princesa - SC abre processo seletivo para cadastro reserva em diversos cargos",
@@ -8514,6 +8653,52 @@
    "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "08537ac245b715b4",
+   "orgao": "Prefeitura de Rodeio",
+   "titulo": "Prefeitura de Rodeio - SC abre processo seletivo para médicos com salários de até R$ 17.119,62",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de-ate-17119",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 17119.62,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "06/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
+   "id": "33484efe253903ee",
+   "orgao": "Prefeitura de Salto Veloso",
+   "titulo": "Prefeitura de Salto Veloso - SC abre processo seletivo para a Secretaria de Educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salto-veloso-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 5851.1,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2027-01-21",
+   "prazo_texto": "23/12/2026 a21/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "35b9d373e9df5fe0",
@@ -9778,10 +9963,10 @@
    "novo": false
   },
   {
-   "id": "1b0222ea9e8327a9",
+   "id": "c1885c7342ed58e6",
    "orgao": "Prefeitura e Câmara de Inaciolândia",
-   "titulo": "Prefeitura e Câmara de Inaciolândia - GO reabrem inscrições para concurso com 74 vagas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "titulo": "Prefeitura e Câmara de Inaciolândia - GO prorrogam inscrições para concurso com 74 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-prorrogam-inscricoes-para-concurso-com-74-vagas",
    "uf": "GO",
    "uf_nome": "Goiás",
    "vagas": 74,
@@ -9797,10 +9982,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "Reaberto até24/12/2026",
-   "visto_em": "2026-12-18T18:58:30+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "Prorrogado até15/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "e84465f36e758aa7",
@@ -9890,6 +10075,31 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "91c13b2e9406ea18",
+   "orgao": "Prefeitura de Selvíria",
+   "titulo": "Prefeitura de Selvíria - MS divulga seleção com 45 oportunidades previstas na saúde e administração",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-selviria-ms-divulga-selecao-com-45-oportunidades-previstas-na-saude-e-administracao",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": 45,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "06 a08/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "e708501700a8f054",
@@ -10273,31 +10483,6 @@
    "novo": false
   },
   {
-   "id": "9a217c029e2bff63",
-   "orgao": "Prefeitura de Rio Branco e Câmara de Rio Branco",
-   "titulo": "Prefeitura e Câmara de Rio Branco - MT abrem concurso com 57 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-abrem-concurso-com-57-vagas-e-cadastro-reserva",
-   "uf": "MT",
-   "uf_nome": "Mato Grosso",
-   "vagas": 57,
-   "cadastro_reserva": false,
-   "salario": 6206.13,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-20",
-   "prazo_texto": "Prorrogado até20/01/2027",
-   "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": false
-  },
-  {
    "id": "aae677af20935552",
    "orgao": "Prefeitura de Santo Antônio do Leverger",
    "titulo": "Prefeitura de Santo Antônio do Leverger - MT abre 92 vagas e cadastro reserva",
@@ -10648,6 +10833,28 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "0ee0dc3d65e88f79",
+   "orgao": "UFAM - Universidade Federal do Amazonas",
+   "titulo": "UFAM - AM abre seleção para técnicos em linguagem de sinais com 10 vagas profissionais",
+   "url": "https://www.pciconcursos.com.br/noticias/ufam-am-abre-selecao-para-tecnicos-em-linguagem-de-sinais-com-10-vagas-profissionais",
+   "uf": "AM",
+   "uf_nome": "Amazonas",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 5215.39,
+   "salario_por_hora": false,
+   "cargos": "Profissional Técnico Especializado em Linguagem de Sinais Nível Superior",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "04 a11/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "ab285e91ac7739ce",
@@ -11206,6 +11413,28 @@
    "novo": false
   },
   {
+   "id": "38a335fb963e9a4e",
+   "orgao": "CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia",
+   "titulo": "CREF13/BA - BA abre concurso público com vagas de nível superior em Salvador",
+   "url": "https://www.pciconcursos.com.br/noticias/cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 4,
+   "cadastro_reserva": true,
+   "salario": 3851.0,
+   "salario_por_hora": false,
+   "cargos": "Advogado, Agente de Orientação e Fiscalização, Assistente Financeiro",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-02-11",
+   "prazo_texto": "04/01 a11/02/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
    "id": "bfcd0a171f11f6ed",
    "orgao": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
    "titulo": "IF Baiano - BA abre seleção para bolsistas em curso de Apoio Escolar e Educação Inclusiva",
@@ -11227,6 +11456,29 @@
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-04T18:03:58+00:00",
    "novo": false
+  },
+  {
+   "id": "a91b25bf1355747c",
+   "orgao": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+   "titulo": "IF Baiano - BA abre seleção para bolsistas em curso de educação especial em Remanso",
+   "url": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-educacao-especial-em-remanso",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 50.0,
+   "salario_por_hora": true,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "23/12/2026 a04/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "8dafd969c85ca61d",
@@ -11878,6 +12130,97 @@
    "novo": false
   },
   {
+   "id": "26ee3366cf5248e7",
+   "orgao": "Prefeitura de Campina Grande",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições para Guarda Civil Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-guarda-civil-municipal",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 30,
+   "cadastro_reserva": false,
+   "salario": 3071.68,
+   "salario_por_hora": false,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "Reaberto até20/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
+   "id": "dcc86dade255890e",
+   "orgao": "Prefeitura de Campina Grande",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições para concurso público",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-concurso-publico",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 935,
+   "cadastro_reserva": false,
+   "salario": 8816.66,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "Reaberto até20/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
+   "id": "e253def21d5c82f2",
+   "orgao": "Prefeitura de Campina Grande",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições para Procurador Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-procurador-municipal",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 9652.8,
+   "salario_por_hora": false,
+   "cargos": "Procurador Municipal",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "Reaberto até20/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
+   "id": "e775a10b237401a6",
+   "orgao": "Prefeitura de Campina Grande",
+   "titulo": "Prefeitura de Campina Grande - PB reabre inscrições de concurso público para Agente de Trânsito",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-de-concurso-publico-para-agente-de-transito",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 40,
+   "cadastro_reserva": false,
+   "salario": 3170.83,
+   "salario_por_hora": false,
+   "cargos": "Agente de Trânsito",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-20",
+   "prazo_texto": "Reaberto até20/01/2027",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
+  },
+  {
    "id": "71fa23c3831b9e96",
    "orgao": "Prefeitura de Gurjão",
    "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
@@ -12019,6 +12362,28 @@
    "prazo_texto": "Reaberto até11/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "33b99a52904a3db6",
+   "orgao": "PGE - Procuradoria-Geral do Estado de Pernambuco",
+   "titulo": "PGE - PE abre processo seletivo para estágio em Direito com 26 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 26,
+   "cadastro_reserva": false,
+   "salario": 1300.0,
+   "salario_por_hora": false,
+   "cargos": "Estagiário",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-22T22:04:50+00:00",
+   "novo": true
   },
   {
    "id": "9940a65ee5afe968",
