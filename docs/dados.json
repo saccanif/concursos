@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-21T19:06:47+00:00",
+ "gerado_em": "2026-12-22T01:31:17+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 560,
- "novos": 38,
- "encerrados": 0,
+ "total": 576,
+ "novos": 51,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -47,28 +47,6 @@
    "inscricoes_ate": "2027-02-24",
    "prazo_texto": "25/01 a24/02/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
-   "novo": false
-  },
-  {
-   "id": "2af61da20b43cb2c",
-   "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
-   "titulo": "Receita Federal do Brasil - Concurso abre 146 vagas para Auditor e Analista com salários de até R$ 22.921,71",
-   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
-   "uf": "NACIONAL",
-   "uf_nome": "Nacional",
-   "vagas": 146,
-   "cadastro_reserva": false,
-   "salario": 22921.71,
-   "salario_por_hora": false,
-   "cargos": "Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-02-04",
-   "prazo_texto": "04/02/2027",
-   "visto_em": "2026-12-18T13:57:48+00:00",
    "novo": false
   },
   {
@@ -1130,6 +1108,30 @@
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "f24a0724e651a4bf",
+   "orgao": "Prefeitura de Campina do Monte Alegre",
+   "titulo": "Prefeitura de Campina do Monte Alegre - SP abre seleção para todos os níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 1769.34,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-24",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "24/12/2026 a04/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "a31afb1a29ec47a5",
@@ -2215,6 +2217,31 @@
    "novo": false
   },
   {
+   "id": "9bfb6bb14f43c50a",
+   "orgao": "Prefeitura de Quatá",
+   "titulo": "Prefeitura de Quatá - SP anuncia concurso público com 11 vagas e cadastro reserva em todos os níveis",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quata-sp-anuncia-concurso-publico-com-11-vagas-e-cadastro-reserva-em-todos-os-niveis",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 7335.04,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-05",
+   "inscricoes_ate": "2027-01-24",
+   "prazo_texto": "05 a24/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
    "id": "14dd153fad51b4e1",
    "orgao": "Prefeitura de Ribeirão Corrente",
    "titulo": "Prefeitura de Ribeirão Corrente - SP abre processo seletivo para diversos cargos",
@@ -2360,6 +2387,29 @@
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-18T18:58:30+00:00",
    "novo": false
+  },
+  {
+   "id": "f0374ee2e2c6aa46",
+   "orgao": "Prefeitura de São João das Duas Pontes",
+   "titulo": "Prefeitura de São João das Duas Pontes - SP anuncia seleção para Professores, Enfermeiro e Auxiliar de Saúde Bucal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3847.97,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "22 a28/12/2026",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "19f1d200067c111e",
@@ -2551,6 +2601,31 @@
    "prazo_texto": "17/01/2027",
    "visto_em": "2026-12-20T01:03:14+00:00",
    "novo": false
+  },
+  {
+   "id": "0b88f684a3fbb5f3",
+   "orgao": "Prefeitura de Vitória Brasil",
+   "titulo": "Prefeitura de Vitória Brasil - SP abre concurso com salários de até R$ 6.831,46",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 18,
+   "cadastro_reserva": false,
+   "salario": 6831.46,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-24",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "24/12/2026 a14/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "e6daf1043ee8667f",
@@ -2825,6 +2900,28 @@
    "prazo_texto": "04/01 a05/02/2027",
    "visto_em": "2026-12-13T02:59:07+00:00",
    "novo": false
+  },
+  {
+   "id": "141d71b4e7f344e0",
+   "orgao": "CIAGA - Centro de Instrução Almirante Graça Aranha",
+   "titulo": "CIAGA - RJ abre 50 vagas para curso de formação de Moço de Máquinas",
+   "url": "https://www.pciconcursos.com.br/noticias/ciaga-rj-abre-50-vagas-para-curso-de-formacao-de-moco-de-maquinas",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 50,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Moço de Máquinas",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-08",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "08 a14/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "ce21fc8ba81848f4",
@@ -3495,7 +3592,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-20T13:27:46+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f4535ee97f595475",
@@ -3654,6 +3751,28 @@
    "prazo_texto": "04/02/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "c9423d9a0a20a5cb",
+   "orgao": "IFSULDEMINAS - Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
+   "titulo": "IFSULDEMINAS - MG abre seleção para Programa de Aprimoramento em Medicina Veterinária",
+   "url": "https://www.pciconcursos.com.br/noticias/ifsuldeminas-mg-abre-selecao-para-programa-de-aprimoramento-em-medicina-veterinaria",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 1470.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-24",
+   "prazo_texto": "24/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "b4070f0d424261f6",
@@ -4049,6 +4168,28 @@
    "novo": false
   },
   {
+   "id": "27305b2d713ae9f1",
+   "orgao": "Prefeitura de Ferros",
+   "titulo": "Prefeitura de Ferros - MG abre processo seletivo para servente escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ferros-mg-abre-processo-seletivo-para-servente-escolar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Servente Escolar",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "30/12/2026",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
    "id": "c313e113de89386e",
    "orgao": "Prefeitura de Itabira",
    "titulo": "Prefeitura de Itabira - MG abre processo seletivo para áreas de saúde e administração",
@@ -4442,6 +4583,31 @@
    "novo": false
   },
   {
+   "id": "5a2c3dae6b3e829e",
+   "orgao": "Prefeitura de Periquito",
+   "titulo": "Prefeitura de Periquito - MG abre concurso público com 160 vagas e salários de até R$ 3.206,64",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-periquito-mg-abre-concurso-publico-com-160-vagas-e-salarios-de-ate-3206",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 160,
+   "cadastro_reserva": false,
+   "salario": 3206.64,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-01",
+   "inscricoes_ate": "2027-03-30",
+   "prazo_texto": "01 a30/03/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
    "id": "1caf58ddba5950fb",
    "orgao": "Prefeitura de Piedade do Rio Grande",
    "titulo": "Prefeitura de Piedade do Rio Grande - MG abre seleção com salários de R$ 3.242,00 para agentes de saúde e endemias",
@@ -4648,7 +4814,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-20T13:27:46+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7af28be0304fc2ba",
@@ -5231,6 +5397,26 @@
    "prazo_texto": "22/12/2026",
    "visto_em": "2026-12-20T01:03:14+00:00",
    "novo": false
+  },
+  {
+   "id": "c994ce31991d0430",
+   "orgao": "UFJF - Universidade Federal de Juiz de Fora",
+   "titulo": "UFJF - MG abre 500 vagas para pós-graduação em Gestão Pública em Proteção e Defesa Civil",
+   "url": "https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-500-vagas-para-pos-graduacao-em-gestao-publica-em-protecao-e-defesa-civil",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 500,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Não informada",
+   "niveis": [],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-28",
+   "prazo_texto": "28/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "28cb2b6098bed2fd",
@@ -6773,7 +6959,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "20/01/2027",
    "visto_em": "2026-12-20T13:27:46+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2964b1b1646c6917",
@@ -7043,6 +7229,29 @@
    "prazo_texto": "24/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "9e62e255ad5f2dad",
+   "orgao": "Prefeitura de Gramado",
+   "titulo": "Prefeitura de Gramado - RS abre concurso com 190 vagas e cadastro reserva na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-concurso-com-190-vagas-e-cadastro-reserva-na-educacao",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 190,
+   "cadastro_reserva": false,
+   "salario": 6458.06,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-28",
+   "prazo_texto": "28/12/2026 a28/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "d44f4e13b1ea2751",
@@ -8164,6 +8373,53 @@
    "novo": false
   },
   {
+   "id": "9dfb7b89a4174a3c",
+   "orgao": "Prefeitura de Bom Jesus",
+   "titulo": "Prefeitura de Bom Jesus - SC abre concurso para níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 7655.41,
+   "salario_por_hora": false,
+   "cargos": "Fiscal de Vigilância Sanitária, Odontólogo, Professor",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-19",
+   "prazo_texto": "19/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
+   "id": "2fae9e386e28173d",
+   "orgao": "Prefeitura de Bom Jesus do Oeste",
+   "titulo": "Prefeitura de Bom Jesus do Oeste - SC abre vagas para profissionais de diferentes níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 3465.44,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
    "id": "4ad9a8010bccfdfb",
    "orgao": "Prefeitura de Braço do Norte",
    "titulo": "Prefeitura de Braço do Norte - SC abre vaga para biblioteconomista",
@@ -8374,6 +8630,28 @@
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-19T07:59:23+00:00",
    "novo": false
+  },
+  {
+   "id": "99173585cf093f8d",
+   "orgao": "Prefeitura de Guaraciaba",
+   "titulo": "Prefeitura de Guaraciaba - SC abre concurso com salários de até R$ 7.984,74",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaraciaba-sc-abre-concurso-com-salarios-de-ate-7984",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 7984.74,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-19",
+   "prazo_texto": "19/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "540df7ac71a389a7",
@@ -10780,7 +11058,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "28/12/2026 a04/01/2027",
    "visto_em": "2026-12-20T13:27:46+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "13427a1b1b49110d",
@@ -11060,6 +11338,28 @@
    "prazo_texto": "21/12/2026",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "93d5d40388a94dd3",
+   "orgao": "CIABA - Centro de Instrução Almirante Braz de Aguiar",
+   "titulo": "CIABA - PA: Processo seletivo oferece 240 vagas para cursos de formação de aquaviários",
+   "url": "https://www.pciconcursos.com.br/noticias/ciaba-pa-processo-seletivo-oferece-240-vagas-para-cursos-de-formacao-de-aquaviarios",
+   "uf": "PA",
+   "uf_nome": "Pará",
+   "vagas": 240,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Marinheiro Fluvial de Máquinas, Moço de Máquinas",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-18",
+   "inscricoes_ate": "2027-01-29",
+   "prazo_texto": "18 a29/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "2b1edaebfad226d6",
@@ -11638,6 +11938,28 @@
    "novo": false
   },
   {
+   "id": "237ea3e49042c0c3",
+   "orgao": "Prefeitura de Tanquinho",
+   "titulo": "Prefeitura de Tanquinho - BA abre concurso público com vagas para Guarda Civil Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tanquinho-ba-abre-concurso-publico-com-vagas-para-guarda-civil-municipal",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 15,
+   "cadastro_reserva": false,
+   "salario": 1669.63,
+   "salario_por_hora": false,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-22",
+   "inscricoes_ate": "2027-02-04",
+   "prazo_texto": "22/12/2026 a04/02/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
+  },
+  {
    "id": "ed3b180a63fcf13b",
    "orgao": "SEC - Secretaria da Educação do Estado da Bahia",
    "titulo": "SEC - BA abre seleção interna para o Projovem com 2.795 vagas imediatas",
@@ -11967,6 +12289,31 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-11T03:34:25+00:00",
    "novo": false
+  },
+  {
+   "id": "8a05940232e1a2f4",
+   "orgao": "Prefeitura de Sambaíba",
+   "titulo": "Prefeitura de Sambaíba - MA abre concurso com 97 vagas imediatas e cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-de-reserva",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": 97,
+   "cadastro_reserva": false,
+   "salario": 7298.2,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-23",
+   "inscricoes_ate": "2027-01-23",
+   "prazo_texto": "23/12/2026 a23/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "15a86a606795bb60",
@@ -12602,6 +12949,29 @@
    "prazo_texto": "25/12/2026",
    "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
+  },
+  {
+   "id": "0c128eb7fe1ea4f4",
+   "orgao": "Prefeitura de Cristino Castro",
+   "titulo": "Prefeitura de Cristino Castro - PI abre processo seletivo com 128 vagas e salários de até R$ 2.565,31",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cristino-castro-pi-abre-processo-seletivo-com-128-vagas-e-salarios-de-ate-2565",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 128,
+   "cadastro_reserva": false,
+   "salario": 2565.31,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "04 a15/01/2027",
+   "visto_em": "2026-12-22T01:31:17+00:00",
+   "novo": true
   },
   {
    "id": "7728510bf9271cf5",
