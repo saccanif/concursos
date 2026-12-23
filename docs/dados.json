@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-23T10:16:24+00:00",
+ "gerado_em": "2026-12-23T17:24:32+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 568,
- "novos": 95,
- "encerrados": 27,
+ "total": 586,
+ "novos": 99,
+ "encerrados": 4,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -761,6 +761,31 @@
    "novo": false
   },
   {
+   "id": "e9fdcbcdce27f125",
+   "orgao": "Instituto de Estudos e Pesquisas Humaniza",
+   "titulo": "Instituto Humaniza - SP abre processo seletivo com 73 vagas para a área da saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 73,
+   "cadastro_reserva": false,
+   "salario": 4750.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "18bd99d6fb28362f",
    "orgao": "Prefeitura da Estância Turística de Brotas",
    "titulo": "Prefeitura de Brotas - SP abre concurso público para Guarda Civil Municipal",
@@ -1112,7 +1137,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "24/12/2026 a04/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a31afb1a29ec47a5",
@@ -1320,6 +1345,29 @@
    "prazo_texto": "27/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "f6a007ae89ed364c",
+   "orgao": "Prefeitura de Cruzália",
+   "titulo": "Prefeitura de Cruzália - SP abre concurso com salários de até R$ 10.171,63",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cruzalia-sp-abre-concurso-com-salarios-de-ate-10171",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 10171.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "niveis": [
+    "Fundamental",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "13518e7b2e8678b8",
@@ -1961,13 +2009,13 @@
    "novo": false
   },
   {
-   "id": "6f07d0a3c13987f8",
+   "id": "95aa6ad1544ba03a",
    "orgao": "Prefeitura de Paraíso",
-   "titulo": "Prefeitura de Paraíso - SP abre concurso com 57 vagas e salários de até R$ 13,9 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-abre-concurso-com-57-vagas-e-salarios-de-ate-13-9-mil",
+   "titulo": "Prefeitura de Paraíso - SP retifica concurso com 53 vagas e salários de até R$ 13,9 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil",
    "uf": "SP",
    "uf_nome": "São Paulo",
-   "vagas": 57,
+   "vagas": 53,
    "cadastro_reserva": false,
    "salario": 13951.68,
    "salario_por_hora": false,
@@ -1982,8 +2030,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
-   "visto_em": "2026-12-13T02:59:07+00:00",
-   "novo": false
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "0070e45328bc0768",
@@ -2174,7 +2222,7 @@
    "inscricoes_ate": "2027-01-24",
    "prazo_texto": "05 a24/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "14dd153fad51b4e1",
@@ -2344,7 +2392,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "19f1d200067c111e",
@@ -2367,6 +2415,31 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
+  },
+  {
+   "id": "784f45ad431e7fb6",
+   "orgao": "Prefeitura de São Miguel Arcanjo",
+   "titulo": "Prefeitura de São Miguel Arcanjo - SP abre concurso público com 14 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-concurso-publico-com-14-vagas-e-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 14,
+   "cadastro_reserva": false,
+   "salario": 6885.37,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-25",
+   "prazo_texto": "25/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "00911bc055109c67",
@@ -2560,7 +2633,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "24/12/2026 a14/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "01d889193c78f342",
@@ -2808,7 +2881,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "08 a14/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ce21fc8ba81848f4",
@@ -2903,6 +2976,28 @@
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "509efb299e2cd34d",
+   "orgao": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro",
+   "titulo": "UENF - RJ abre seleção com 46 vagas para bolsistas de apoio ao ensino em diversos campi",
+   "url": "https://www.pciconcursos.com.br/noticias/uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 46,
+   "cadastro_reserva": false,
+   "salario": 4000.0,
+   "salario_por_hora": false,
+   "cargos": "bolsista de apoio ao ensino",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "08/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "60449df4a4f389a6",
@@ -3550,6 +3645,51 @@
    "novo": false
   },
   {
+   "id": "c357a2a534ea228d",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG oferece vaga para médico em Belo Horizonte com salário de R$ 7.040,85",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-oferece-vaga-para-medico-em-belo-horizonte-com-salario-de-7040",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 7040.85,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "28/12/2026 a04/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
+   "id": "237eac468d6f2a6f",
+   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+   "titulo": "Fhemig - MG abre processos seletivos para diversas funções em Belo Horizonte",
+   "url": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processos-seletivos-para-diversas-funcoes-em-belo-horizonte",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 4204.52,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro, Técnico em Enfermagem, Analista de Gestão e Assistência à Saúde",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "77a67d2a93b8a10a",
    "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
    "titulo": "Hospital Metropolitano Odilon Behrens - MG abre seleção para Enfermeiro Supervisor",
@@ -3614,7 +3754,7 @@
    "inscricoes_ate": "2027-01-24",
    "prazo_texto": "24/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b4070f0d424261f6",
@@ -3983,7 +4123,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4995c7b631cd4b35",
@@ -4385,7 +4525,7 @@
    "inscricoes_ate": "2027-03-30",
    "prazo_texto": "01 a30/03/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1caf58ddba5950fb",
@@ -5104,7 +5244,7 @@
    "inscricoes_ate": "2027-01-28",
    "prazo_texto": "28/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "28cb2b6098bed2fd",
@@ -5930,6 +6070,31 @@
    "novo": false
   },
   {
+   "id": "11c871556bc42227",
+   "orgao": "Prefeitura de Kaloré",
+   "titulo": "Prefeitura de Kaloré - PR abre concurso com 69 vagas e salários de até R$ 14 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 69,
+   "cadastro_reserva": false,
+   "salario": 14000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-30",
+   "inscricoes_ate": "2027-02-01",
+   "prazo_texto": "30/12/2026 a01/02/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "4c24199a2d21963d",
    "orgao": "Prefeitura de Mallet",
    "titulo": "Prefeitura de Mallet - PR abre seleção para Assistente Social com salário de R$ 5.051,10",
@@ -6165,6 +6330,28 @@
    "novo": false
   },
   {
+   "id": "1c1b65f8bc1141f8",
+   "orgao": "Prefeitura de Sengés",
+   "titulo": "Prefeitura de Sengés - PR abre concurso público para Guarda Civil Municipal com salários de R$ 5.097,76",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senges-pr-abre-concurso-publico-para-guarda-civil-municipal-com-salarios-de-5097",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 13,
+   "cadastro_reserva": false,
+   "salario": 5097.76,
+   "salario_por_hora": false,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "Reaberto até08/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "dff07e8f3d0bcdfe",
    "orgao": "Prefeitura do Município de Pinhais",
    "titulo": "Prefeitura de Pinhais - PR abre três novos concursos públicos com salários iniciais de até R$ 21 mil",
@@ -6188,6 +6375,29 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "b9f317166ed8bf4d",
+   "orgao": "SAAEK - Serviço Autônomo de Água e Esgoto de Kaloré",
+   "titulo": "SAAEK de Kaloré - PR abre concurso público para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/saaek-de-kalore-pr-abre-concurso-publico-para-diversos-cargos",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2525.15,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar Administrativo, Auxiliar de Serviços Gerais, Encanador",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-30",
+   "inscricoes_ate": "2027-02-01",
+   "prazo_texto": "30/12/2026 a01/02/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "fbc19e93abef7ec0",
@@ -6352,6 +6562,28 @@
    "novo": false
   },
   {
+   "id": "9fcd6dedf8346753",
+   "orgao": "Prefeitura de André da Rocha",
+   "titulo": "Prefeitura de André da Rocha - RS abre processo seletivo para médico veterinário",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 4381.86,
+   "salario_por_hora": false,
+   "cargos": "Médico veterinário",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "Prorrogado até29/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "fe4aedaafe784201",
    "orgao": "Prefeitura de Arambaré",
    "titulo": "Prefeitura de Arambaré - RS abre processo seletivo com 27 vagas temporárias",
@@ -6440,6 +6672,31 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-23T02:29:42+00:00",
+   "novo": true
+  },
+  {
+   "id": "84b63d3e82c6684d",
+   "orgao": "Prefeitura de Capão Bonito do Sul",
+   "titulo": "Prefeitura de Capão Bonito do Sul - RS abre concurso e processo seletivo com 28 vagas totais",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-e-processo-seletivo-com-28-vagas-totais",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 28,
+   "cadastro_reserva": false,
+   "salario": 7013.27,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-21",
+   "prazo_texto": "21/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
    "novo": true
   },
   {
@@ -6533,13 +6790,13 @@
    "novo": false
   },
   {
-   "id": "2364da630ac80281",
+   "id": "40b6be0f0ec66702",
    "orgao": "Prefeitura de Coxilha",
-   "titulo": "Prefeitura de Coxilha - RS abre concurso público com 38 vagas e salários de até R$ 6.491,98",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coxilha-rs-abre-concurso-publico-com-38-vagas-e-salarios-de-ate-6491",
+   "titulo": "Prefeitura de Coxilha - RS abre concurso público com salários de até R$ 6.491,98",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491",
    "uf": "RS",
    "uf_nome": "Rio Grande do Sul",
-   "vagas": 38,
+   "vagas": 39,
    "cadastro_reserva": false,
    "salario": 6491.98,
    "salario_por_hora": false,
@@ -6552,7 +6809,7 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
-   "visto_em": "2026-12-22T16:53:36+00:00",
+   "visto_em": "2026-12-23T17:24:32+00:00",
    "novo": true
   },
   {
@@ -6665,7 +6922,7 @@
    "inscricoes_ate": "2027-01-28",
    "prazo_texto": "28/12/2026 a28/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1b40c724657aa26d",
@@ -7811,7 +8068,7 @@
    "inscricoes_ate": "2027-01-19",
    "prazo_texto": "19/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2fae9e386e28173d",
@@ -7835,7 +8092,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6cd1209de225e4a9",
@@ -8073,7 +8330,7 @@
    "inscricoes_ate": "2027-01-19",
    "prazo_texto": "19/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "540df7ac71a389a7",
@@ -10169,6 +10426,26 @@
    "novo": true
   },
   {
+   "id": "ea1efdf6dd1a0ff1",
+   "orgao": "SEMMA - Secretaria Municipal de Meio Ambiente de Paranaíba",
+   "titulo": "Prefeitura de Paranaíba - MS abre vagas para níveis elementares na área de meio ambiente",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-meio-ambiente",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 1719.25,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado",
+   "niveis": [],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "28 a29/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "4753250f187214fb",
    "orgao": "SEMS - Secretaria Municipal de Saúde",
    "titulo": "Prefeitura de Dourados - MS abre seleção para residência em Saúde Mental com bolsa superior a R$ 4 mil",
@@ -10501,29 +10778,28 @@
    "novo": false
   },
   {
-   "id": "aae677af20935552",
+   "id": "c284e79e484cf4e4",
    "orgao": "Prefeitura de Santo Antônio do Leverger",
-   "titulo": "Prefeitura de Santo Antônio do Leverger - MT abre 92 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-abre-92-vagas-e-cadastro-reserva",
+   "titulo": "Prefeitura de Santo Antônio do Leverger - MT retifica processo seletivo com 120 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-retifica-processo-seletivo-com-120-vagas-e-cadastro-reserva",
    "uf": "MT",
    "uf_nome": "Mato Grosso",
-   "vagas": 92,
+   "vagas": 120,
    "cadastro_reserva": false,
    "salario": 4628.86,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental / Médio / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
-    "Técnico",
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-29",
-   "prazo_texto": "29/12/2026",
-   "visto_em": "2026-12-16T21:48:10+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "Prorrogado até04/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "d48313ad989964be",
@@ -10780,6 +11056,29 @@
    "novo": false
   },
   {
+   "id": "b256af76bd5a8169",
+   "orgao": "Prefeitura de Manicoré",
+   "titulo": "Prefeitura de Manicoré - AM publica novo edital de seleção com 613 vagas para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao",
+   "uf": "AM",
+   "uf_nome": "Amazonas",
+   "vagas": 613,
+   "cadastro_reserva": false,
+   "salario": 2950.54,
+   "salario_por_hora": false,
+   "cargos": "Professor, Pedagogo",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "0c9bdd024de0ac92",
    "orgao": "Prefeitura de Parintins",
    "titulo": "Prefeitura de Parintins - AM abre concurso com 301 vagas imediatas e cadastro reserva",
@@ -10964,7 +11263,7 @@
    "inscricoes_ate": "2027-01-29",
    "prazo_texto": "18 a29/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2b1edaebfad226d6",
@@ -11502,6 +11801,28 @@
    "novo": true
   },
   {
+   "id": "d9d4076bece16ff1",
+   "orgao": "OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu",
+   "titulo": "OGMOSA - BA abre processo seletivo para 50 vagas de trabalhador portuário avulso em Salvador e Aratu",
+   "url": "https://www.pciconcursos.com.br/noticias/ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 50,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "8dafd969c85ca61d",
    "orgao": "PGE - Procuradoria Geral do Estado da Bahia",
    "titulo": "PGE - BA abre concurso público com 20 vagas para Procurador do Estado",
@@ -11659,7 +11980,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "04/02/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8e93b2c4a15c0c20",
@@ -11988,6 +12309,28 @@
    "novo": true
   },
   {
+   "id": "c14ea5302318eac6",
+   "orgao": "SME - Secretaria Municipal da Educação de Meruoca",
+   "titulo": "SME de Meruoca - CE abre seleção para formação de banco de gestores escolares",
+   "url": "https://www.pciconcursos.com.br/noticias/sme-de-meruoca-ce-abre-selecao-para-formacao-de-banco-de-gestores-escolares",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Diretor Escolar",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "19a8372e7ccdffc5",
    "orgao": "Câmara de Itaipava do Grajaú",
    "titulo": "Câmara de Itaipava do Grajaú - MA anuncia concurso com salários de até R$ 5.495,80",
@@ -12034,7 +12377,7 @@
    "inscricoes_ate": "2027-01-23",
    "prazo_texto": "23/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5c4034f1bbdd6c20",
@@ -12080,6 +12423,53 @@
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-17T02:30:02+00:00",
    "novo": false
+  },
+  {
+   "id": "848ee040e9460f80",
+   "orgao": "Senac - Serviço Nacional de Aprendizagem Comercial",
+   "titulo": "Senac - MA abre processo seletivo com salários de até R$ 7.289,03",
+   "url": "https://www.pciconcursos.com.br/noticias/senac-ma-abre-processo-seletivo-com-salarios-de-ate-7289",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 7289.03,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
+   "id": "0a9b4c1d6ae16e28",
+   "orgao": "SESI - Serviço Social da Indústria, Departamento Regional do Maranhão",
+   "titulo": "SESI - MA abre processo seletivo para técnico de enfermagem em Caxias",
+   "url": "https://www.pciconcursos.com.br/noticias/sesi-ma-abre-processo-seletivo-para-tecnico-de-enfermagem-em-caxias",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 3967.26,
+   "salario_por_hora": false,
+   "cargos": "Assistente Técnico Técnico de Enfermagem",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "4c0c5b1e1e2183d2",
@@ -12595,6 +12985,28 @@
    "novo": false
   },
   {
+   "id": "9340d278ccba2468",
+   "orgao": "Prefeitura do Paulista",
+   "titulo": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 100,
+   "cadastro_reserva": false,
+   "salario": 1800.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
+  },
+  {
    "id": "34c5901a0525eec4",
    "orgao": "SEAP - Secretaria de Administração Penitenciária e Ressocialização",
    "titulo": "SEAP - PE abre concurso público com 700 vagas para policial penal",
@@ -12804,7 +13216,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "04 a15/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7728510bf9271cf5",
@@ -12856,13 +13268,13 @@
    "novo": false
   },
   {
-   "id": "0eeaf5afafcc379e",
+   "id": "98497a62da7ad742",
    "orgao": "Prefeitura de Landri Sales",
-   "titulo": "Prefeitura de Landri Sales - PI abre concurso com 57 vagas para a educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-landri-sales-pi-abre-concurso-com-57-vagas-para-a-educacao",
+   "titulo": "Prefeitura de Landri Sales - PI retifica concurso com 54 vagas para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-landri-sales-pi-retifica-concurso-com-54-vagas-para-a-educacao",
    "uf": "PI",
    "uf_nome": "Piauí",
-   "vagas": 57,
+   "vagas": 54,
    "cadastro_reserva": false,
    "salario": 5130.64,
    "salario_por_hora": false,
@@ -12875,8 +13287,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
-   "visto_em": "2026-12-11T20:58:51+00:00",
-   "novo": false
+   "visto_em": "2026-12-23T17:24:32+00:00",
+   "novo": true
   },
   {
    "id": "d452e3e5c0e21db3",
