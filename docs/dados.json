@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T03:22:52+00:00",
+ "gerado_em": "2026-12-24T10:42:19+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 572,
- "novos": 112,
- "encerrados": 38,
+ "total": 576,
+ "novos": 81,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -467,7 +467,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "28/12/2026 a06/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "03b7c80c0267c251",
@@ -1984,6 +1984,30 @@
    "novo": false
   },
   {
+   "id": "a02a9eab517c6b2b",
+   "orgao": "Prefeitura de Nova Luzitânia",
+   "titulo": "Prefeitura de Nova Luzitânia - SP abre processo seletivo para cargos na área da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-luzitania-sp-abre-processo-seletivo-para-cargos-na-area-da-educacao",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1750.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar, Professor de Educação Básica I",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "28 a30/12/2026",
+   "visto_em": "2026-12-24T10:42:19+00:00",
+   "novo": true
+  },
+  {
    "id": "b4819306fc1ee635",
    "orgao": "Prefeitura de Ouro Verde",
    "titulo": "Prefeitura de Ouro Verde - SP abre concurso público para cadastro reserva em diversas áreas",
@@ -2740,7 +2764,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c95609112cf2381a",
@@ -3039,7 +3063,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3f6a8a5539b15fdc",
@@ -3850,6 +3874,30 @@
    "novo": false
   },
   {
+   "id": "e29c570a3ab5f6ff",
+   "orgao": "Prefeitura de Almenara",
+   "titulo": "Prefeitura de Almenara - MG abre processo seletivo para cadastro reserva na rede de ensino",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-almenara-mg-abre-processo-seletivo-para-cadastro-reserva-na-rede-de-ensino",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "10/01/2027",
+   "visto_em": "2026-12-24T10:42:19+00:00",
+   "novo": true
+  },
+  {
    "id": "b19d913d52e740c6",
    "orgao": "Prefeitura de Antônio Prado de Minas",
    "titulo": "Prefeitura de Antônio Prado de Minas - MG prorroga inscrições de concurso público e exclui cargo",
@@ -4197,7 +4245,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c313e113de89386e",
@@ -4998,7 +5046,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "29/12/2026 a12/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f1c0c4d384d851ff",
@@ -5135,7 +5183,7 @@
    "inscricoes_ate": "2027-05-12",
    "prazo_texto": "12/04 a12/05/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c994ce31991d0430",
@@ -5794,7 +5842,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a4b11753300dd311",
@@ -5866,7 +5914,7 @@
    "inscricoes_ate": "2027-01-31",
    "prazo_texto": "01 a31/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7c0898918d595793",
@@ -6657,7 +6705,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2bd6b182e2252e5a",
@@ -7047,7 +7095,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d75e4f905bdbabd5",
@@ -7092,7 +7140,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bb034714c64974ad",
@@ -7165,7 +7213,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e95ac4e3a3c24753",
@@ -8556,7 +8604,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "eb9fa56f5737ce17",
@@ -8627,7 +8675,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "57d09405f70cdce7",
@@ -8723,7 +8771,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "33484efe253903ee",
@@ -8747,7 +8795,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "21/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "35b9d373e9df5fe0",
@@ -9135,7 +9183,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "999c4e4bb1b6c31a",
@@ -9587,7 +9635,7 @@
    "inscricoes_ate": "2027-03-08",
    "prazo_texto": "26/01 a08/03/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fd57ab958062bb61",
@@ -9682,7 +9730,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3a0e1fd751d181ef",
@@ -9728,7 +9776,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ac01e8996111f3b4",
@@ -10028,7 +10076,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "06 a08/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e708501700a8f054",
@@ -10398,7 +10446,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "26e0fc8d2fb3f8af",
@@ -10870,7 +10918,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "04 a11/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ab285e91ac7739ce",
@@ -11125,7 +11173,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "28/12/2026 a08/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bdd0ad44558749d2",
@@ -11196,7 +11244,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "04 a15/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cfb2d4f4ecbf946f",
@@ -11333,7 +11381,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2f0135514a49b9aa",
@@ -11451,7 +11499,7 @@
    "inscricoes_ate": "2027-02-11",
    "prazo_texto": "04/01 a11/02/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bfcd0a171f11f6ed",
@@ -11497,7 +11545,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d9d4076bece16ff1",
@@ -11798,7 +11846,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6b9b89adfbf53328",
@@ -11990,6 +12038,28 @@
    "novo": true
   },
   {
+   "id": "bd3a8cb8580e94d6",
+   "orgao": "Prefeitura de Solonópole",
+   "titulo": "Prefeitura de Solonópole - CE abre concurso para Guarda Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 5,
+   "cadastro_reserva": true,
+   "salario": 1945.2,
+   "salario_por_hora": false,
+   "cargos": "Guarda Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-25",
+   "prazo_texto": "25/01/2027",
+   "visto_em": "2026-12-24T10:42:19+00:00",
+   "novo": true
+  },
+  {
    "id": "25ce0972bd85f8b3",
    "orgao": "Secretaria Municipal de Saúde de Fortim",
    "titulo": "Prefeitura de Fortim - CE abre seleção para odontólogo especialista",
@@ -12104,6 +12174,30 @@
    "prazo_texto": "24/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "6a07651ad2d5938e",
+   "orgao": "SEAP - Secretaria de Estado de Administração Penitenciária",
+   "titulo": "SEAP - MA abre 12 processos seletivos para cadastro reserva em unidades prisionais",
+   "url": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3644.68,
+   "salario_por_hora": false,
+   "cargos": "Técnico Penitenciário, Especialista Penitenciário, Auxiliar Penitenciário",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "28/12/2026 a11/01/2027",
+   "visto_em": "2026-12-24T10:42:19+00:00",
+   "novo": true
   },
   {
    "id": "ea5dd1b80f183819",
@@ -12240,7 +12334,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "Reaberto até20/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dcc86dade255890e",
@@ -12265,7 +12359,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "Reaberto até20/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e775a10b237401a6",
@@ -12287,7 +12381,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "Reaberto até20/01/2027",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "71fa23c3831b9e96",
@@ -12383,7 +12477,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d2ae9b9924c3cec9",
@@ -12452,7 +12546,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-22T22:04:50+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9940a65ee5afe968",
@@ -12617,7 +12711,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5a97116219f5c845",
@@ -13095,8 +13189,8 @@
    "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1657-vagas-em-26-municipios",
    "uf": "PI",
    "uf_nome": "Piauí",
-   "vagas": 657,
-   "cadastro_reserva": true,
+   "vagas": 1657,
+   "cadastro_reserva": false,
    "salario": 10818.84,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
