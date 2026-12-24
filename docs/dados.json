@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T17:47:41+00:00",
+ "gerado_em": "2026-12-24T23:01:14+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 597,
- "novos": 82,
- "encerrados": 1,
+ "total": 601,
+ "novos": 79,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -3022,17 +3022,17 @@
    "novo": false
   },
   {
-   "id": "509efb299e2cd34d",
+   "id": "b3e838d7ab3ffb9b",
    "orgao": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro",
-   "titulo": "UENF - RJ abre seleção com 46 vagas para bolsistas de apoio ao ensino em diversos campi",
-   "url": "https://www.pciconcursos.com.br/noticias/uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi",
+   "titulo": "UENF - RJ retifica seleção com 48 vagas para bolsistas de apoio ao ensino",
+   "url": "https://www.pciconcursos.com.br/noticias/uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino",
    "uf": "RJ",
    "uf_nome": "Rio de Janeiro",
-   "vagas": 46,
+   "vagas": 48,
    "cadastro_reserva": false,
    "salario": 4000.0,
    "salario_por_hora": false,
-   "cargos": "bolsista de apoio ao ensino",
+   "cargos": "Apoio ao ensino",
    "escolaridade": "Superior",
    "niveis": [
     "Superior"
@@ -3040,7 +3040,7 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
-   "visto_em": "2026-12-23T17:24:32+00:00",
+   "visto_em": "2026-12-24T23:01:14+00:00",
    "novo": true
   },
   {
@@ -4523,7 +4523,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "966cfac7c177a9c3",
@@ -5140,7 +5140,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "28 a30/12/2026",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "959fd03088e57f00",
@@ -5342,6 +5342,28 @@
    "novo": true
   },
   {
+   "id": "396af61649bb0d6b",
+   "orgao": "Prefeitura de Afonso Cláudio",
+   "titulo": "Prefeitura de Afonso Cláudio - ES abre seleção para cargo de motorista na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-educacao",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Motorista",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "29/12/2026 a05/01/2027",
+   "visto_em": "2026-12-24T23:01:14+00:00",
+   "novo": true
+  },
+  {
    "id": "eb79cb916985836c",
    "orgao": "Prefeitura de Alegre",
    "titulo": "Prefeitura de Alegre - ES abre processo seletivo para cadastro reserva em diversos cargos",
@@ -5457,6 +5479,30 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
+   "novo": true
+  },
+  {
+   "id": "f9fa7d1b78263468",
+   "orgao": "Prefeitura de Pinheiros",
+   "titulo": "Prefeitura de Pinheiros - ES abre processo seletivo para profissionais de todos os níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinheiros-es-abre-processo-seletivo-para-profissionais-de-todos-os-niveis-de-escolaridade",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 5441.85,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-01-17",
+   "prazo_texto": "11 a17/01/2027",
+   "visto_em": "2026-12-24T23:01:14+00:00",
    "novo": true
   },
   {
@@ -5640,7 +5686,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a76364b70cbde86a",
@@ -7422,6 +7468,28 @@
    "novo": false
   },
   {
+   "id": "97eb0beb2ce5b805",
+   "orgao": "Prefeitura de São João da Urtiga",
+   "titulo": "Prefeitura de São João da Urtiga - RS abre vagas para educador físico",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-da-urtiga-rs-abre-vagas-para-educador-fisico",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2599.74,
+   "salario_por_hora": false,
+   "cargos": "Educador Físico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "28/12/2026 a08/01/2027",
+   "visto_em": "2026-12-24T23:01:14+00:00",
+   "novo": true
+  },
+  {
    "id": "92be515c141ad951",
    "orgao": "Prefeitura de São Marcos",
    "titulo": "Prefeitura de São Marcos - RS abre processos seletivos para Agente Social e Professor de Séries Iniciais",
@@ -7631,7 +7699,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4ea91b5624f643db",
@@ -10068,7 +10136,7 @@
    "salario": 1684.22,
    "salario_por_hora": false,
    "cargos": "Auxiliar de Serviços Gerais, Motorista",
-   "escolaridade": "Fundamental",
+   "escolaridade": "Fundamental Incompleto",
    "niveis": [
     "Fundamental"
    ],
@@ -10535,7 +10603,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "63eb19fe804504fd",
@@ -11426,6 +11494,30 @@
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "4ef88b403ad749fd",
+   "orgao": "Prefeitura de Alta Floresta D'Oeste",
+   "titulo": "Prefeitura de Alta Floresta D'Oeste - RO divulga Processo Seletivo na Educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alta-floresta-doeste-ro-divulga-processo-seletivo-na-educacao",
+   "uf": "RO",
+   "uf_nome": "Rondônia",
+   "vagas": 28,
+   "cadastro_reserva": false,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "28/12/2026 a08/01/2027",
+   "visto_em": "2026-12-24T23:01:14+00:00",
+   "novo": true
   },
   {
    "id": "7170bb566e3aa31b",
@@ -12517,7 +12609,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c14ea5302318eac6",
@@ -13310,7 +13402,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f40fd04b68f25f59",
@@ -13621,13 +13713,13 @@
    "novo": false
   },
   {
-   "id": "a3b234362deca834",
+   "id": "7dcc9aceefb6a730",
    "orgao": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí",
-   "titulo": "SimPIAUÍ - PI divulga concursos públicos com 1.744 vagas em 28 municípios",
-   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1744-vagas-em-28-municipios",
+   "titulo": "SimPIAUÍ - PI divulga concursos públicos com 1.883 vagas em 29 municípios",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
    "uf": "PI",
    "uf_nome": "Piauí",
-   "vagas": 1744,
+   "vagas": 1883,
    "cadastro_reserva": false,
    "salario": 12750.0,
    "salario_por_hora": false,
@@ -13642,7 +13734,7 @@
    "inscricoes_de": "2027-01-06",
    "inscricoes_ate": "2027-01-30",
    "prazo_texto": "06 a30/01/2027",
-   "visto_em": "2026-12-24T17:47:41+00:00",
+   "visto_em": "2026-12-24T23:01:14+00:00",
    "novo": true
   },
   {
