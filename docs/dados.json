@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T23:01:14+00:00",
+ "gerado_em": "2026-12-25T03:10:59+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 601,
+ "total": 596,
  "novos": 79,
- "encerrados": 2,
+ "encerrados": 7,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -375,29 +375,6 @@
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-16T12:29:01+00:00",
    "novo": false
-  },
-  {
-   "id": "87c833080417a280",
-   "orgao": "ETEC - Escola Técnica Estadual Parque Belém",
-   "titulo": "CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde",
-   "url": "https://www.pciconcursos.com.br/noticias/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 3113.11,
-   "salario_por_hora": false,
-   "cargos": "Auxiliar de Docente",
-   "escolaridade": "Técnico / Superior",
-   "niveis": [
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
   },
   {
    "id": "d052547263ecd793",
@@ -5028,29 +5005,6 @@
    "novo": false
   },
   {
-   "id": "a32d044408da5583",
-   "orgao": "Prefeitura de Timóteo",
-   "titulo": "Prefeitura de Timóteo - MG abre processo seletivo com 25 vagas para assistência social",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timoteo-mg-abre-processo-seletivo-com-25-vagas-para-assistencia-social",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": 25,
-   "cadastro_reserva": false,
-   "salario": 4269.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": false
-  },
-  {
    "id": "80325fc079406e99",
    "orgao": "Prefeitura de Tocos do Moji",
    "titulo": "Prefeitura de Tocos do Moji - MG retifica edital de processo seletivo para Agente Comunitário de Saúde",
@@ -5551,6 +5505,29 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": false
+  },
+  {
+   "id": "aa443662bb8f4ca6",
+   "orgao": "Prefeitura de Vitória - Secretaria Municipal de Saúde",
+   "titulo": "SEGES de Vitória - ES abre vagas para técnicos em prótese e higiene dental",
+   "url": "https://www.pciconcursos.com.br/noticias/seges-de-vitoria-es-abre-vagas-para-tecnicos-em-protese-e-higiene-dental",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2267.88,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Prótese Dentária, Técnico em Higiene Dental",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": "2026-12-30",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "30/12/2026 a12/01/2027",
+   "visto_em": "2026-12-25T03:10:59+00:00",
+   "novo": true
   },
   {
    "id": "4bbf594f096b2d1a",
@@ -6984,28 +6961,6 @@
    "novo": false
   },
   {
-   "id": "9bf88a5d9bf44d4a",
-   "orgao": "Prefeitura de Forquetinha",
-   "titulo": "Prefeitura de Forquetinha - RS abre processo seletivo para instrutor de atividades físicas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-forquetinha-rs-abre-processo-seletivo-para-instrutor-de-atividades-fisicas",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": 2,
-   "cadastro_reserva": false,
-   "salario": 3000.0,
-   "salario_por_hora": false,
-   "cargos": "Instrutor de Atividades Físicas",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-16T21:48:10+00:00",
-   "novo": false
-  },
-  {
    "id": "9e62e255ad5f2dad",
    "orgao": "Prefeitura de Gramado",
    "titulo": "Prefeitura de Gramado - RS abre concurso com 190 vagas e cadastro reserva na educação",
@@ -7343,9 +7298,9 @@
    "niveis": [
     "Fundamental"
    ],
-   "inscricoes_de": "2026-12-25",
+   "inscricoes_de": null,
    "inscricoes_ate": "2026-12-31",
-   "prazo_texto": "25 a31/12/2026",
+   "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
    "novo": true
   },
@@ -9869,30 +9824,6 @@
    "novo": false
   },
   {
-   "id": "ebbea2e44934f7af",
-   "orgao": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
-   "titulo": "IGESDF - DF anuncia processos seletivos para níveis fundamental, médio e superior",
-   "url": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 4451.35,
-   "salario_por_hora": false,
-   "cargos": "Analista I, Recepcionista, Auxiliar de Manutenção Predial",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": false
-  },
-  {
    "id": "fbbc1ad7a12e7722",
    "orgao": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
    "titulo": "IGESDF - DF abre seleção para médico urologista com salário de R$ 13.359,56",
@@ -10162,9 +10093,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-21",
-   "prazo_texto": "21/01/2027",
+   "inscricoes_de": "2027-01-20",
+   "inscricoes_ate": "2027-02-19",
+   "prazo_texto": "20/01 a19/02/2027",
    "visto_em": "2026-11-24T21:18:28+00:00",
    "novo": false
   },
@@ -10985,29 +10916,6 @@
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-21T02:15:28+00:00",
    "novo": false
-  },
-  {
-   "id": "6978b5e48b4abf70",
-   "orgao": "Prefeitura de São Pedro da Cipa",
-   "titulo": "Prefeitura de São Pedro da Cipa - MT abre processo seletivo para cadastro reserva com salários de até R$ 6.042,33",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-da-cipa-mt-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-6042",
-   "uf": "MT",
-   "uf_nome": "Mato Grosso",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 6042.33,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
   },
   {
    "id": "25d4037a8632dfb2",
@@ -12402,6 +12310,30 @@
    "novo": false
   },
   {
+   "id": "518c52b76bd57dbc",
+   "orgao": "Prefeitura de Itaitinga",
+   "titulo": "Prefeitura de Itaitinga - CE abre concursos públicos com centenas de vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 328,
+   "cadastro_reserva": false,
+   "salario": 8977.95,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-25",
+   "prazo_texto": "25/01/2027",
+   "visto_em": "2026-12-25T03:10:59+00:00",
+   "novo": true
+  },
+  {
    "id": "1f6a3753900011c9",
    "orgao": "Prefeitura de Jaguaretama",
    "titulo": "Prefeitura de Jaguaretama - CE anuncia vagas de nível superior na educação",
@@ -12680,29 +12612,6 @@
    "inscricoes_ate": "2027-01-23",
    "prazo_texto": "23/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": false
-  },
-  {
-   "id": "5c4034f1bbdd6c20",
-   "orgao": "SEAP - Secretaria de Estado de Administração Penitenciária",
-   "titulo": "SEAP - MA abre 9 processos seletivos para cadastro reserva em unidades prisionais",
-   "url": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-9-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais",
-   "uf": "MA",
-   "uf_nome": "Maranhão",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 3644.68,
-   "salario_por_hora": false,
-   "cargos": "Auxiliar Penitenciário Temporário, Especialista Penitenciário, Técnico Penitenciário Administrativo",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
   },
   {
@@ -13896,29 +13805,6 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": false
-  },
-  {
-   "id": "84fa920903bf8a9d",
-   "orgao": "Prefeitura de Janduís",
-   "titulo": "Prefeitura de Janduís - RN abre processo seletivo para preencher 8 vagas temporárias",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
-   "uf": "RN",
-   "uf_nome": "Rio Grande do Norte",
-   "vagas": 8,
-   "cadastro_reserva": false,
-   "salario": 2532.81,
-   "salario_por_hora": false,
-   "cargos": "Técnico de Referência, Educador Social, Assistente Social",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-24",
-   "prazo_texto": "24/12/2026",
-   "visto_em": "2026-12-18T13:57:48+00:00",
    "novo": false
   },
   {
