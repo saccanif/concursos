@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T03:10:59+00:00",
+ "gerado_em": "2026-12-25T10:42:37+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 596,
- "novos": 79,
- "encerrados": 7,
+ "total": 616,
+ "novos": 78,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -28,6 +28,72 @@
    "novo": false
   },
   {
+   "id": "7c5a632103ed6406",
+   "orgao": "Com1ºDN - Comando do 1º Distrito Naval",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG prorroga seleção para oficiais temporários",
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 181,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
+   "id": "a39e38fa79805708",
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - AM e RO prorroga inscrições de seleção para Oficiais Temporários",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 23,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
+   "id": "b550ab13b5c07e86",
+   "orgao": "Comando do 7º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 7º Distrito Naval prorroga processo seletivo para 18 vagas de oficiais temporários",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 18,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "3e832b0f3be37ef9",
    "orgao": "Marinha do Brasil",
    "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
@@ -48,6 +114,50 @@
    "prazo_texto": "25/01 a24/02/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
    "novo": false
+  },
+  {
+   "id": "eeed6243d7250555",
+   "orgao": "Marinha do Brasil - Comando do 3º Distrito Naval",
+   "titulo": "Marinha do Brasil - 3º Distrito Naval prorroga seleção para Oficiais Temporários",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 35,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
+   "id": "b27cbf83549c8e1b",
+   "orgao": "Marinha do Brasil - Comando do 4º Distrito Naval",
+   "titulo": "Marinha do Brasil - 4º Distrito Naval prorroga seleção para oficiais temporários com 26 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "uf": "NACIONAL",
+   "uf_nome": "Nacional",
+   "vagas": 26,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "02e6095ecd17dd2d",
@@ -329,6 +439,29 @@
    "novo": false
   },
   {
+   "id": "b81ca70906046f44",
+   "orgao": "Com8ºDN - Comando do 8º Distrito Naval",
+   "titulo": "Comando do 8º Distrito Naval - SP abre seleção para o Serviço Militar Voluntário com 9 vagas de nível médio técnico",
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 9,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "5abd5af2f4c0f169",
    "orgao": "COMAER - Comando da Aeronáutica",
    "titulo": "Comando da Aeronáutica - SP: Processo seletivo abre 173 vagas para sargentos na EEAR",
@@ -350,6 +483,28 @@
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "a0b5ebb54688a42f",
+   "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 39,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Oficiais temporários RM2",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "3735b0d0f7e148dc",
@@ -805,7 +960,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "18bd99d6fb28362f",
@@ -1366,7 +1521,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "13518e7b2e8678b8",
@@ -2054,7 +2209,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0070e45328bc0768",
@@ -2437,7 +2592,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c52f725778e809e5",
@@ -2951,6 +3106,30 @@
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "3356d1d6a436030e",
+   "orgao": "Marinha do Brasil",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG/ES abre seleção com 358 vagas temporárias",
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 358,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "381f63730d98aad4",
@@ -3756,7 +3935,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "28/12/2026 a04/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "237eac468d6f2a6f",
@@ -3779,7 +3958,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "77a67d2a93b8a10a",
@@ -4886,6 +5065,30 @@
    "novo": false
   },
   {
+   "id": "5be6bcbfec0f0cd2",
+   "orgao": "Prefeitura de São João do Paraíso",
+   "titulo": "Prefeitura de São João do Paraíso - MG prorroga inscrições de processo seletivo para a Educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3078.37,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-01",
+   "prazo_texto": "Prorrogado até01/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "db678a6373d20c3b",
    "orgao": "Prefeitura de São José do Divino",
    "titulo": "Prefeitura de São José do Divino - MG abre concurso público para diversos cargos",
@@ -5505,6 +5708,28 @@
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": false
+  },
+  {
+   "id": "85b2fcfee5bfcf01",
+   "orgao": "Prefeitura de Sooretama",
+   "titulo": "Prefeitura de Sooretama - ES abre processo seletivo para profissionais da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-profissionais-da-educacao",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "aa443662bb8f4ca6",
@@ -6129,7 +6354,7 @@
    "inscricoes_ate": "2027-02-01",
    "prazo_texto": "30/12/2026 a01/02/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4c24199a2d21963d",
@@ -6363,7 +6588,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "Reaberto até08/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dff07e8f3d0bcdfe",
@@ -6411,7 +6636,7 @@
    "inscricoes_ate": "2027-02-01",
    "prazo_texto": "30/12/2026 a01/02/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fbc19e93abef7ec0",
@@ -6458,6 +6683,52 @@
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-21T19:06:47+00:00",
    "novo": false
+  },
+  {
+   "id": "54797a7be79f19b6",
+   "orgao": "Com5ºDN - Comando do 5º Distrito Naval",
+   "titulo": "Marinha do Brasil - RS e SC abre 27 vagas para serviço militar voluntário temporário",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
+   "id": "b65ebda3fdef32d3",
+   "orgao": "Comando do 5º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 5º Distrito Naval prorroga seleção com 6 vagas para Oficiais Médicos Temporários no RS",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "Prorrogado até10/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "c11fb773664e7ac2",
@@ -6595,7 +6866,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "Prorrogado até29/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "aff9ab98d5cc828e",
@@ -6756,7 +7027,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "21/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e805a1573edd830b",
@@ -6869,7 +7140,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "48cb36ca83fb3417",
@@ -9779,6 +10050,30 @@
    "novo": false
   },
   {
+   "id": "11e92a3b87ed4fc5",
+   "orgao": "Com7ºDN - Comando do 7º Distrito Naval",
+   "titulo": "Marinha do Brasil - DF e TO: Processo Seletivo abre 37 vagas para Praças temporários",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios",
+   "uf": "DF",
+   "uf_nome": "Distrito Federal",
+   "vagas": 37,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "fe8504231fca22c4",
    "orgao": "CONFEF - Conselho Federal de Educação Física",
    "titulo": "CONFEF - DF abre concurso com 32 vagas e cadastro reserva para níveis médio e superior",
@@ -10309,6 +10604,30 @@
    "novo": false
   },
   {
+   "id": "93ed7129189d55c2",
+   "orgao": "Comando do 6º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - MS abre seleção para 14 vagas e cadastro de reserva no 6º Distrito Naval",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-selecao-para-14-vagas-e-cadastro-de-reserva-no-6-distrito-naval",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": 14,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "ed4693084e843bb3",
    "orgao": "Marinha do Brasil - Comando do 6º Distrito Naval",
    "titulo": "Marinha do Brasil - MS abre 17 vagas e cadastro reserva para oficiais temporários em Ladário",
@@ -10512,7 +10831,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "28 a29/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4753250f187214fb",
@@ -10868,7 +11187,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "Prorrogado até04/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d48313ad989964be",
@@ -11055,6 +11374,30 @@
    "novo": false
   },
   {
+   "id": "a86192e259c4f8bb",
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval",
+   "titulo": "Comando do 9º Distrito Naval - AM/RO abre 35 vagas para Serviço Militar Voluntário",
+   "url": "https://www.pciconcursos.com.br/noticias/comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario",
+   "uf": "AM",
+   "uf_nome": "Amazonas",
+   "vagas": 35,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Cabo, Marinheiro Especializado",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "4a830ddd7bd99bd9",
    "orgao": "DPE - Defensoria Pública do Estado do Amazonas",
    "titulo": "DPE - AM abre concurso público com salários de até R$ 8.006,38",
@@ -11122,7 +11465,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0c9bdd024de0ac92",
@@ -11334,6 +11677,30 @@
    "prazo_texto": "18 a29/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
    "novo": false
+  },
+  {
+   "id": "c6589219e5ceb326",
+   "orgao": "Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - PA: Processo Seletivo abre 27 vagas para praças temporárias em Belém",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem",
+   "uf": "PA",
+   "uf_nome": "Pará",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
   },
   {
    "id": "2b1edaebfad226d6",
@@ -11852,6 +12219,52 @@
    "novo": false
   },
   {
+   "id": "6d52799f2b79b99e",
+   "orgao": "Com2ºDN - Comando do 2º Distrito Naval",
+   "titulo": "Marinha do Brasil - Com2ºDN abre seleção com 65 vagas para praças temporários na BA e SE",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 65,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
+   "id": "03cd67a67c6f6840",
+   "orgao": "Comando do 2º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 2º Distrito Naval prorroga inscrições para 24 vagas de oficiais temporários na Bahia",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 24,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "38a335fb963e9a4e",
    "orgao": "CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia",
    "titulo": "CREF13/BA - BA abre concurso público com vagas de nível superior em Salvador",
@@ -11939,7 +12352,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8dafd969c85ca61d",
@@ -12563,7 +12976,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "19a8372e7ccdffc5",
@@ -12682,7 +13095,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0a9b4c1d6ae16e28",
@@ -12705,7 +13118,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4c0c5b1e1e2183d2",
@@ -13218,7 +13631,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "34c5901a0525eec4",
@@ -13386,6 +13799,30 @@
    "novo": false
   },
   {
+   "id": "ae1ab268b2c67ddd",
+   "orgao": "Prefeitura de Conceição do Canindé",
+   "titulo": "Prefeitura de Conceição do Canindé - PI abre seleção com 65 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 65,
+   "cadastro_reserva": false,
+   "salario": 2565.32,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "07/01/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
+   "novo": true
+  },
+  {
    "id": "0c128eb7fe1ea4f4",
    "orgao": "Prefeitura de Cristino Castro",
    "titulo": "Prefeitura de Cristino Castro - PI abre processo seletivo com 128 vagas e salários de até R$ 2.565,31",
@@ -13478,7 +13915,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d452e3e5c0e21db3",
@@ -13714,6 +14151,30 @@
    "inscricoes_ate": "2027-01-31",
    "prazo_texto": "28/12/2026 a31/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
+   "novo": true
+  },
+  {
+   "id": "730478a386dcaf7e",
+   "orgao": "Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - RN, CE, PE e AL abre seleção com 106 vagas de nível fundamental e médio técnico",
+   "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 106,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-02-03",
+   "prazo_texto": "03/02/2027",
+   "visto_em": "2026-12-25T10:42:37+00:00",
    "novo": true
   },
   {
