@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T17:49:08+00:00",
+ "gerado_em": "2026-12-25T23:00:13+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 622,
- "novos": 58,
- "encerrados": 1,
+ "total": 628,
+ "novos": 62,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1103,13 +1103,13 @@
    "novo": false
   },
   {
-   "id": "a678683a3cc3f57a",
+   "id": "31d70ce217f8bf11",
    "orgao": "Prefeitura de Aparecida",
-   "titulo": "Prefeitura de Aparecida - SP abre concurso público com 15 vagas e salários de até R$ 7.607,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-concurso-publico-com-15-vagas-e-salarios-de-ate-7607",
+   "titulo": "Prefeitura de Aparecida - SP retifica concurso público com 13 vagas e salários de até R$ 7.607,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-retifica-concurso-publico-com-13-vagas-e-salarios-de-ate-7607",
    "uf": "SP",
    "uf_nome": "São Paulo",
-   "vagas": 15,
+   "vagas": 13,
    "cadastro_reserva": false,
    "salario": 7607.0,
    "salario_por_hora": false,
@@ -1123,8 +1123,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
-   "visto_em": "2026-12-17T16:39:24+00:00",
-   "novo": false
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "5eab679f88b03178",
@@ -2160,7 +2160,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "28 a30/12/2026",
    "visto_em": "2026-12-24T10:42:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b4819306fc1ee635",
@@ -3132,6 +3132,28 @@
    "novo": true
   },
   {
+   "id": "7c10ed7402eefc8d",
+   "orgao": "Prefeitura de Angra dos Reis",
+   "titulo": "Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 450 vagas totalizadas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 200,
+   "cadastro_reserva": false,
+   "salario": 3872.27,
+   "salario_por_hora": false,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "Prorrogado até05/01/2027",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
+  },
+  {
    "id": "381f63730d98aad4",
    "orgao": "Prefeitura de Italva",
    "titulo": "Prefeitura de Italva - RJ abre concurso com salários de até R$ 12.132,37",
@@ -4074,7 +4096,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-24T10:42:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b19d913d52e740c6",
@@ -4147,6 +4169,28 @@
    "prazo_texto": "23/02 a23/03/2027",
    "visto_em": "2026-12-22T09:01:39+00:00",
    "novo": false
+  },
+  {
+   "id": "67c773b9bd75225f",
+   "orgao": "Prefeitura de Campo do Meio",
+   "titulo": "Prefeitura de Campo do Meio - MG abre seleção para agentes comunitários de saúde com 7 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-saude-com-7-vagas",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-03-01",
+   "inscricoes_ate": "2027-04-01",
+   "prazo_texto": "01/03 a01/04/2027",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "f1a06e6633e1175a",
@@ -11781,7 +11825,7 @@
    "cadastro_reserva": false,
    "salario": null,
    "salario_por_hora": false,
-   "cargos": "Professor substituto, Profissional Técnico Especializado em Linguagem de Sinais",
+   "cargos": "Professor substituto, Profissional Técnico Especializado em Língua de Sinais",
    "escolaridade": "Superior",
    "niveis": [
     "Superior"
@@ -11979,6 +12023,28 @@
    "prazo_texto": "30/12/2026 a08/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "595ffd622cda6b25",
+   "orgao": "CBMRR - Corpo de Bombeiros Militar de Roraima",
+   "titulo": "CBMRR - RR abre processo seletivo com 59 vagas para instrutores e professores",
+   "url": "https://www.pciconcursos.com.br/noticias/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores",
+   "uf": "RR",
+   "uf_nome": "Roraima",
+   "vagas": 59,
+   "cadastro_reserva": false,
+   "salario": 60.0,
+   "salario_por_hora": true,
+   "cargos": "Instrutor, professor",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-13",
+   "prazo_texto": "31/12/2026 a13/01/2027",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "397728bd618871da",
@@ -12700,6 +12766,28 @@
    "novo": true
   },
   {
+   "id": "2149e07d171742f8",
+   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+   "titulo": "ISGH - CE prorroga inscrições de processo seletivo para fonoaudiólogo na Casa de Cuidado do Ceará",
+   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa-de-cuidado-do-ceara",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 4133.24,
+   "salario_por_hora": false,
+   "cargos": "Fonoaudiólogo(a)",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "Prorrogado29/12/2026",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
+  },
+  {
    "id": "b00f677443f41436",
    "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
    "titulo": "ISGH - CE prorroga inscrições para coordenador de psicologia hospitalar no HRN",
@@ -12831,6 +12919,28 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-10-05T16:06:33+00:00",
    "novo": false
+  },
+  {
+   "id": "9f2adf3631bec4be",
+   "orgao": "Prefeitura de Cariús",
+   "titulo": "Prefeitura de Cariús - CE abre seleção para Banco de Gestores Escolares",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Diretor Escolar",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "29/12/2026 a05/01/2027",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "518c52b76bd57dbc",
@@ -12973,13 +13083,13 @@
    "novo": false
   },
   {
-   "id": "d570d2f26958ec02",
+   "id": "e9e65ec19ecd49cf",
    "orgao": "Prefeitura de Santana do Acaraú",
-   "titulo": "Prefeitura de Santana do Acaraú - CE abre 168 vagas em concurso e seleção pública",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
+   "titulo": "Prefeitura de Santana do Acaraú - CE retifica concurso e seleção pública com 158 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-retifica-concurso-e-selecao-publica-com-158-vagas",
    "uf": "CE",
    "uf_nome": "Ceará",
-   "vagas": 168,
+   "vagas": 158,
    "cadastro_reserva": false,
    "salario": 5651.22,
    "salario_por_hora": false,
@@ -12994,8 +13104,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
-   "visto_em": "2026-11-30T23:26:28+00:00",
-   "novo": false
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "a82186a7ba2cf608",
@@ -13042,7 +13152,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-24T10:42:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "25ce0972bd85f8b3",
@@ -13159,7 +13269,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "28/12/2026 a11/01/2027",
    "visto_em": "2026-12-24T10:42:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ea5dd1b80f183819",
@@ -13979,6 +14089,28 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
+  },
+  {
+   "id": "34d7448c9f73f12c",
+   "orgao": "Prefeitura de Francisco Ayres",
+   "titulo": "Prefeitura de Francisco Ayres - PI anuncia continuidade de processo seletivo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 15,
+   "cadastro_reserva": false,
+   "salario": 2579.92,
+   "salario_por_hora": false,
+   "cargos": "Professor, Psicólogo, Psicopedagogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-09",
+   "prazo_texto": "28/12/2026 a09/01/2027",
+   "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": true
   },
   {
    "id": "1f5a513d90898a50",
