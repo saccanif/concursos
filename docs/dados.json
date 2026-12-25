@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T10:42:37+00:00",
+ "gerado_em": "2026-12-25T17:49:08+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 616,
- "novos": 78,
- "encerrados": 0,
+ "total": 622,
+ "novos": 58,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -868,7 +868,7 @@
    "inscricoes_ate": "2027-01-27",
    "prazo_texto": "27/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e9887f54a550266a",
@@ -1194,7 +1194,7 @@
    "inscricoes_ate": "2027-02-05",
    "prazo_texto": "07/01 a05/02/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "042beeeba156a637",
@@ -2614,7 +2614,7 @@
    "inscricoes_ate": "2027-01-31",
    "prazo_texto": "31/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "00911bc055109c67",
@@ -2988,7 +2988,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "Prorrogado até10/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "779acefb4c4f1b02",
@@ -3776,7 +3776,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f60739c65f1c1bdf",
@@ -3843,7 +3843,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f4535ee97f595475",
@@ -3888,7 +3888,7 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "Reaberto até17/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1875e5a52cd21718",
@@ -3913,7 +3913,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c357a2a534ea228d",
@@ -4194,7 +4194,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b19051d088f17787",
@@ -4516,6 +4516,30 @@
    "prazo_texto": "25/01 a25/02/2027",
    "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
+  },
+  {
+   "id": "4375083c74b09884",
+   "orgao": "Prefeitura de Janaúba",
+   "titulo": "Secretaria Municipal de Educação de Janaúba - MG abre seleção para profissionais em 2027",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profissionais-em-2027",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar, Profissional de Apoio Escolar, Pedagogo, Professor, Monitor e Motorista",
+   "escolaridade": "Fundamental Incompleto / Médio / Magistério / Superior Incompleto / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-09",
+   "prazo_texto": "09/01/2027",
+   "visto_em": "2026-12-25T17:49:08+00:00",
+   "novo": true
   },
   {
    "id": "0b8f0603b42653da",
@@ -5496,7 +5520,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "Prorrogado28/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "396af61649bb0d6b",
@@ -5636,7 +5660,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f9fa7d1b78263468",
@@ -5798,7 +5822,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e852937418da3d5e",
@@ -6305,7 +6329,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "13/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9cd0e2ba7bc7d4fc",
@@ -6910,7 +6934,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "28/12/2026 a05/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "011ab01748207e6f",
@@ -7002,7 +7026,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "84b63d3e82c6684d",
@@ -7344,7 +7368,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "851edd02d2baac1a",
@@ -7372,6 +7396,28 @@
    "novo": false
   },
   {
+   "id": "fc5d4a796241f363",
+   "orgao": "Prefeitura de Maquiné",
+   "titulo": "Prefeitura de Maquiné - RS prorroga seleção para Psicopedagogo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1884.58,
+   "salario_por_hora": false,
+   "cargos": "Psicopedagogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-25",
+   "prazo_texto": "Prorrogado até25/12/2026",
+   "visto_em": "2026-12-25T17:49:08+00:00",
+   "novo": true
+  },
+  {
    "id": "55183e3cc2d5187d",
    "orgao": "Prefeitura de Marques de Souza",
    "titulo": "Prefeitura de Marques de Souza - RS abre seleção para cadastro reserva em cargos escolares",
@@ -7391,7 +7437,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b2015bfce390620b",
@@ -7882,6 +7928,28 @@
    "novo": false
   },
   {
+   "id": "1adaf00931dca62a",
+   "orgao": "Prefeitura de Tucunduva",
+   "titulo": "Prefeitura de Tucunduva - RS prorroga seleção para Médico de Saúde da Família",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 23365.04,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "Prorrogado até28/12/2026",
+   "visto_em": "2026-12-25T17:49:08+00:00",
+   "novo": true
+  },
+  {
    "id": "c1fb5588f87a56d5",
    "orgao": "Prefeitura de Tupanciretã",
    "titulo": "Prefeitura de Tupanciretã - RS abre processo seletivo com 8 vagas para motorista e operador de máquinas",
@@ -7999,7 +8067,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "Prorrogado08/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e47fcc03df4ad73d",
@@ -8043,7 +8111,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3decb75ff5461c57",
@@ -8067,7 +8135,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7abb2947df598070",
@@ -8385,7 +8453,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "28/12/2026 a13/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4bbb4aba1f74b907",
@@ -10254,30 +10322,6 @@
    "novo": false
   },
   {
-   "id": "a8e43e9920503737",
-   "orgao": "Câmara de Santa Helena de Goiás",
-   "titulo": "Câmara de Santa Helena de Goiás - GO abre concurso público com salários de até R$ 3.386,33",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
-   "uf": "GO",
-   "uf_nome": "Goiás",
-   "vagas": 25,
-   "cadastro_reserva": false,
-   "salario": 3386.33,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-13",
-   "prazo_texto": "13/01/2027",
-   "visto_em": "2026-11-05T18:47:57+00:00",
-   "novo": false
-  },
-  {
    "id": "247d454daa80a9bd",
    "orgao": "FME - Fundo Municipal de Educação de Cachoeira Dourada",
    "titulo": "Fundo Municipal de Educação de Cachoeira Dourada - GO abre seleção com 52 vagas e cadastro reserva",
@@ -10519,7 +10563,7 @@
    "salario": 4648.64,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
@@ -10579,7 +10623,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "Prorrogado até15/01/2027",
    "visto_em": "2026-12-24T03:22:52+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e84465f36e758aa7",
@@ -10811,7 +10855,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ea1efdf6dd1a0ff1",
@@ -11863,7 +11907,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "Prorrogado até21/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f50a8c1011ba5530",
@@ -12584,7 +12628,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "28/12/2026 a08/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cccc95e18a181114",
@@ -12634,6 +12678,28 @@
    "novo": true
   },
   {
+   "id": "c915518fde097eed",
+   "orgao": "ISGH - Hospital Regional do Vale do Jaguaribe",
+   "titulo": "ISGH - CE abre vagas para médicos com salários de R$ 10.117,26 no Hospital Regional do Vale do Jaguaribe",
+   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 2,
+   "cadastro_reserva": true,
+   "salario": 10117.26,
+   "salario_por_hora": false,
+   "cargos": "Médico Cirurgião Torácico, Médico Radiologista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-31",
+   "prazo_texto": "31/12/2026",
+   "visto_em": "2026-12-25T17:49:08+00:00",
+   "novo": true
+  },
+  {
    "id": "b00f677443f41436",
    "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
    "titulo": "ISGH - CE prorroga inscrições para coordenador de psicologia hospitalar no HRN",
@@ -12653,6 +12719,28 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "Prorrogado até29/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
+   "novo": true
+  },
+  {
+   "id": "e10c82b8d61f598a",
+   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+   "titulo": "ISGH - CE prorroga inscrições de dois dos cinco processos seletivos",
+   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 2,
+   "cadastro_reserva": true,
+   "salario": 11306.51,
+   "salario_por_hora": false,
+   "cargos": "Analista Contábil I, Médico Cardiologista para Ecocardiograma",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-31",
+   "prazo_texto": "Prorrogado até31/12/2026",
+   "visto_em": "2026-12-25T17:49:08+00:00",
    "novo": true
   },
   {
@@ -12697,6 +12785,28 @@
    "inscricoes_ate": "2026-12-25",
    "prazo_texto": "25/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
+   "novo": true
+  },
+  {
+   "id": "b983f8bc1321295b",
+   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+   "titulo": "ISGH - CE abre vaga e cadastro reserva para Analista de Desenvolvimento Humano II",
+   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 1,
+   "cadastro_reserva": true,
+   "salario": 3770.56,
+   "salario_por_hora": false,
+   "cargos": "Analista de Desenvolvimento Humano II",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-30",
+   "prazo_texto": "30/12/2026",
+   "visto_em": "2026-12-25T17:49:08+00:00",
    "novo": true
   },
   {
@@ -12910,7 +13020,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bd3a8cb8580e94d6",
@@ -14032,7 +14142,7 @@
    "inscricoes_ate": "2027-01-30",
    "prazo_texto": "06 a30/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "16b650f7721d6b01",
@@ -14340,6 +14450,28 @@
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-17T21:17:19+00:00",
    "novo": false
+  },
+  {
+   "id": "719e23591702c871",
+   "orgao": "Prefeitura de Santana do Seridó",
+   "titulo": "Prefeitura de Santana do Seridó - RN reabre concurso público para Odontólogo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2183.09,
+   "salario_por_hora": false,
+   "cargos": "Odontólogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "Reaberto até07/01/2027",
+   "visto_em": "2026-12-25T17:49:08+00:00",
+   "novo": true
   },
   {
    "id": "43cf0489d3ab3cc3",
