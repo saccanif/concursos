@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T10:11:08+00:00",
+ "gerado_em": "2026-12-26T16:28:11+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
  "total": 622,
- "novos": 44,
- "encerrados": 0,
+ "novos": 38,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1523,10 +1523,10 @@
    "novo": false
   },
   {
-   "id": "5de3ca346020fd25",
+   "id": "14fe8d21227fdff4",
    "orgao": "Prefeitura de Divinolândia",
-   "titulo": "Prefeitura de Divinolândia - SP abre processo seletivo para cadastro reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+   "titulo": "Prefeitura de Divinolândia - SP retifica processo seletivo para cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-reserva",
    "uf": "SP",
    "uf_nome": "São Paulo",
    "vagas": null,
@@ -1542,10 +1542,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-30",
-   "prazo_texto": "30/12/2026",
-   "visto_em": "2026-12-04T18:03:58+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "Prorrogado até04/01/2027",
+   "visto_em": "2026-12-26T16:28:11+00:00",
+   "novo": true
   },
   {
    "id": "38814fae98fb5b73",
@@ -3194,7 +3194,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "60449df4a4f389a6",
@@ -5559,7 +5559,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "29/12/2026 a05/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "eb79cb916985836c",
@@ -5701,7 +5701,7 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "11 a17/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9eef0bc355732d8b",
@@ -5793,7 +5793,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "30/12/2026 a12/01/2027",
    "visto_em": "2026-12-25T03:10:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4bbf594f096b2d1a",
@@ -7709,7 +7709,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "28/12/2026 a08/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "92be515c141ad951",
@@ -11184,10 +11184,10 @@
    "novo": false
   },
   {
-   "id": "d48313ad989964be",
+   "id": "b9f39e4d3015356d",
    "orgao": "Prefeitura de São José dos Quatro Marcos",
-   "titulo": "Prefeitura de São José dos Quatro Marcos - MT abre seleção com 89 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-com-89-vagas-e-cadastro-reserva",
+   "titulo": "Prefeitura de São José dos Quatro Marcos - MT retifica seleção com 89 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas",
    "uf": "MT",
    "uf_nome": "Mato Grosso",
    "vagas": 89,
@@ -11205,8 +11205,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
-   "visto_em": "2026-12-18T13:57:48+00:00",
-   "novo": false
+   "visto_em": "2026-12-26T16:28:11+00:00",
+   "novo": true
   },
   {
    "id": "e19f21c47d8ce603",
@@ -11786,7 +11786,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "28/12/2026 a08/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7170bb566e3aa31b",
@@ -12848,7 +12848,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-25T03:10:59+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1f6a3753900011c9",
@@ -14183,7 +14183,7 @@
    "inscricoes_ate": "2027-01-30",
    "prazo_texto": "06 a30/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6ff06dee87e35411",
