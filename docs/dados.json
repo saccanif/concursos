@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T16:28:11+00:00",
+ "gerado_em": "2026-12-26T20:56:49+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 622,
- "novos": 38,
- "encerrados": 2,
+ "total": 625,
+ "novos": 42,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -6115,6 +6115,29 @@
    "novo": false
   },
   {
+   "id": "e7402de1cad19262",
+   "orgao": "Fundação HUTec",
+   "titulo": "HUTec - PR abre processo seletivo para cadastro de reserva em Londrina",
+   "url": "https://www.pciconcursos.com.br/noticias/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3196.91,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Suporte Escolar",
+   "escolaridade": "Médio / Magistério / Superior Incompleto / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-27",
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "27/12/2026 a03/01/2027",
+   "visto_em": "2026-12-26T20:56:49+00:00",
+   "novo": true
+  },
+  {
    "id": "cf2bc4d0534b0a63",
    "orgao": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
    "titulo": "IFPR - PR abre seleção para intérpretes de Libras e cuidadores",
@@ -7160,6 +7183,53 @@
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
    "novo": false
+  },
+  {
+   "id": "dcf57e6b26cdf969",
+   "orgao": "Prefeitura de Encruzilhada do Sul",
+   "titulo": "Prefeitura de Encruzilhada do Sul - RS prorroga seleção para Servente e Secretário de Escola",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-prorroga-selecao-para-servente-e-secretario-de-escola",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 2349.72,
+   "salario_por_hora": false,
+   "cargos": "Servente, Secretário de Escola I",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "Prorrogado até06/01/2027",
+   "visto_em": "2026-12-26T20:56:49+00:00",
+   "novo": true
+  },
+  {
+   "id": "9316bd5ec200fae0",
+   "orgao": "Prefeitura de Encruzilhada do Sul",
+   "titulo": "Prefeitura de Encruzilhada do Sul - RS abre seleção para cadastro reserva de estagiários",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-cadastro-reserva-de-estagiarios",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1300.0,
+   "salario_por_hora": false,
+   "cargos": "estagiários",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-26T20:56:49+00:00",
+   "novo": true
   },
   {
    "id": "8ab13b7412760d0c",
@@ -8288,14 +8358,14 @@
    "novo": false
   },
   {
-   "id": "6382846d9038db69",
+   "id": "8cd305be3e6babcc",
    "orgao": "FURB - Fundação Universidade Regional de Blumenau",
-   "titulo": "FURB - SC abre processo seletivo para o cargo de Contador",
-   "url": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-o-cargo-de-contador",
+   "titulo": "FURB - SC retifica processo seletivo para o cargo de Contador",
+   "url": "https://www.pciconcursos.com.br/noticias/furb-sc-retifica-processo-seletivo-para-o-cargo-de-contador",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
    "vagas": null,
-   "cadastro_reserva": false,
+   "cadastro_reserva": true,
    "salario": 7761.6,
    "salario_por_hora": false,
    "cargos": "Contador",
@@ -8306,8 +8376,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "visto_em": "2026-12-26T20:56:49+00:00",
+   "novo": true
   },
   {
    "id": "c09021493426c070",
