@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T03:05:51+00:00",
+ "gerado_em": "2026-12-26T10:11:08+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 621,
- "novos": 61,
- "encerrados": 8,
+ "total": 622,
+ "novos": 44,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -4655,6 +4655,28 @@
    "novo": false
   },
   {
+   "id": "b945ea17e4a6f467",
+   "orgao": "Prefeitura de Mercês",
+   "titulo": "Prefeitura de Mercês - MG abre seleção com 25 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 25,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente de Combate às Endemias, Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-02-22",
+   "inscricoes_ate": "2027-03-23",
+   "prazo_texto": "22/02 a23/03/2027",
+   "visto_em": "2026-12-26T10:11:08+00:00",
+   "novo": true
+  },
+  {
    "id": "5cda3177d492d038",
    "orgao": "Prefeitura de Nova Resende",
    "titulo": "Prefeitura de Nova Resende - MG abre seleção com 42 vagas e salários de até R$ 3.847,96",
@@ -4984,7 +5006,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2aba8a7ac76608a2",
@@ -5562,7 +5584,7 @@
    "inscricoes_ate": "2027-02-05",
    "prazo_texto": "01 a05/02/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6c590e2e96522bc4",
@@ -6975,7 +6997,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "20e8f9d228243958",
@@ -7159,7 +7181,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "56bb848b9b6d822c",
@@ -7295,7 +7317,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "46260fa04b5ce443",
@@ -7547,7 +7569,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bb034714c64974ad",
@@ -7620,7 +7642,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "Prorrogado até04/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6bf8282f3919ce09",
@@ -7803,7 +7825,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d5d3920e5c0f5065",
@@ -7897,7 +7919,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "be5b022c498fc8d3",
@@ -8085,7 +8107,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "82667b105391f143",
@@ -9677,7 +9699,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "04 a18/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "09a84ebf970e5aab",
@@ -10296,7 +10318,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "04 a13/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3a0e1fd751d181ef",
@@ -11510,7 +11532,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "28 a30/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cd342330adb49212",
@@ -11953,7 +11975,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "28 a31/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d268caae4492c5ca",
@@ -12625,7 +12647,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c915518fde097eed",
@@ -12691,7 +12713,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "Prorrogado até29/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e10c82b8d61f598a",
@@ -14231,7 +14253,7 @@
    "inscricoes_ate": "2027-01-31",
    "prazo_texto": "28/12/2026 a31/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "730478a386dcaf7e",
@@ -14302,7 +14324,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "3 dias úteis da publicação28 a30/12/2026",
    "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3259cba73aa2f086",
