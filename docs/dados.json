@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T23:00:13+00:00",
+ "gerado_em": "2026-12-26T03:05:51+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 628,
- "novos": 62,
- "encerrados": 2,
+ "total": 621,
+ "novos": 61,
+ "encerrados": 8,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1291,31 +1291,6 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": false
-  },
-  {
-   "id": "a31afb1a29ec47a5",
-   "orgao": "Prefeitura de Campos do Jordão",
-   "titulo": "Prefeitura de Campos do Jordão - SP abre seleção na Educação com salários de até R$ 8.172,78",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 8172.78,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-11-25T23:39:55+00:00",
    "novo": false
   },
   {
@@ -3684,13 +3659,13 @@
    "novo": false
   },
   {
-   "id": "c3429db22a1896cd",
+   "id": "418607c8a7ae9b7f",
    "orgao": "Câmara de Santa Rita do Sapucaí",
-   "titulo": "Câmara de Santa Rita do Sapucaí - MG abre concurso público para diversos níveis",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-santa-rita-do-sapucai-mg-abre-concurso-publico-para-diversos-niveis",
+   "titulo": "Câmara de Santa Rita do Sapucaí - MG retifica concurso público com 13 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-santa-rita-do-sapucai-mg-retifica-concurso-publico-com-13-vagas",
    "uf": "MG",
    "uf_nome": "Minas Gerais",
-   "vagas": 12,
+   "vagas": 13,
    "cadastro_reserva": false,
    "salario": 4842.55,
    "salario_por_hora": false,
@@ -3701,11 +3676,11 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-28",
-   "inscricoes_ate": "2027-01-26",
-   "prazo_texto": "28/12/2026 a26/01/2027",
-   "visto_em": "2026-10-23T22:15:36+00:00",
-   "novo": false
+   "inscricoes_de": "2027-02-22",
+   "inscricoes_ate": "2027-03-23",
+   "prazo_texto": "22/02 a23/03/2027",
+   "visto_em": "2026-12-26T03:05:51+00:00",
+   "novo": true
   },
   {
    "id": "46dc9918e6fd8749",
@@ -5368,30 +5343,6 @@
    "novo": false
   },
   {
-   "id": "959fd03088e57f00",
-   "orgao": "Secretaria Municipal de Educação de Itacarambi",
-   "titulo": "Prefeitura de Itacarambi - MG abre processo seletivo para cadastro reserva em diversos níveis de escolaridade",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis-de-escolaridade",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": null,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-12-19T18:30:00+00:00",
-   "novo": false
-  },
-  {
    "id": "4dc63e4ad6aaeca1",
    "orgao": "Secretaria Municipal de Educação de Jequitinhonha",
    "titulo": "Prefeitura de Jequitinhonha - MG abre processo seletivo para profissionais da educação de nível médio e superior",
@@ -6893,28 +6844,6 @@
    "novo": false
   },
   {
-   "id": "2964b1b1646c6917",
-   "orgao": "IPREC - Instituto de Previdência dos Servidores Públicos Municipais de Cachoeirinha",
-   "titulo": "IPREC de Cachoeirinha - RS abre concurso para Agente Previdenciário",
-   "url": "https://www.pciconcursos.com.br/noticias/iprec-de-cachoeirinha-rs-abre-concurso-para-agente-previdenciario",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 3348.51,
-   "salario_por_hora": false,
-   "cargos": "Agente Previdenciário",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-11-26T19:05:15+00:00",
-   "novo": false
-  },
-  {
    "id": "9fcd6dedf8346753",
    "orgao": "Prefeitura de André da Rocha",
    "titulo": "Prefeitura de André da Rocha - RS abre processo seletivo para médico veterinário",
@@ -7211,29 +7140,6 @@
    "novo": false
   },
   {
-   "id": "48cb36ca83fb3417",
-   "orgao": "Prefeitura de Encruzilhada do Sul",
-   "titulo": "Prefeitura de Encruzilhada do Sul - RS abre seleção para Servente e Secretário de Escola",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-servente-e-secretario-de-escola",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 2349.72,
-   "salario_por_hora": false,
-   "cargos": "Servente, Secretário de Escola I",
-   "escolaridade": "Fundamental / Médio",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-12-16T01:17:34+00:00",
-   "novo": false
-  },
-  {
    "id": "8ab13b7412760d0c",
    "orgao": "Prefeitura de Espumoso",
    "titulo": "Prefeitura de Espumoso - RS abre seleção para Médico Veterinário com salário de R$ 7.895,39",
@@ -7438,28 +7344,6 @@
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": false
-  },
-  {
-   "id": "fc5d4a796241f363",
-   "orgao": "Prefeitura de Maquiné",
-   "titulo": "Prefeitura de Maquiné - RS prorroga seleção para Psicopedagogo",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maquine-rs-prorroga-selecao-para-psicopedagogo",
-   "uf": "RS",
-   "uf_nome": "Rio Grande do Sul",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 1884.58,
-   "salario_por_hora": false,
-   "cargos": "Psicopedagogo",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "Prorrogado até25/12/2026",
-   "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
   },
   {
    "id": "55183e3cc2d5187d",
@@ -8397,9 +8281,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2026-12-26",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-11",
-   "prazo_texto": "26/12/2026 a11/01/2027",
+   "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
   },
@@ -12854,28 +12738,6 @@
    "novo": false
   },
   {
-   "id": "4600dc4d36ebda42",
-   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
-   "titulo": "ISGH - CE abre processo seletivo para médicos com salários de R$ 10.117,26 em Sobral",
-   "url": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-medicos-com-salarios-de-10117-em-sobral",
-   "uf": "CE",
-   "uf_nome": "Ceará",
-   "vagas": 3,
-   "cadastro_reserva": false,
-   "salario": 10117.26,
-   "salario_por_hora": false,
-   "cargos": "Médico",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": true
-  },
-  {
    "id": "b983f8bc1321295b",
    "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
    "titulo": "ISGH - CE abre vaga e cadastro reserva para Analista de Desenvolvimento Humano II",
@@ -13992,30 +13854,6 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "c2389591b8d2b288",
-   "orgao": "Prefeitura de Capitão Gervásio Oliveira",
-   "titulo": "Prefeitura de Capitão Gervásio Oliveira - PI abre seleção com 44 vagas e reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva",
-   "uf": "PI",
-   "uf_nome": "Piauí",
-   "vagas": 44,
-   "cadastro_reserva": false,
-   "salario": 2565.32,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-25",
-   "prazo_texto": "25/12/2026",
-   "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
   },
   {
