@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-27T19:50:53+00:00",
+ "gerado_em": "2026-12-27T23:59:17+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 626,
- "novos": 16,
- "encerrados": 1,
+ "total": 627,
+ "novos": 18,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -110,8 +110,8 @@
     "Médio"
    ],
    "inscricoes_de": "2027-01-25",
-   "inscricoes_ate": "2027-02-24",
-   "prazo_texto": "25/01 a24/02/2027",
+   "inscricoes_ate": "2027-03-08",
+   "prazo_texto": "Prorrogado de25/01 a08/03/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
    "novo": false
   },
@@ -1591,6 +1591,31 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "2beea1170e4afbf1",
+   "orgao": "Prefeitura de Dracena",
+   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 1890.84,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-27T23:59:17+00:00",
+   "novo": true
   },
   {
    "id": "ef1e934818cd95a9",
@@ -4740,7 +4765,7 @@
    "inscricoes_ate": "2027-03-23",
    "prazo_texto": "22/02 a23/03/2027",
    "visto_em": "2026-12-26T10:11:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5cda3177d492d038",
@@ -9066,13 +9091,13 @@
    "novo": false
   },
   {
-   "id": "014a96c10e366c41",
+   "id": "262875dabb358797",
    "orgao": "Prefeitura de Itapema",
-   "titulo": "Prefeitura de Itapema - SC abre concurso com 75 vagas e salários de até R$ 12.308,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-75-vagas-e-salarios-de-ate-12308",
+   "titulo": "Prefeitura de Itapema - SC abre concurso com 77 vagas e salários de até R$ 12.308,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-77-vagas-e-salarios-de-ate-12308",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
-   "vagas": 75,
+   "vagas": 77,
    "cadastro_reserva": false,
    "salario": 12308.0,
    "salario_por_hora": false,
@@ -9087,8 +9112,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "21/01/2027",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
+   "visto_em": "2026-12-27T23:59:17+00:00",
+   "novo": true
   },
   {
    "id": "aa9ad5c7a3670da4",
@@ -9135,29 +9160,29 @@
    "novo": false
   },
   {
-   "id": "121fc7dce2ae3c26",
+   "id": "63eace3dddc4312b",
    "orgao": "Prefeitura de Ituporanga",
-   "titulo": "Prefeitura de Ituporanga - SC abre três novos editais para diversos cargos",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos",
+   "titulo": "Prefeitura de Ituporanga - SC retifica cronograma de três Processos Seletivos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-retifica-cronograma-de-tres-processos-seletivos",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
    "vagas": null,
-   "cadastro_reserva": false,
+   "cadastro_reserva": true,
    "salario": 22234.71,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
     "Técnico",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-30",
-   "prazo_texto": "30/12/2026",
-   "visto_em": "2026-12-17T02:30:02+00:00",
-   "novo": false
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "04 a18/01/2027",
+   "visto_em": "2026-12-27T23:59:17+00:00",
+   "novo": true
   },
   {
    "id": "927367480a858e53",
@@ -12604,8 +12629,9 @@
    "salario": 3022.73,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
    "niveis": [
+    "Fundamental",
     "Médio",
     "Técnico",
     "Superior"
