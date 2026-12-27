@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-27T00:53:33+00:00",
+ "gerado_em": "2026-12-27T07:19:55+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 627,
- "novos": 24,
- "encerrados": 0,
+ "total": 621,
+ "novos": 18,
+ "encerrados": 6,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1590,31 +1590,6 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
-   "novo": false
-  },
-  {
-   "id": "2beea1170e4afbf1",
-   "orgao": "Prefeitura de Dracena",
-   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 1890.84,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
   },
   {
@@ -4603,7 +4578,7 @@
    "inscricoes_ate": "2027-01-09",
    "prazo_texto": "09/01/2027",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0b8f0603b42653da",
@@ -6176,9 +6151,9 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": "2026-12-27",
+   "inscricoes_de": null,
    "inscricoes_ate": "2027-01-03",
-   "prazo_texto": "27/12/2026 a03/01/2027",
+   "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-26T20:56:49+00:00",
    "novo": true
   },
@@ -8012,7 +7987,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "Prorrogado até28/12/2026",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c1fb5588f87a56d5",
@@ -8445,31 +8420,6 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "05 a11/01/2027",
    "visto_em": "2026-12-21T02:15:28+00:00",
-   "novo": false
-  },
-  {
-   "id": "a2de708e2cda979c",
-   "orgao": "Pedras Grandes (FUMPEG e SAMAE)",
-   "titulo": "Município de Pedras Grandes - SC abre processos seletivos com 11 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 11,
-   "cadastro_reserva": false,
-   "salario": 15741.82,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-11-28T02:45:00+00:00",
    "novo": false
   },
   {
@@ -10003,30 +9953,6 @@
    "novo": false
   },
   {
-   "id": "98a2dd6a8be624b5",
-   "orgao": "Secretaria Municipal de Educação de Governador Celso Ramos",
-   "titulo": "Secretaria de Educação de Governador Celso Ramos - SC abre 82 vagas temporárias",
-   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-governador-celso-ramos-sc-abre-82-vagas-temporarias",
-   "uf": "SC",
-   "uf_nome": "Santa Catarina",
-   "vagas": 82,
-   "cadastro_reserva": false,
-   "salario": 5130.63,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-11-25T14:29:46+00:00",
-   "novo": false
-  },
-  {
    "id": "89d56e87cec5d7b6",
    "orgao": "SEMSA - Secretaria Municipal de Saúde",
    "titulo": "Prefeitura de Schroeder - SC abre vagas para níveis técnico e superior na saúde",
@@ -10271,28 +10197,6 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-21T19:06:47+00:00",
-   "novo": false
-  },
-  {
-   "id": "25704673ee0f176e",
-   "orgao": "MS - Ministério da Saúde",
-   "titulo": "Mais Médicos abre seleção com 791 vagas no 46º ciclo",
-   "url": "https://www.pciconcursos.com.br/noticias/mais-medicos-abre-selecao-com-791-vagas-no-46-ciclo",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": 791,
-   "cadastro_reserva": false,
-   "salario": 14121.63,
-   "salario_por_hora": false,
-   "cargos": "Médico",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-12-18T13:57:48+00:00",
    "novo": false
   },
   {
@@ -12784,7 +12688,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "31/12/2026",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2149e07d171742f8",
@@ -12850,7 +12754,7 @@
    "inscricoes_ate": "2026-12-31",
    "prazo_texto": "Prorrogado até31/12/2026",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c6169effeccf8103",
@@ -12894,7 +12798,7 @@
    "inscricoes_ate": "2026-12-30",
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6b9b89adfbf53328",
@@ -13808,29 +13712,6 @@
    "novo": false
   },
   {
-   "id": "f39aa160f3f1b440",
-   "orgao": "Prefeitura de Serra Talhada",
-   "titulo": "Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
-   "uf": "PE",
-   "uf_nome": "Pernambuco",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 3052.4,
-   "salario_por_hora": false,
-   "cargos": "Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-12-17T21:17:19+00:00",
-   "novo": false
-  },
-  {
    "id": "9340d278ccba2468",
    "orgao": "Prefeitura do Paulista",
    "titulo": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
@@ -14324,29 +14205,6 @@
    "novo": false
   },
   {
-   "id": "f4aa19f29de43101",
-   "orgao": "Câmara de Maxaranguape",
-   "titulo": "Câmara de Maxaranguape - RN abre concurso público com vagas para níveis médio e superior",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
-   "uf": "RN",
-   "uf_nome": "Rio Grande do Norte",
-   "vagas": 6,
-   "cadastro_reserva": false,
-   "salario": 2800.0,
-   "salario_por_hora": false,
-   "cargos": "Agente Legislativo, Controlador Interno",
-   "escolaridade": "Médio / Superior",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-26",
-   "prazo_texto": "26/12/2026",
-   "visto_em": "2026-11-26T19:05:15+00:00",
-   "novo": false
-  },
-  {
    "id": "f70677806f05f75b",
    "orgao": "Câmara de Pendências",
    "titulo": "Câmara de Pendências - RN abre concurso público com 11 vagas imediatas e cadastro de reserva",
@@ -14578,7 +14436,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "Reaberto até07/01/2027",
    "visto_em": "2026-12-25T17:49:08+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "43cf0489d3ab3cc3",
