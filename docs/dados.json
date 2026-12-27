@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-27T07:19:55+00:00",
+ "gerado_em": "2026-12-27T14:40:16+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 621,
- "novos": 18,
- "encerrados": 6,
+ "total": 625,
+ "novos": 15,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1124,7 +1124,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5eab679f88b03178",
@@ -3123,6 +3123,28 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "Prorrogado até05/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
+   "novo": false
+  },
+  {
+   "id": "ea875799d5f4bcf7",
+   "orgao": "Prefeitura de Cordeiro",
+   "titulo": "Prefeitura de Cordeiro - RJ abre processo seletivo com 55 vagas para apoio escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiro-rj-abre-processo-seletivo-com-55-vagas-para-apoio-escolar",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 55,
+   "cadastro_reserva": false,
+   "salario": 2407.6,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "04 a06/01/2027",
+   "visto_em": "2026-12-27T14:40:16+00:00",
    "novo": true
   },
   {
@@ -4185,7 +4207,7 @@
    "inscricoes_ate": "2027-04-01",
    "prazo_texto": "01/03 a01/04/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f1a06e6633e1175a",
@@ -4487,6 +4509,30 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-17T02:30:02+00:00",
    "novo": false
+  },
+  {
+   "id": "56a7436aa5f28379",
+   "orgao": "Prefeitura de Itacarambi",
+   "titulo": "Prefeitura de Itacarambi - MG abre seleção para fonoaudiólogo, motorista e fiscal sanitário",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fiscal-sanitario",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3747.59,
+   "salario_por_hora": false,
+   "cargos": "Fiscal Sanitário, Fonoaudiólogo, Motorista",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "29/12/2026 a05/01/2027",
+   "visto_em": "2026-12-27T14:40:16+00:00",
+   "novo": true
   },
   {
    "id": "9cdf954f337267bc",
@@ -6745,6 +6791,28 @@
    "prazo_texto": "12/02 a04/03/2027",
    "visto_em": "2026-12-17T16:39:24+00:00",
    "novo": false
+  },
+  {
+   "id": "faee87130fce88fe",
+   "orgao": "Câmara de Vereadores de São Francisco de Paula",
+   "titulo": "Câmara de São Francisco de Paula - RS abre seleção para Contador",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-de-paula-rs-abre-selecao-para-contador",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6279.68,
+   "salario_por_hora": false,
+   "cargos": "Contador",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "04/01/2027",
+   "visto_em": "2026-12-27T14:40:16+00:00",
+   "novo": true
   },
   {
    "id": "6d6325a37c2f4f44",
@@ -9068,18 +9136,18 @@
    "novo": false
   },
   {
-   "id": "ec27dce0e75d73c6",
+   "id": "927367480a858e53",
    "orgao": "Prefeitura de Jacinto Machado",
-   "titulo": "Município de Jacinto Machado - SC abre 4 processos seletivos com 94 vagas e salários de até R$ 16 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
+   "titulo": "Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis",
+   "url": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
-   "vagas": 94,
+   "vagas": 39,
    "cadastro_reserva": false,
    "salario": 16707.51,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio Incompleto / Médio / Técnico / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
@@ -9089,8 +9157,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2026-12-27",
    "prazo_texto": "27/12/2026",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "visto_em": "2026-12-27T14:40:16+00:00",
+   "novo": true
   },
   {
    "id": "3c24b8fe55446d4b",
@@ -10198,6 +10266,28 @@
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-21T19:06:47+00:00",
    "novo": false
+  },
+  {
+   "id": "e0ad097028413f3f",
+   "orgao": "MS - Ministério da Saúde",
+   "titulo": "Mais Médicos prorroga inscrições de seleção com 791 vagas no 46º ciclo",
+   "url": "https://www.pciconcursos.com.br/noticias/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46-ciclo",
+   "uf": "DF",
+   "uf_nome": "Distrito Federal",
+   "vagas": 791,
+   "cadastro_reserva": false,
+   "salario": 14121.63,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "Prorrogado até08/01/2027",
+   "visto_em": "2026-12-27T14:40:16+00:00",
+   "novo": true
   },
   {
    "id": "5f2f3770a830b1be",
@@ -11969,7 +12059,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "31/12/2026 a13/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "397728bd618871da",
@@ -12710,7 +12800,7 @@
    "inscricoes_ate": "2026-12-29",
    "prazo_texto": "Prorrogado29/12/2026",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b00f677443f41436",
@@ -12843,7 +12933,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "29/12/2026 a05/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "518c52b76bd57dbc",
@@ -13008,7 +13098,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a82186a7ba2cf608",
@@ -13966,7 +14056,7 @@
    "inscricoes_ate": "2027-01-09",
    "prazo_texto": "28/12/2026 a09/01/2027",
    "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1f5a513d90898a50",
