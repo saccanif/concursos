@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-27T14:40:16+00:00",
+ "gerado_em": "2026-12-27T19:50:53+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 625,
- "novos": 15,
+ "total": 626,
+ "novos": 16,
  "encerrados": 1,
  "concursos": [
   {
@@ -3699,7 +3699,7 @@
    "inscricoes_ate": "2027-03-23",
    "prazo_texto": "22/02 a23/03/2027",
    "visto_em": "2026-12-26T03:05:51+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "46dc9918e6fd8749",
@@ -8011,6 +8011,30 @@
    "novo": false
   },
   {
+   "id": "e8b59853a593d4e3",
+   "orgao": "Prefeitura de Torres",
+   "titulo": "Prefeitura de Torres - RS abre seleção para cadastro de reserva de estagiários",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1500.0,
+   "salario_por_hora": false,
+   "cargos": "Estagiário",
+   "escolaridade": "Médio Incompleto / Técnico Incompleto / Superior Incompleto",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-24",
+   "prazo_texto": "28/12/2026 a24/01/2027",
+   "visto_em": "2026-12-27T19:50:53+00:00",
+   "novo": true
+  },
+  {
    "id": "54a43fb4df8450ca",
    "orgao": "Prefeitura de Três Arroios",
    "titulo": "Prefeitura de Três Arroios - RS abre concurso com 88 vagas imediatas e formação de cadastro reserva",
@@ -10753,10 +10777,10 @@
    "novo": false
   },
   {
-   "id": "926c6521a3a97410",
+   "id": "dbc3d7cd64356ca7",
    "orgao": "Prefeitura de Costa Rica",
-   "titulo": "Prefeitura de Costa Rica - MS abre concurso para Guarda Civil Municipal com 20 vagas e cadastro reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-abre-concurso-para-guarda-civil-municipal-com-20-vagas-e-cadastro-reserva",
+   "titulo": "Prefeitura de Costa Rica - MS retifica concurso para Guarda Civil Municipal com 20 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-retifica-concurso-para-guarda-civil-municipal-com-20-vagas-e-cadastro-reserva",
    "uf": "MS",
    "uf_nome": "Mato Grosso do Sul",
    "vagas": 20,
@@ -10771,8 +10795,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "visto_em": "2026-12-27T19:50:53+00:00",
+   "novo": true
   },
   {
    "id": "91c13b2e9406ea18",
