@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T20:56:49+00:00",
+ "gerado_em": "2026-12-27T00:53:33+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 625,
- "novos": 42,
- "encerrados": 1,
+ "total": 627,
+ "novos": 24,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -47,7 +47,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a39e38fa79805708",
@@ -69,7 +69,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b550ab13b5c07e86",
@@ -91,7 +91,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3e832b0f3be37ef9",
@@ -135,7 +135,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b27cbf83549c8e1b",
@@ -157,7 +157,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "02e6095ecd17dd2d",
@@ -459,7 +459,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5abd5af2f4c0f169",
@@ -504,7 +504,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3735b0d0f7e148dc",
@@ -1268,6 +1268,28 @@
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "915d46f4b08d5f06",
+   "orgao": "Prefeitura de Cajamar",
+   "titulo": "Prefeitura de Cajamar - SP abre seleção para cadastro reserva de estagiários de nível superior",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios-de-nivel-superior",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1502.64,
+   "salario_por_hora": false,
+   "cargos": "Estagiário",
+   "escolaridade": "Superior Incompleto",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-26",
+   "prazo_texto": "04 a26/01/2027",
+   "visto_em": "2026-12-27T00:53:33+00:00",
+   "novo": true
   },
   {
    "id": "f24a0724e651a4bf",
@@ -3104,7 +3126,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7c10ed7402eefc8d",
@@ -4097,6 +4119,29 @@
    "prazo_texto": "Prorrogado até30/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "822c8318274fe1de",
+   "orgao": "Prefeitura de Camanducaia",
+   "titulo": "Prefeitura de Camanducaia - MG abre processo seletivo para a área da saúde bucal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bucal",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 9859.54,
+   "salario_por_hora": false,
+   "cargos": "Odontólogo, Auxiliar de Saúde Bucal",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-28",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "28/12/2026 a08/01/2027",
+   "visto_em": "2026-12-27T00:53:33+00:00",
+   "novo": true
   },
   {
    "id": "282136ef22604aec",
@@ -5151,7 +5196,7 @@
    "inscricoes_ate": "2027-01-01",
    "prazo_texto": "Prorrogado até01/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "db678a6373d20c3b",
@@ -5770,7 +5815,7 @@
    "inscricoes_ate": "2026-12-28",
    "prazo_texto": "28/12/2026",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "aa443662bb8f4ca6",
@@ -6770,7 +6815,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b65ebda3fdef32d3",
@@ -6792,7 +6837,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "Prorrogado até10/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c11fb773664e7ac2",
@@ -10159,7 +10204,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fe8504231fca22c4",
@@ -10689,7 +10734,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ed4693084e843bb3",
@@ -11459,7 +11504,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4a830ddd7bd99bd9",
@@ -11764,7 +11809,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2b1edaebfad226d6",
@@ -12326,7 +12371,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "03cd67a67c6f6840",
@@ -12348,7 +12393,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "38a335fb963e9a4e",
@@ -13970,7 +14015,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0c128eb7fe1ea4f4",
@@ -14347,7 +14392,7 @@
    "inscricoes_ate": "2027-02-03",
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "96df20fdf4aafcf5",
