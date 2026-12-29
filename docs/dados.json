@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-28T17:54:00+00:00",
+ "gerado_em": "2026-12-29T01:57:29+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 626,
- "novos": 33,
- "encerrados": 1,
+ "total": 639,
+ "novos": 49,
+ "encerrados": 5,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -438,10 +438,10 @@
    "novo": false
   },
   {
-   "id": "0a622c3040c97fd0",
+   "id": "14ee49ed46d93f1d",
    "orgao": "CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista",
-   "titulo": "CIRSOP - SP abre concurso público com salários de até R$ 9.000,000",
-   "url": "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000",
+   "titulo": "CIRSOP - SP abre concurso público com salários de até R$ 9.000,00",
+   "url": "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000",
    "uf": "SP",
    "uf_nome": "São Paulo",
    "vagas": null,
@@ -457,8 +457,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "14/01/2027",
-   "visto_em": "2026-12-11T03:34:25+00:00",
-   "novo": false
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "b81ca70906046f44",
@@ -691,6 +691,72 @@
    "novo": false
   },
   {
+   "id": "b92772a5760ff12f",
+   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
+   "titulo": "Funcamp - SP abre processo seletivo para o cargo de auxiliar de serviços gerais em Campinas",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-servicos-gerais-em-campinas",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2039.4,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de serviços gerais",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "d1d4040cb160cef9",
+   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
+   "titulo": "Funcamp - SP abre vaga para cozinheiro com cadastro reserva na Casa do Professor Visitante",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-vaga-para-cozinheiro-com-cadastro-reserva-na-casa-do-professor-visitante",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2116.16,
+   "salario_por_hora": false,
+   "cargos": "Cozinheiro",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "6348a02527aba798",
+   "orgao": "Funcamp - Fundação de Desenvolvimento da Unicamp",
+   "titulo": "Funcamp - SP abre processo seletivo para auxiliar de almoxarifado no Caism",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-auxiliar-de-almoxarifado-no-caism",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2811.31,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Almoxarifado",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "22939b5bca2fdd28",
    "orgao": "Funcamp - Hospital da Mulher (CAISM)",
    "titulo": "Funcamp - SP abre processo seletivo para médico no Hospital da Mulher em Campinas",
@@ -710,6 +776,50 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-28T17:54:00+00:00",
+   "novo": true
+  },
+  {
+   "id": "8123225c01e0982c",
+   "orgao": "Funcamp - Hospital da Mulher (CAISM)",
+   "titulo": "Funcamp - SP abre processo seletivo para o cargo de enfermeiro com salário de R$ 6.968,58",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-o-cargo-de-enfermeiro-com-salario-de-6968",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6968.58,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "cbe3f49b2c7115b6",
+   "orgao": "Funcamp - Hospital de Clínicas (HC)",
+   "titulo": "Funcamp - SP abre seleção para técnico em necrópsia com vaga imediata e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-selecao-para-tecnico-em-necropsia-com-vaga-imediata-e-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2689.49,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Necrópsia",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
    "novo": true
   },
   {
@@ -2372,8 +2482,8 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-28",
-   "prazo_texto": "28/12/2026",
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "Reaberto até29/12/2026",
    "visto_em": "2026-12-22T01:31:17+00:00",
    "novo": false
   },
@@ -3050,6 +3160,30 @@
    "prazo_texto": "Prorrogado até29/12/2026",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "2a3d9ecca48eea15",
+   "orgao": "SANEMAR - Companhia de Saneamento de Maricá",
+   "titulo": "SANEMAR - RJ abre concurso público para cargos de níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/sanemar-rj-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior",
+   "uf": "RJ",
+   "uf_nome": "Rio de Janeiro",
+   "vagas": 18,
+   "cadastro_reserva": false,
+   "salario": 6800.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-26",
+   "inscricoes_ate": "2027-03-01",
+   "prazo_texto": "26/01 a01/03/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "86555947c6c51dba",
@@ -4952,6 +5086,30 @@
    "novo": false
   },
   {
+   "id": "178b3086cbcc1fee",
+   "orgao": "Prefeitura de Sabará",
+   "titulo": "Prefeitura de Sabará - MG abre 140 vagas para níveis alfabetizado, fundamental e técnico",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sabara-mg-abre-140-vagas-para-niveis-alfabetizado-fundamental-e-tecnico",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 140,
+   "cadastro_reserva": false,
+   "salario": 2724.8,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado / Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "2aba8a7ac76608a2",
    "orgao": "Prefeitura de Santa Bárbara do Tugúrio",
    "titulo": "Prefeitura de Santa Bárbara do Tugúrio - MG abre concurso com 38 vagas e salários de até R$ 10.059,86",
@@ -5284,6 +5442,29 @@
    "novo": false
   },
   {
+   "id": "1ab19ff84ea4a9df",
+   "orgao": "Secretaria Municipal de Educação de Alfenas",
+   "titulo": "Secretaria Municipal de Educação de Alfenas - MG abre processo seletivo para diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-alfenas-mg-abre-processo-seletivo-para-diversos-cargos",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 8,
+   "cadastro_reserva": false,
+   "salario": 2205.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio, Secretário Escolar, Professor",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-29",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "29/12/2026 a12/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "9c33d8b87f51db42",
    "orgao": "Secretaria Municipal de Educação de Capim Branco",
    "titulo": "Prefeitura de Capim Branco - MG abre seleção para reserva em diversos cargos na educação",
@@ -5599,6 +5780,28 @@
    "novo": false
   },
   {
+   "id": "5261472772ef671b",
+   "orgao": "Prefeitura de Fundão",
+   "titulo": "Prefeitura de Fundão - ES abre processo seletivo para agente operacional de ordenamento",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fundao-es-abre-processo-seletivo-para-agente-operacional-de-ordenamento",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1673.6,
+   "salario_por_hora": false,
+   "cargos": "Agente Operacional de Ordenamento",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "ec2d69b2d48328ff",
    "orgao": "Prefeitura de Governador Lindenberg",
    "titulo": "Prefeitura de Governador Lindenberg - ES abre seleções para a área da educação",
@@ -5872,6 +6075,29 @@
    "prazo_texto": "29/12/2026",
    "visto_em": "2026-12-15T05:16:25+00:00",
    "novo": false
+  },
+  {
+   "id": "ee54e8ecb91f9263",
+   "orgao": "SETHADES - Secretaria Municipal de Trabalho, Habitação, Assistência e Defesa Social de Fundão",
+   "titulo": "Prefeitura de Fundão - ES abre processo seletivo para Auxiliar de Cuidador e Cuidador Institucional",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fundao-es-abre-processo-seletivo-para-auxiliar-de-cuidador-e-cuidador-institucional",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 2200.0,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Cuidador, Cuidador Institucional",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "04 a15/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "90ce59d318139a3e",
@@ -6265,6 +6491,30 @@
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-05T01:01:25+00:00",
    "novo": false
+  },
+  {
+   "id": "b573f0eb6541cd2f",
+   "orgao": "Prefeitura de Flor da Serra do Sul",
+   "titulo": "Prefeitura de Flor da Serra do Sul - PR abre seleção com salários de até R$ 4.969,40",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-flor-da-serra-do-sul-pr-abre-selecao-com-salarios-de-ate-4969",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 4969.4,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-28",
+   "prazo_texto": "28/12/2026",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "9446619f3c696638",
@@ -6895,6 +7145,28 @@
    "novo": false
   },
   {
+   "id": "adf1452660f58d24",
+   "orgao": "Prefeitura de Boa Vista do Buricá",
+   "titulo": "Prefeitura de Boa Vista do Buricá - RS abre seleção para Agente Educacional",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-do-burica-rs-abre-selecao-para-agente-educacional",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 1868.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Educacional V",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "11/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "011ab01748207e6f",
    "orgao": "Prefeitura de Brochier",
    "titulo": "Prefeitura de Brochier - RS abre vagas para Auxiliar de Serviços Escolares",
@@ -7125,6 +7397,28 @@
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-23T17:24:32+00:00",
    "novo": false
+  },
+  {
+   "id": "ee025f69e04f1d98",
+   "orgao": "Prefeitura de Dom Pedrito",
+   "titulo": "Prefeitura de Dom Pedrito - RS abre seleção para agente de cadastramento com salário de R$ 1.910,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dom-pedrito-rs-abre-selecao-para-agente-de-cadastramento-com-salario-de-1910",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 1910.0,
+   "salario_por_hora": false,
+   "cargos": "Agente de Cadastramento em Programas Sociais",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-05",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "05 a08/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "dcf57e6b26cdf969",
@@ -10035,72 +10329,6 @@
    "novo": false
   },
   {
-   "id": "255f43f50afc134e",
-   "orgao": "ANPD - Agência Nacional de Proteção de Dados",
-   "titulo": "ANPD - DF abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
-   "url": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": 50,
-   "cadastro_reserva": false,
-   "salario": 17726.42,
-   "salario_por_hora": false,
-   "cargos": "Especialista em Regulação de Proteção de Dados",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-25",
-   "prazo_texto": "25/01/2027",
-   "visto_em": "2026-12-21T19:06:47+00:00",
-   "novo": false
-  },
-  {
-   "id": "cd77773d3a29d9dd",
-   "orgao": "BCB - Banco Central do Brasil",
-   "titulo": "Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP",
-   "url": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": 100,
-   "cadastro_reserva": false,
-   "salario": 20000.0,
-   "salario_por_hora": false,
-   "cargos": "Auditor",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": "2027-01-04",
-   "inscricoes_ate": "2027-02-04",
-   "prazo_texto": "04/01 a04/02/2027",
-   "visto_em": "2026-12-28T17:54:00+00:00",
-   "novo": true
-  },
-  {
-   "id": "cbaf4c57ac9bb08b",
-   "orgao": "BCB - Banco Central do Brasil",
-   "titulo": "Banco Central do Brasil abre concurso com 50 vagas para Técnico",
-   "url": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": 50,
-   "cadastro_reserva": false,
-   "salario": 8300.0,
-   "salario_por_hora": false,
-   "cargos": "Técnico do Banco Central do Brasil",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": "2027-01-04",
-   "inscricoes_ate": "2027-02-04",
-   "prazo_texto": "04/01 a04/02/2027",
-   "visto_em": "2026-12-28T17:54:00+00:00",
-   "novo": true
-  },
-  {
    "id": "92c9c77efd137578",
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "titulo": "Cofen - DF abre concurso público com salários de R$ 18.950,52 para diversos cargos de nível superior",
@@ -11613,13 +11841,13 @@
    "novo": false
   },
   {
-   "id": "0c9160bb7f738d79",
+   "id": "2ab8b1fe2b9f0610",
    "orgao": "Prefeitura de São Paulo de Olivença",
-   "titulo": "Prefeitura de São Paulo de Olivença - AM abre seleções com 538 vagas na educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-selecoes-com-538-vagas-na-educacao",
+   "titulo": "Prefeitura de São Paulo de Olivença - AM abre seleção com 192 vagas na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-selecao-com-192-vagas-na-educacao",
    "uf": "AM",
    "uf_nome": "Amazonas",
-   "vagas": 538,
+   "vagas": 192,
    "cadastro_reserva": false,
    "salario": null,
    "salario_por_hora": false,
@@ -11631,10 +11859,33 @@
     "Superior"
    ],
    "inscricoes_de": null,
+   "inscricoes_ate": "2026-12-29",
+   "prazo_texto": "29/12/2026",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "e1a8fe61a2b78318",
+   "orgao": "Prefeitura de São Paulo de Olivença",
+   "titulo": "Prefeitura de São Paulo de Olivença - AM abre processo seletivo com 346 vagas para SEMED",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-346-vagas-para-semed",
+   "uf": "AM",
+   "uf_nome": "Amazonas",
+   "vagas": 346,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoes_de": "2026-12-30",
    "inscricoes_ate": "2027-01-08",
-   "prazo_texto": "08/01/2027",
-   "visto_em": "2026-12-17T09:58:33+00:00",
-   "novo": false
+   "prazo_texto": "30/12/2026 a08/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "1123f81cdecd0993",
@@ -12403,6 +12654,31 @@
    "novo": false
   },
   {
+   "id": "94cde76cc0dc0cdf",
+   "orgao": "Fundação Hospitalar do Município de Wenceslau Guimarães",
+   "titulo": "Fundação Hospitalar de Wenceslau Guimarães - BA abre 54 vagas para diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/fundacao-hospitalar-de-wenceslau-guimaraes-ba-abre-54-vagas-para-diversas-areas",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 54,
+   "cadastro_reserva": false,
+   "salario": 3886.36,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "11 a12/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
+  },
+  {
    "id": "bfcd0a171f11f6ed",
    "orgao": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
    "titulo": "IF Baiano - BA abre seleção para bolsistas em curso de Apoio Escolar e Educação Inclusiva",
@@ -12630,6 +12906,31 @@
    "prazo_texto": "04/02/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
    "novo": false
+  },
+  {
+   "id": "c01311367b57e8a3",
+   "orgao": "Prefeitura de Wenceslau Guimarães",
+   "titulo": "Prefeitura de Wenceslau Guimarães - BA abre 377 vagas em diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-wenceslau-guimaraes-ba-abre-377-vagas-em-diversas-areas",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 377,
+   "cadastro_reserva": false,
+   "salario": 2770.38,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "11 a12/01/2027",
+   "visto_em": "2026-12-29T01:57:29+00:00",
+   "novo": true
   },
   {
    "id": "8e93b2c4a15c0c20",
