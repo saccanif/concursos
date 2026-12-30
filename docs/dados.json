@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T06:41:16+00:00",
+ "gerado_em": "2026-12-30T15:15:29+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 595,
+ "total": 609,
  "novos": 70,
- "encerrados": 38,
+ "encerrados": 0,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -458,7 +458,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "14/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b81ca70906046f44",
@@ -710,7 +710,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d1d4040cb160cef9",
@@ -732,7 +732,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6348a02527aba798",
@@ -754,7 +754,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "22939b5bca2fdd28",
@@ -798,7 +798,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "cbe3f49b2c7115b6",
@@ -820,7 +820,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e92f5f1a6777998c",
@@ -2054,6 +2054,29 @@
    "novo": false
   },
   {
+   "id": "6abcc21c7f3023b0",
+   "orgao": "Prefeitura de Panorama",
+   "titulo": "Prefeitura de Panorama - SP abre seleção para Secretário Escolar e Professor de Educação Especial",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-panorama-sp-abre-selecao-para-secretario-escolar-e-professor-de-educacao-especial",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 3087.88,
+   "salario_por_hora": false,
+   "cargos": "Secretário Escolar, PEB II",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "31/12/2026 a12/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "0070e45328bc0768",
    "orgao": "Prefeitura de Pedra Bela",
    "titulo": "Prefeitura de Pedra Bela - SP abre processo seletivo com 20 vagas temporárias",
@@ -2988,7 +3011,7 @@
    "inscricoes_ate": "2027-03-01",
    "prazo_texto": "26/01 a01/03/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "86555947c6c51dba",
@@ -3309,6 +3332,30 @@
    "prazo_texto": "11/01 a11/02/2027",
    "visto_em": "2026-11-11T15:18:59+00:00",
    "novo": false
+  },
+  {
+   "id": "e7dc5459dbdcc341",
+   "orgao": "Câmara de Ferros",
+   "titulo": "Câmara de Ferros - MG abre concurso público com salários de até R$ 4,3 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 4302.32,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Serviços Gerais, Assistente Administrativo, Controlador Interno",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-08",
+   "inscricoes_ate": "2027-04-07",
+   "prazo_texto": "08/03 a07/04/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
   },
   {
    "id": "690867f683291ca1",
@@ -3634,6 +3681,29 @@
    "prazo_texto": "Reaberto até17/01/2027",
    "visto_em": "2026-12-23T23:06:42+00:00",
    "novo": false
+  },
+  {
+   "id": "553d05d8dfac3967",
+   "orgao": "DER - Departamento de Estradas de Rodagem do Estado de Minas Gerais",
+   "titulo": "DER-MG abre concurso público com 155 vagas e ganhos extras em Minas Gerais",
+   "url": "https://www.pciconcursos.com.br/noticias/der-mg-abre-concurso-publico-com-155-vagas-e-ganhos-extras-em-minas-gerais",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 155,
+   "cadastro_reserva": false,
+   "salario": 2781.74,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-01",
+   "inscricoes_ate": "2027-03-30",
+   "prazo_texto": "01 a30/03/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
   },
   {
    "id": "1875e5a52cd21718",
@@ -4427,6 +4497,28 @@
    "novo": false
   },
   {
+   "id": "4c97861f8126402b",
+   "orgao": "Prefeitura de Luz",
+   "titulo": "Prefeitura de Luz - MG abre processo seletivo para cadastro de reserva em diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luz-mg-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 7794.24,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-12",
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "12 a15/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "b945ea17e4a6f467",
    "orgao": "Prefeitura de Mercês",
    "titulo": "Prefeitura de Mercês - MG abre seleção com 25 vagas e cadastro reserva",
@@ -4775,7 +4867,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2aba8a7ac76608a2",
@@ -5127,7 +5219,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9c33d8b87f51db42",
@@ -5245,6 +5337,29 @@
    "novo": true
   },
   {
+   "id": "63bf738edec26930",
+   "orgao": "SEDUC - Secretaria Municipal da Educação de Taiobeiras",
+   "titulo": "Prefeitura de Taiobeiras - MG reabre seleção para Auxiliar de Secretaria Escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiobeiras-mg-reabre-selecao-para-auxiliar-de-secretaria-escolar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Secretaria Escolar",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "Reaberto até18/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "748e0ad856644db9",
    "orgao": "SMSA - Secretaria Municipal de Saúde e HOB - Hospital Metropolitano Odilon Behrens",
    "titulo": "SMSA e Hospital Odilon Behrens - MG abrem concurso com 45 vagas para médicos",
@@ -5285,6 +5400,30 @@
    "prazo_texto": "28/01/2027",
    "visto_em": "2026-12-22T01:31:17+00:00",
    "novo": false
+  },
+  {
+   "id": "809690aa35b597a7",
+   "orgao": "UFMG - Universidade Federal de Minas Gerais",
+   "titulo": "UFMG - MG abre concurso público com 108 vagas para técnicos e analistas",
+   "url": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 108,
+   "cadastro_reserva": false,
+   "salario": 5215.39,
+   "salario_por_hora": false,
+   "cargos": "Analista em Educação, Técnico em Educação",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-02-01",
+   "inscricoes_ate": "2027-03-01",
+   "prazo_texto": "01/02 a01/03/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
   },
   {
    "id": "28cb2b6098bed2fd",
@@ -5328,6 +5467,28 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "Prorrogado até05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
+   "novo": true
+  },
+  {
+   "id": "8efb083c05024b4f",
+   "orgao": "IPAJM - Instituto de Previdência dos Servidores do Estado do Espírito Santo",
+   "titulo": "IPAJM - ES abre concurso público com vagas de nível superior e ganhos acima de R$ 8 mil",
+   "url": "https://www.pciconcursos.com.br/noticias/ipajm-es-abre-concurso-publico-com-vagas-de-nivel-superior-e-ganhos-acima-de-8-mil",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 8151.6,
+   "salario_por_hora": false,
+   "cargos": "Assistente Social Previdenciário, Médico Perito Previdenciário, Psicólogo Previdenciário",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-27",
+   "prazo_texto": "27/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
    "novo": true
   },
   {
@@ -5542,6 +5703,28 @@
    "novo": false
   },
   {
+   "id": "95b4e586c5e33d92",
+   "orgao": "PROCON/ES - Instituto Estadual de Proteção e Defesa do Consumidor",
+   "titulo": "PROCON - ES abre concurso com 20 vagas imediatas e 200 para cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/procon-es-abre-concurso-com-20-vagas-imediatas-e-200-para-cadastro-reserva",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 20,
+   "cadastro_reserva": false,
+   "salario": 8151.6,
+   "salario_por_hora": false,
+   "cargos": "Agente em Defesa do Consumidor",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-18",
+   "inscricoes_ate": "2027-02-18",
+   "prazo_texto": "18/01 a18/02/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "4bbf594f096b2d1a",
    "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de João Neiva",
    "titulo": "SAAE de João Neiva - ES abre processo seletivo com 11 vagas e cadastro reserva",
@@ -5608,7 +5791,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "04 a15/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "90ce59d318139a3e",
@@ -6003,6 +6186,30 @@
    "inscricoes_ate": "2027-01-31",
    "prazo_texto": "31/01/2027",
    "visto_em": "2026-12-29T18:06:53+00:00",
+   "novo": true
+  },
+  {
+   "id": "af7b44a121dd224b",
+   "orgao": "Prefeitura de Icaraíma",
+   "titulo": "Prefeitura de Icaraíma - PR abre processo seletivo com salários de até R$ 4.937,13",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-icaraima-pr-abre-processo-seletivo-com-salarios-de-ate-4937",
+   "uf": "PR",
+   "uf_nome": "Paraná",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 4937.13,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-22",
+   "prazo_texto": "06 a22/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
    "novo": true
   },
   {
@@ -6680,7 +6887,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "011ab01748207e6f",
@@ -6934,7 +7141,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "05 a08/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "dcf57e6b26cdf969",
@@ -7487,6 +7694,51 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
    "novo": false
+  },
+  {
+   "id": "b9ba6be322bdb5f2",
+   "orgao": "Prefeitura de Santana da Boa Vista",
+   "titulo": "Prefeitura de Santana da Boa Vista - RS abre seleção para médico psiquiatra",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-selecao-para-medico-psiquiatra",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 6388.16,
+   "salario_por_hora": false,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "04 a11/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "200e1b45d16a7ab6",
+   "orgao": "Prefeitura de Santo Antônio da Patrulha",
+   "titulo": "Prefeitura de Santo Antônio da Patrulha - RS abre seleções para saúde bucal e magistério",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecoes-para-saude-bucal-e-magisterio",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2864.12,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Saúde Bucal, Professor",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-19",
+   "prazo_texto": "19/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
   },
   {
    "id": "fe701f1bd7a78593",
@@ -8253,6 +8505,30 @@
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-18T00:42:05+00:00",
    "novo": false
+  },
+  {
+   "id": "adb46e3600fb472c",
+   "orgao": "Prefeitura de Atalanta",
+   "titulo": "Prefeitura de Atalanta - SC abre processo seletivo para formação de cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-atalanta-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 4665.9,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "12/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
   },
   {
    "id": "3c045ef1b3b81e70",
@@ -11030,6 +11306,29 @@
    "novo": false
   },
   {
+   "id": "c35df7f2d08851f1",
+   "orgao": "CREA - Conselho Regional de Engenharia e Agronomia do Amazonas",
+   "titulo": "CREA-AM - Concurso Público oferece 19 vagas e formação de cadastro reserva em Manaus",
+   "url": "https://www.pciconcursos.com.br/noticias/crea-am-concurso-publico-oferece-19-vagas-e-formacao-de-cadastro-reserva-em-manaus",
+   "uf": "AM",
+   "uf_nome": "Amazonas",
+   "vagas": 19,
+   "cadastro_reserva": true,
+   "salario": 9726.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-12",
+   "inscricoes_ate": "2027-02-18",
+   "prazo_texto": "12/01 a18/02/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "4a830ddd7bd99bd9",
    "orgao": "DPE - Defensoria Pública do Estado do Amazonas",
    "titulo": "DPE - AM abre concurso público com salários de até R$ 8.006,38",
@@ -11733,6 +12032,30 @@
    "novo": false
   },
   {
+   "id": "1107fec23800290c",
+   "orgao": "SEMED - Secretaria Municipal de Educação de São Luiz do Anauá",
+   "titulo": "Prefeitura de São Luiz do Anauá - RR abre 126 vagas na área da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao",
+   "uf": "RR",
+   "uf_nome": "Roraima",
+   "vagas": 126,
+   "cadastro_reserva": false,
+   "salario": 3847.97,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "06 a07/01/2027",
+   "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
    "id": "dd160facbd56654d",
    "orgao": "UERR - Universidade Estadual de Roraima",
    "titulo": "UERR - RR reabre seleção com 40 vagas de preceptores para o curso de Medicina",
@@ -12007,7 +12330,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "11 a12/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bfcd0a171f11f6ed",
@@ -12239,7 +12562,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "11 a12/01/2027",
    "visto_em": "2026-12-29T01:57:29+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8e93b2c4a15c0c20",
