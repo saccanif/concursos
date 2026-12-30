@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T15:15:29+00:00",
+ "gerado_em": "2026-12-30T21:27:19+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 609,
- "novos": 70,
- "encerrados": 0,
+ "total": 618,
+ "novos": 81,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -505,6 +505,28 @@
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-16T01:17:34+00:00",
    "novo": false
+  },
+  {
+   "id": "393e3cc01def63b4",
+   "orgao": "COMAER - Comando da Aeronáutica",
+   "titulo": "Comando da Aeronáutica - SP abre 55 vagas para Oficiais Aviadores, Intendentes e de Infantaria",
+   "url": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 55,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Oficial Aviador, Oficial Intendente, Oficial de Infantaria da Aeronáutica",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-21",
+   "inscricoes_ate": "2027-02-15",
+   "prazo_texto": "21/01 a15/02/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "a0b5ebb54688a42f",
@@ -2198,6 +2220,30 @@
    "novo": false
   },
   {
+   "id": "3092eda340efea01",
+   "orgao": "Prefeitura de Queiroz",
+   "titulo": "Prefeitura de Queiroz - SP abre concurso público com 17 vagas e salários de até R$ 15.048,06",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-queiroz-sp-abre-concurso-publico-com-17-vagas-e-salarios-de-ate-15048",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 17,
+   "cadastro_reserva": false,
+   "salario": 15048.06,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-13",
+   "prazo_texto": "31/12/2026 a13/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
    "id": "823b09af0856ea1e",
    "orgao": "Prefeitura de Rio Claro",
    "titulo": "Prefeitura de Rio Claro - SP abre concurso com 47 vagas na área da educação",
@@ -3615,6 +3661,29 @@
    "novo": false
   },
   {
+   "id": "d50e7478aac31662",
+   "orgao": "CISDESTE - Consórcio Intermunicipal de Saúde para o Gerenciamento da Rede de Urgência e Emergência da Macro Sudeste",
+   "titulo": "CISDESTE - MG abre vagas para condutor socorrista e técnico de enfermagem em 5 cidades",
+   "url": "https://www.pciconcursos.com.br/noticias/cisdeste-mg-abre-vagas-para-condutor-socorrista-e-tecnico-de-enfermagem-em-5-cidades",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 2082.8,
+   "salario_por_hora": false,
+   "cargos": "Condutor Socorrista, Técnico de Enfermagem",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "03/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
    "id": "f60739c65f1c1bdf",
    "orgao": "CISMAS - Consórcio Intermunicipal de Saúde dos Municípios da Microrregião do Alto Sapucaí",
    "titulo": "CISMAS - MG abre processo seletivo para formação de cadastro reserva em Itajubá",
@@ -3796,6 +3865,28 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-28T06:49:00+00:00",
    "novo": false
+  },
+  {
+   "id": "eb3a8b4ebb5c677b",
+   "orgao": "FUNDECC - Fundação de Desenvolvimento Científico e Cultural",
+   "titulo": "FUNDECC - MG abre processo seletivo para o cargo de Gestor do Parque com remuneração de R$ 9.630,40",
+   "url": "https://www.pciconcursos.com.br/noticias/fundecc-mg-abre-processo-seletivo-para-o-cargo-de-gestor-do-parque-com-remuneracao-de-9630",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 9630.4,
+   "salario_por_hora": false,
+   "cargos": "GCTI Gestor do Parque",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-03",
+   "prazo_texto": "03/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "173bbdb1fd12f58b",
@@ -4171,6 +4262,30 @@
    "prazo_texto": "01/02 a02/03/2027",
    "visto_em": "2026-12-02T13:55:12+00:00",
    "novo": false
+  },
+  {
+   "id": "f44f85a183ef408e",
+   "orgao": "Prefeitura de Congonhas do Norte",
+   "titulo": "Prefeitura de Congonhas do Norte - MG abre processo seletivo com salários de até R$ 3.022,73",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-congonhas-do-norte-mg-abre-processo-seletivo-com-salarios-de-ate-3022",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 3022.73,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "04 a05/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "4a40517900ecc482",
@@ -6800,6 +6915,28 @@
    "novo": false
   },
   {
+   "id": "cd5f2c20cff9a4e5",
+   "orgao": "Prefeitura de Ajuricaba",
+   "titulo": "Prefeitura de Ajuricaba - RS abre seleção para agentes comunitários de saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ajuricaba-rs-abre-selecao-para-agentes-comunitarios-de-saude",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "04 a18/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
    "id": "00356840852edba0",
    "orgao": "Prefeitura de Alecrim",
    "titulo": "Prefeitura de Alecrim - RS abre concurso público com salários de até R$ 5.534,04",
@@ -7466,6 +7603,29 @@
    "novo": false
   },
   {
+   "id": "37950592d5b77230",
+   "orgao": "Prefeitura de Marques de Souza",
+   "titulo": "Prefeitura de Marques de Souza - RS abre seleção para professores e monitor educacional",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marques-de-souza-rs-abre-selecao-para-professores-e-monitor-educacional",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 6060.44,
+   "salario_por_hora": false,
+   "cargos": "Professor, Monitor Educacional",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "11/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
    "id": "659e71e0e721aadb",
    "orgao": "Prefeitura de Muitos Capões",
    "titulo": "Prefeitura de Muitos Capões - RS abre processo seletivo com 19 vagas para professores e psicopedagogo",
@@ -7853,6 +8013,29 @@
    "prazo_texto": "06/01 a04/02/2027",
    "visto_em": "2026-12-28T17:54:00+00:00",
    "novo": false
+  },
+  {
+   "id": "a63d9b3fe80b28e4",
+   "orgao": "Prefeitura de São Sepé",
+   "titulo": "Prefeitura de São Sepé - RS abre processo seletivo para engenheiros e agente técnico",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sepe-rs-abre-processo-seletivo-para-engenheiros-e-agente-tecnico",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 4966.86,
+   "salario_por_hora": false,
+   "cargos": "Engenheiro Civil, Engenheiro Eletricista, Agente Técnico",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "07/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "136314be2070af60",
@@ -8581,6 +8764,30 @@
    "novo": false
   },
   {
+   "id": "d1e2acefbcbe9740",
+   "orgao": "Prefeitura de Bom Jardim da Serra",
+   "titulo": "Prefeitura de Bom Jardim da Serra - SC abre processo seletivo com 10 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "31/12/2026 a07/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
    "id": "9dfb7b89a4174a3c",
    "orgao": "Prefeitura de Bom Jesus",
    "titulo": "Prefeitura de Bom Jesus - SC abre concurso para níveis médio e superior",
@@ -8867,10 +9074,10 @@
    "novo": false
   },
   {
-   "id": "de92d1ba8baf9845",
+   "id": "ca39f78970d68517",
    "orgao": "Prefeitura de Irati",
-   "titulo": "Prefeitura de Irati - SC abre processo seletivo com vagas para níveis fundamental, médio e superior",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-abre-processo-seletivo-com-vagas-para-niveis-fundamental-medio-e-superior",
+   "titulo": "Prefeitura de Irati - SC prorroga processo seletivo com quatro vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-prorroga-processo-seletivo-com-quatro-vagas-e-cadastro-reserva",
    "uf": "SC",
    "uf_nome": "Santa Catarina",
    "vagas": 4,
@@ -8886,10 +9093,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-31",
-   "prazo_texto": "31/12/2026",
-   "visto_em": "2026-12-23T02:29:42+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "Prorrogado até11/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "262875dabb358797",
@@ -11818,10 +12025,10 @@
    "novo": false
   },
   {
-   "id": "2311c194fb519205",
+   "id": "a21f8b6f49db83b9",
    "orgao": "Prefeitura de Colorado do Oeste",
-   "titulo": "Prefeitura de Colorado do Oeste - RO abre seleção com 20 vagas e salários de até R$ 3.968,98",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-colorado-do-oeste-ro-abre-selecao-com-20-vagas-e-salarios-de-ate-3968",
+   "titulo": "Prefeitura de Colorado do Oeste - RO prorroga seleção com 20 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-colorado-do-oeste-ro-prorroga-selecao-com-20-vagas",
    "uf": "RO",
    "uf_nome": "Rondônia",
    "vagas": 20,
@@ -11836,10 +12043,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-30",
-   "prazo_texto": "30/12/2026",
-   "visto_em": "2026-12-03T16:38:26+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "Prorrogado até05/01/2027",
+   "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
   },
   {
    "id": "09ed0cd9e2a5f8e9",
