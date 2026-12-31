@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T21:27:19+00:00",
+ "gerado_em": "2026-12-31T02:48:14+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 618,
- "novos": 81,
- "encerrados": 2,
+ "total": 640,
+ "novos": 101,
+ "encerrados": 7,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -2315,6 +2315,30 @@
    "novo": true
   },
   {
+   "id": "adc1d5e3d607fd2b",
+   "orgao": "Prefeitura de Santo Antônio do Aracanguá",
+   "titulo": "Prefeitura de Santo Antônio do Aracanguá - SP abre processo seletivo para cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-aracangua-sp-abre-processo-seletivo-para-cadastro-reserva",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3849.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "07/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "5fb6c48fcac0df4e",
    "orgao": "Prefeitura de Santópolis do Aguapeí",
    "titulo": "Prefeitura de Santópolis do Aguapeí - SP abre concurso e processo seletivo para diversos cargos",
@@ -2601,6 +2625,30 @@
    "prazo_texto": "11 a22/01/2027",
    "visto_em": "2026-12-07T22:57:25+00:00",
    "novo": false
+  },
+  {
+   "id": "0e65a04748a6ee40",
+   "orgao": "Prefeitura do Município de Palmares Paulista",
+   "titulo": "Prefeitura de Palmares Paulista - SP abre concurso público com salários de até R$ 6.156,76",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmares-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6156",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 6156.76,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-21",
+   "prazo_texto": "04 a21/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "f4fadc34f36ac174",
@@ -3542,7 +3590,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "13/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "250518eefc3df95a",
@@ -3775,6 +3823,30 @@
    "novo": true
   },
   {
+   "id": "af3d9bc1f48e669f",
+   "orgao": "EPAMIG - Empresa de Pesquisa Agropecuária de Minas Gerais",
+   "titulo": "EPAMIG - MG abre concurso público com 257 vagas e formação de cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/epamig-mg-abre-concurso-publico-com-257-vagas-e-formacao-de-cadastro-reserva",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 257,
+   "cadastro_reserva": false,
+   "salario": 6541.06,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-10",
+   "inscricoes_ate": "2027-04-08",
+   "prazo_texto": "10/03 a08/04/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "1875e5a52cd21718",
    "orgao": "FAEPU - Fundação de Assistência, Estudo e Pesquisa de Uberlândia",
    "titulo": "FAEPU - MG abre processo seletivo para o Hospital Regional Antônio Dias em Patos de Minas",
@@ -3980,6 +4052,31 @@
    "prazo_texto": "11/01 a11/02/2027",
    "visto_em": "2026-11-06T15:07:18+00:00",
    "novo": false
+  },
+  {
+   "id": "8df7acbd980e8a18",
+   "orgao": "Prefeitura de Além Paraíba",
+   "titulo": "Prefeitura de Além Paraíba - MG abre 356 vagas em processos seletivos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alem-paraiba-mg-abre-356-vagas-em-processos-seletivos",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 356,
+   "cadastro_reserva": false,
+   "salario": 5563.81,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "05/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "e29c570a3ab5f6ff",
@@ -4332,31 +4429,6 @@
    "novo": false
   },
   {
-   "id": "ba0255d2fea0af7d",
-   "orgao": "Prefeitura de Extrema",
-   "titulo": "Prefeitura de Extrema - MG abre concurso público com 474 vagas e salários de até R$ 32 mil",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extrema-mg-abre-concurso-publico-com-474-vagas-e-salarios-de-ate-32-mil",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": 474,
-   "cadastro_reserva": false,
-   "salario": 32414.75,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": "2027-02-10",
-   "inscricoes_ate": "2027-03-11",
-   "prazo_texto": "10/02 a11/03/2027",
-   "visto_em": "2026-12-09T21:13:06+00:00",
-   "novo": false
-  },
-  {
    "id": "27305b2d713ae9f1",
    "orgao": "Prefeitura de Ferros",
    "titulo": "Prefeitura de Ferros - MG abre processo seletivo para servente escolar",
@@ -4377,6 +4449,28 @@
    "prazo_texto": "30/12/2026",
    "visto_em": "2026-12-22T01:31:17+00:00",
    "novo": false
+  },
+  {
+   "id": "fbe7ba4b416d43d3",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre vaga para psicólogo com salário de R$ 2.785,82",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vaga-para-psicologo-com-salario-de-2785",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2785.82,
+   "salario_por_hora": false,
+   "cargos": "Psicólogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "4995c7b631cd4b35",
@@ -4678,10 +4772,10 @@
    "novo": false
   },
   {
-   "id": "f61a66615a958005",
+   "id": "d6614f69596dd18e",
    "orgao": "Prefeitura de Ouro Branco",
-   "titulo": "Prefeitura de Ouro Branco - MG abre seleção com 72 vagas e cadastro reserva em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-branco-mg-abre-selecao-com-72-vagas-e-cadastro-reserva-em-diversas-areas",
+   "titulo": "Prefeitura de Ouro Branco - MG prorroga inscrições de seleção com 72 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-branco-mg-prorroga-inscricoes-de-selecao-com-72-vagas",
    "uf": "MG",
    "uf_nome": "Minas Gerais",
    "vagas": 72,
@@ -4696,10 +4790,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2026-12-30",
-   "prazo_texto": "30/12/2026",
-   "visto_em": "2026-12-23T10:16:24+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-02",
+   "prazo_texto": "Prorrogado até02/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "966cfac7c177a9c3",
@@ -4933,7 +5027,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "04 a05/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2ade5efd193065a1",
@@ -5200,6 +5294,28 @@
    "novo": false
   },
   {
+   "id": "f03d7c431dfee081",
+   "orgao": "Prefeitura de Teixeiras",
+   "titulo": "Prefeitura de Teixeiras - MG abre vagas para Assistente Social, Psicólogo e Psicopedagogo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-teixeiras-mg-abre-vagas-para-assistente-social-psicologo-e-psicopedagogo",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 2514.81,
+   "salario_por_hora": false,
+   "cargos": "Assistente Social Educacional, Psicólogo Educacional, Psicopedagogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-07",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "07 a14/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "b1ca9137296db593",
    "orgao": "Prefeitura de Timóteo",
    "titulo": "Prefeitura de Timóteo - MG prorroga processo seletivo com 25 vagas para assistência social",
@@ -5265,7 +5381,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6eee39a21ec1b784",
@@ -5475,6 +5591,29 @@
    "novo": true
   },
   {
+   "id": "bc0a95fad004710d",
+   "orgao": "SME - Secretaria Municipal de Educação de Machacalis",
+   "titulo": "Prefeitura de Machacalis - MG abre seleção para cadastro reserva de profissionais da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-machacalis-mg-abre-selecao-para-cadastro-reserva-de-profissionais-da-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "05/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "748e0ad856644db9",
    "orgao": "SMSA - Secretaria Municipal de Saúde e HOB - Hospital Metropolitano Odilon Behrens",
    "titulo": "SMSA e Hospital Odilon Behrens - MG abrem concurso com 45 vagas para médicos",
@@ -5561,6 +5700,28 @@
    "prazo_texto": "Prorrogado até14/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
    "novo": false
+  },
+  {
+   "id": "e0ea844599bdc50e",
+   "orgao": "Fundação Faceli - Fundação Faculdades Integradas de Ensino Superior do Município de Linhares",
+   "titulo": "Fundação Faceli - ES abre processo seletivo para cargos de nível superior com 7 vagas e reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/fundacao-faceli-es-abre-processo-seletivo-para-cargos-de-nivel-superior-com-7-vagas-e-reserva",
+   "uf": "ES",
+   "uf_nome": "Espírito Santo",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 5705.44,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-17",
+   "prazo_texto": "17/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "8561114ba3d10591",
@@ -5744,31 +5905,6 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "11 a17/01/2027",
    "visto_em": "2026-12-24T23:01:14+00:00",
-   "novo": false
-  },
-  {
-   "id": "9eef0bc355732d8b",
-   "orgao": "Prefeitura de Santa Teresa",
-   "titulo": "Prefeitura de Santa Teresa - ES abre concurso com 356 vagas em diversas áreas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
-   "uf": "ES",
-   "uf_nome": "Espírito Santo",
-   "vagas": 356,
-   "cadastro_reserva": false,
-   "salario": 7280.0,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Técnico",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-14",
-   "prazo_texto": "14/01/2027",
-   "visto_em": "2026-12-04T09:11:24+00:00",
    "novo": false
   },
   {
@@ -7326,6 +7462,28 @@
    "novo": false
   },
   {
+   "id": "9c208a4798a995cc",
+   "orgao": "Prefeitura de Estrela",
+   "titulo": "Prefeitura de Estrela - RS abre processo seletivo para motoristas na área da saúde",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-estrela-rs-abre-processo-seletivo-para-motoristas-na-area-da-saude",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 2688.82,
+   "salario_por_hora": false,
+   "cargos": "Motorista",
+   "escolaridade": "Fundamental Incompleto",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "18/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "56bb848b9b6d822c",
    "orgao": "Prefeitura de Fagundes Varela",
    "titulo": "Prefeitura de Fagundes Varela - RS abre seleção para monitor de aluno especial",
@@ -7459,7 +7617,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7f39fe4a53d0d055",
@@ -7763,6 +7921,28 @@
    "novo": true
   },
   {
+   "id": "367822202262c72d",
+   "orgao": "Prefeitura de Porto Xavier",
+   "titulo": "Prefeitura de Porto Xavier - RS abre seleção para Auxiliar de Cuidados Infantis",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-xavier-rs-abre-selecao-para-auxiliar-de-cuidados-infantis",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1890.6,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Cuidados Infantis",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-18",
+   "inscricoes_ate": "2027-01-22",
+   "prazo_texto": "18 a22/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "ee188a88e4f2416a",
    "orgao": "Prefeitura de Santa Tereza",
    "titulo": "Prefeitura de Santa Tereza - RS abre processo seletivo para cargos de nível fundamental com ganhos de até R$ 2.479,04",
@@ -7783,6 +7963,28 @@
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-28T17:54:00+00:00",
    "novo": false
+  },
+  {
+   "id": "94efb0ca65fbcf28",
+   "orgao": "Prefeitura de Santa Vitória do Palmar",
+   "titulo": "Prefeitura de Santa Vitória do Palmar - RS abre seleção para monitor social",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-monitor-social",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1617.71,
+   "salario_por_hora": false,
+   "cargos": "Monitor Social",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "06 a07/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "75cb1260b98e17d3",
@@ -8058,6 +8260,28 @@
    "prazo_texto": "17/01/2027",
    "visto_em": "2026-12-09T21:13:06+00:00",
    "novo": false
+  },
+  {
+   "id": "73d453c53c806545",
+   "orgao": "Prefeitura de Seberi",
+   "titulo": "Prefeitura de Seberi - RS abre processo seletivo para nutricionista, farmacêutico e psicólogo",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-seberi-rs-abre-processo-seletivo-para-nutricionista-farmaceutico-e-psicologo",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 17,
+   "cadastro_reserva": false,
+   "salario": 5489.44,
+   "salario_por_hora": false,
+   "cargos": "Nutricionista, Farmacêutico Bioquímico, Psicólogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "06/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "5d800b983d493b3f",
@@ -8481,6 +8705,26 @@
    "prazo_texto": "27/01/2027",
    "visto_em": "2026-12-18T22:50:59+00:00",
    "novo": false
+  },
+  {
+   "id": "22da0ccaa17a4a4b",
+   "orgao": "FCEP - Fundação de Cultura e Eventos de Piratuba",
+   "titulo": "FCEP - SC abre seleção emergencial para agente de serviços gerais internos",
+   "url": "https://www.pciconcursos.com.br/noticias/fcep-sc-abre-selecao-emergencial-para-agente-de-servicos-gerais-internos",
+   "uf": "SC",
+   "uf_nome": "Santa Catarina",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Agente de Serviços Gerais Internos",
+   "escolaridade": "Alfabetizado",
+   "niveis": [],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "31/12/2026 a05/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "6933afe5158a483d",
@@ -10118,6 +10362,28 @@
    "novo": false
   },
   {
+   "id": "d901e2da1ed2dbd9",
+   "orgao": "AGU - Advocacia-Geral da União",
+   "titulo": "AGU - DF abre concursos com 170 vagas para advogados e procuradores",
+   "url": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+   "uf": "DF",
+   "uf_nome": "Distrito Federal",
+   "vagas": 170,
+   "cadastro_reserva": false,
+   "salario": 27264.3,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-05-11",
+   "inscricoes_ate": "2027-06-03",
+   "prazo_texto": "11/05 a03/06/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "92c9c77efd137578",
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "titulo": "Cofen - DF abre concurso público com salários de R$ 18.950,52 para diversos cargos de nível superior",
@@ -10184,6 +10450,28 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
+  },
+  {
+   "id": "aeeb06ccbc3783cb",
+   "orgao": "DPU - Defensoria Pública da União",
+   "titulo": "Defensoria Pública da União - DF abre concurso com subsídio de R$ 28.955,25",
+   "url": "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+   "uf": "DF",
+   "uf_nome": "Distrito Federal",
+   "vagas": 14,
+   "cadastro_reserva": false,
+   "salario": 28955.25,
+   "salario_por_hora": false,
+   "cargos": "Defensor Público Federal de Segunda Categoria",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2026-12-31",
+   "inscricoes_ate": "2027-01-25",
+   "prazo_texto": "31/12/2026 a25/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "fbbc1ad7a12e7722",
@@ -10272,28 +10560,6 @@
    "inscricoes_ate": "2027-03-08",
    "prazo_texto": "26/01 a08/03/2027",
    "visto_em": "2026-12-22T16:53:36+00:00",
-   "novo": false
-  },
-  {
-   "id": "fd57ab958062bb61",
-   "orgao": "SES/DF - Secretaria de Estado de Saúde do Distrito Federal",
-   "titulo": "SES - DF abre concurso com 322 vagas imediatas para especialistas em saúde",
-   "url": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
-   "uf": "DF",
-   "uf_nome": "Distrito Federal",
-   "vagas": 322,
-   "cadastro_reserva": false,
-   "salario": 4191.37,
-   "salario_por_hora": false,
-   "cargos": "Especialista em Saúde",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": "2027-02-17",
-   "inscricoes_ate": "2027-03-09",
-   "prazo_texto": "17/02 a09/03/2027",
-   "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
   },
   {
@@ -10693,7 +10959,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "04 a06/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e84465f36e758aa7",
@@ -10737,7 +11003,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "04 a07/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "93ed7129189d55c2",
@@ -10856,6 +11122,28 @@
    "prazo_texto": "Prorrogado até10/01/2027",
    "visto_em": "2026-12-18T13:57:48+00:00",
    "novo": false
+  },
+  {
+   "id": "f9ed4dc4050b7399",
+   "orgao": "Prefeitura de Taquarussu",
+   "titulo": "Prefeitura de Taquarussu - MS abre seleção para cadastro de reserva em diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquarussu-ms-abre-selecao-para-cadastro-de-reserva-em-diversos-cargos",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": null,
+   "cadastro_reserva": false,
+   "salario": 2340.59,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "04 a15/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "d42f4bcadaa0628f",
@@ -11423,6 +11711,28 @@
    "novo": false
   },
   {
+   "id": "9d04b0ecc7fc6cdf",
+   "orgao": "SEDUC - Secretaria de Estado de Educação de Mato Grosso",
+   "titulo": "SEDUC - MT abre processo seletivo com 196 vagas e salários de R$ 8.269,16",
+   "url": "https://www.pciconcursos.com.br/noticias/seduc-mt-abre-processo-seletivo-com-196-vagas-e-salarios-de-8269",
+   "uf": "MT",
+   "uf_nome": "Mato Grosso",
+   "vagas": 196,
+   "cadastro_reserva": false,
+   "salario": 8269.16,
+   "salario_por_hora": false,
+   "cargos": "Analista de Desenvolvimento Econômico e Social",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "11 a18/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "f61a6e63079d4222",
    "orgao": "SMEEL - Secretaria Municipal de Educação, Esporte e Lazer de Barra do Garças",
    "titulo": "Prefeitura de Barra do Garças - MT abre 133 vagas na educação com salários de até R$ 2.800,00",
@@ -11442,28 +11752,6 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-20T13:27:46+00:00",
-   "novo": false
-  },
-  {
-   "id": "13427a1b1b49110d",
-   "orgao": "TRT-23 - Tribunal Regional do Trabalho da 23ª Região",
-   "titulo": "TRT-23 - MT abre concurso para cadastro reserva de analistas e técnicos judiciários",
-   "url": "https://www.pciconcursos.com.br/noticias/trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
-   "uf": "MT",
-   "uf_nome": "Mato Grosso",
-   "vagas": null,
-   "cadastro_reserva": false,
-   "salario": 16040.88,
-   "salario_por_hora": false,
-   "cargos": "Analista Judiciário, Técnico Judiciário",
-   "escolaridade": "Superior",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoes_de": "2027-01-11",
-   "inscricoes_ate": "2027-02-12",
-   "prazo_texto": "11/01 a12/02/2027",
-   "visto_em": "2026-12-16T21:48:10+00:00",
    "novo": false
   },
   {
@@ -11673,7 +11961,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "06 a08/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2c80ecbc8a670988",
@@ -11720,7 +12008,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1123f81cdecd0993",
@@ -11908,6 +12196,28 @@
    "prazo_texto": "03/02/2027",
    "visto_em": "2026-12-25T10:42:37+00:00",
    "novo": false
+  },
+  {
+   "id": "c5edb5f20dd9fca0",
+   "orgao": "Prefeitura de Santa Maria das Barreiras",
+   "titulo": "Prefeitura de Santa Maria das Barreiras - PA abre processo seletivo com 12 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-maria-das-barreiras-pa-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
+   "uf": "PA",
+   "uf_nome": "Pará",
+   "vagas": 12,
+   "cadastro_reserva": false,
+   "salario": 3242.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-07",
+   "inscricoes_ate": "2027-01-21",
+   "prazo_texto": "07 a21/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "368a6849cf55e023",
@@ -12400,6 +12710,30 @@
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-11T20:58:51+00:00",
    "novo": false
+  },
+  {
+   "id": "135ca156bcd3cf63",
+   "orgao": "Prefeitura de Palmeira dos Índios",
+   "titulo": "Prefeitura de Palmeira dos Índios - AL abre 540 vagas para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-dos-indios-al-abre-540-vagas-para-a-educacao",
+   "uf": "AL",
+   "uf_nome": "Alagoas",
+   "vagas": 540,
+   "cadastro_reserva": false,
+   "salario": 2565.32,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Magistério / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "06 a07/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "87d6f19fa76be04e",
@@ -12931,6 +13265,28 @@
    "novo": false
   },
   {
+   "id": "7dfa423beae411be",
+   "orgao": "Prefeitura de Cedro",
+   "titulo": "Prefeitura de Cedro - CE abre seleção para cargo de Enfermeiro",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cedro-ce-abre-selecao-para-cargo-de-enfermeiro",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 1,
+   "cadastro_reserva": true,
+   "salario": 4895.65,
+   "salario_por_hora": false,
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "04 a06/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "e0ae25daf025222c",
    "orgao": "Prefeitura de Irauçuba",
    "titulo": "Prefeitura de Irauçuba - CE abre seleção para cadastro reserva em diversas áreas",
@@ -12999,6 +13355,99 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-29T09:41:41+00:00",
+   "novo": false
+  },
+  {
+   "id": "1b644e26d0bb8e24",
+   "orgao": "Prefeitura de Milagres",
+   "titulo": "Prefeitura de Milagres - CE anuncia seleção para cuidadores com remuneração de R$ 1.621",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-milagres-ce-anuncia-selecao-para-cuidadores-com-remuneracao-de-1621",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar Cuidador",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "07/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "3e7a2b05ed1608cf",
+   "orgao": "Prefeitura de Mucambo",
+   "titulo": "Prefeitura de Mucambo - CE reabre inscrições de concurso com 48 vagas para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-48-vagas-para-a-educacao",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 48,
+   "cadastro_reserva": false,
+   "salario": 2565.31,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "Reaberto até18/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "b2f02295694e1dfd",
+   "orgao": "Prefeitura de Mucambo",
+   "titulo": "Prefeitura de Mucambo - CE reabre inscrições de concurso com 15 vagas para Guarda Municipal",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-15-vagas-para-guarda-municipal",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 15,
+   "cadastro_reserva": false,
+   "salario": 2565.31,
+   "salario_por_hora": false,
+   "cargos": "Guarda Municipal",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-18",
+   "prazo_texto": "Reaberto até18/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "257d75bc3c7f0fd6",
+   "orgao": "Prefeitura de Pentecoste",
+   "titulo": "Prefeitura de Pentecoste - CE abre processo seletivo com 273 vagas temporárias",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pentecoste-ce-abre-processo-seletivo-com-273-vagas-temporarias",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 273,
+   "cadastro_reserva": false,
+   "salario": 5140.36,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-05",
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "05 a06/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
    "novo": true
   },
   {
@@ -13491,6 +13940,30 @@
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-03T16:38:26+00:00",
    "novo": false
+  },
+  {
+   "id": "e266bb05dd00b2a0",
+   "orgao": "Prefeitura de São Francisco",
+   "titulo": "Prefeitura de São Francisco - PB abre processo seletivo para cadastro de reserva em diversos cargos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-pb-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 2540.92,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-07",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "07 a08/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "d292f1bd47356891",
@@ -14121,6 +14594,30 @@
    "novo": false
   },
   {
+   "id": "45b215a332f5809c",
+   "orgao": "Secretaria Municipal de Educação de Dom Expedito Lopes",
+   "titulo": "Secretaria Municipal de Educação de Dom Expedito Lopes - PI reabre seleção com 34 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-dom-expedito-lopes-pi-reabre-selecao-com-34-vagas",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 34,
+   "cadastro_reserva": false,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado / Fundamental Incompleto / Médio / Magistério / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "Reaberto até08/01/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
    "id": "7dcc9aceefb6a730",
    "orgao": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí",
    "titulo": "SimPIAUÍ - PI divulga concursos públicos com 1.883 vagas em 29 municípios",
@@ -14146,10 +14643,10 @@
    "novo": false
   },
   {
-   "id": "6ff06dee87e35411",
+   "id": "1b6e9ad976063fbf",
    "orgao": "Câmara de Afonso Bezerra",
-   "titulo": "Câmara de Afonso Bezerra - RN abre concurso público com 11 vagas",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "titulo": "Câmara de Afonso Bezerra - RN republica edital de concurso público com 11 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
    "uf": "RN",
    "uf_nome": "Rio Grande do Norte",
    "vagas": 11,
@@ -14162,17 +14659,17 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-21",
-   "prazo_texto": "21/01/2027",
-   "visto_em": "2026-12-16T21:48:10+00:00",
-   "novo": false
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-02-04",
+   "prazo_texto": "04/01 a04/02/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
-   "id": "f70677806f05f75b",
+   "id": "846edcf5e8e49904",
    "orgao": "Câmara de Pendências",
-   "titulo": "Câmara de Pendências - RN abre concurso público com 11 vagas imediatas e cadastro de reserva",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-abre-concurso-publico-com-11-vagas-imediatas-e-cadastro-de-reserva",
+   "titulo": "Câmara de Pendências - RN republica edital de concurso público com 11 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-republica-edital-de-concurso-publico-com-11-vagas",
    "uf": "RN",
    "uf_nome": "Rio Grande do Norte",
    "vagas": 11,
@@ -14186,11 +14683,11 @@
     "Médio",
     "Superior"
    ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-31",
-   "prazo_texto": "31/01/2027",
-   "visto_em": "2026-12-24T17:47:41+00:00",
-   "novo": false
+   "inscricoes_de": "2027-01-07",
+   "inscricoes_ate": "2027-02-07",
+   "prazo_texto": "07/01 a07/02/2027",
+   "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
   },
   {
    "id": "730478a386dcaf7e",
