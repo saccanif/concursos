@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-31T11:09:35+00:00",
+ "gerado_em": "2026-12-31T18:51:04+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 621,
- "novos": 94,
- "encerrados": 26,
+ "total": 641,
+ "novos": 83,
+ "encerrados": 2,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1088,7 +1088,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "04 a05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "18bd99d6fb28362f",
@@ -1859,7 +1859,7 @@
    "inscricoes_ate": "2027-01-19",
    "prazo_texto": "06 a19/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "66841ba694b9be8c",
@@ -2216,7 +2216,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "15/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "adc1d5e3d607fd2b",
@@ -3356,6 +3356,30 @@
    "novo": true
   },
   {
+   "id": "597f237e72a5ecaf",
+   "orgao": "Câmara de Guapé",
+   "titulo": "Câmara de Guapé - MG abre concurso público com salários de até R$ 6.000,00",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-6000",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 6000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-08",
+   "inscricoes_ate": "2027-04-08",
+   "prazo_texto": "08/03 a08/04/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "690867f683291ca1",
    "orgao": "Câmara de Itamonte",
    "titulo": "Câmara de Itamonte - MG abre concurso público para cargos de níveis fundamental, médio e superior",
@@ -3776,6 +3800,28 @@
    "novo": false
   },
   {
+   "id": "c1433ca8f7c86cd0",
+   "orgao": "FHA - Fundação Helena Antipoff",
+   "titulo": "Fundação Helena Antipoff - MG abre processo seletivo para nível superior com salários de R$ 3.078,51",
+   "url": "https://www.pciconcursos.com.br/noticias/fundacao-helena-antipoff-mg-abre-processo-seletivo-para-nivel-superior-com-salarios-de-3078",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 5,
+   "cadastro_reserva": false,
+   "salario": 3078.51,
+   "salario_por_hora": false,
+   "cargos": "Especialista em Educação Básica",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "06/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "c357a2a534ea228d",
    "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
    "titulo": "Fhemig - MG oferece vaga para médico em Belo Horizonte com salário de R$ 7.040,85",
@@ -3886,6 +3932,29 @@
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-29T18:06:53+00:00",
    "novo": false
+  },
+  {
+   "id": "872d52817a840f81",
+   "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+   "titulo": "Hospital Metropolitano Odilon Behrens - MG abre processos seletivos para diferentes áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 6091.61,
+   "salario_por_hora": false,
+   "cargos": "Técnico em Segurança do Trabalho, Enfermeiro, Analista de Sistemas",
+   "escolaridade": "Técnico / Superior",
+   "niveis": [
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "10/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
   },
   {
    "id": "5c2eec3b590c1435",
@@ -4168,7 +4237,7 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "14 a17/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e29123045d9b5c95",
@@ -4327,6 +4396,180 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
+   "novo": true
+  },
+  {
+   "id": "4cd25155d935b79a",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre vaga para nutricionista com salário de R$ 2.671,99",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vaga-para-nutricionista-com-salario-de-2671",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2671.99,
+   "salario_por_hora": false,
+   "cargos": "Nutricionista",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "c6bb47c1017d5796",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre processo seletivo para Fonoaudiólogo com salário de R$ 2.785,82",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-para-fonoaudiologo-com-salario-de-2785",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 2785.82,
+   "salario_por_hora": false,
+   "cargos": "Fonoaudiólogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "caed1a9821b44819",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre vagas com salários de R$ 4.581,75 na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vagas-com-salarios-de-4581-na-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 3,
+   "cadastro_reserva": false,
+   "salario": 4581.75,
+   "salario_por_hora": false,
+   "cargos": "Supervisor Pedagógico",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-05",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "05 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "43e8608240e13498",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre 12 vagas para Monitor de Creche",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-12-vagas-para-monitor-de-creche",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 12,
+   "cadastro_reserva": false,
+   "salario": 1957.17,
+   "salario_por_hora": false,
+   "cargos": "Monitor de Creche",
+   "escolaridade": "Magistério / Técnico",
+   "niveis": [
+    "Técnico"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "705f9a310d6772d9",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre 35 vagas para profissional de apoio escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-35-vagas-para-profissional-de-apoio-escolar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 35,
+   "cadastro_reserva": false,
+   "salario": 1677.49,
+   "salario_por_hora": false,
+   "cargos": "Profissional de Apoio Escolar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "06 a11/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "34c7b7cb052fd746",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre vagas para motoristas do transporte escolar",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vagas-para-motoristas-do-transporte-escolar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Motorista de Transporte Escolar",
+   "escolaridade": "Fundamental Incompleto",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "d883e6bee832bf04",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre 14 vagas para nível fundamental incompleto",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-14-vagas-para-nivel-fundamental-incompleto",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 14,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Serviços Gerais (Serviçal)",
+   "escolaridade": "Fundamental Incompleto",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "6636349aedf06237",
+   "orgao": "Prefeitura de Guarani",
+   "titulo": "Prefeitura de Guarani - MG abre processo seletivo para o cargo de cantineira",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-para-o-cargo-de-cantineira",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Serviços Gerais (Cantineira)",
+   "escolaridade": "Alfabetizado",
+   "niveis": [],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
    "novo": true
   },
   {
@@ -4490,7 +4733,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "11 a15/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a33eb5acaad0468d",
@@ -4673,7 +4916,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "08/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "556dbc79b5a1774c",
@@ -5241,7 +5484,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "06 a07/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1ab19ff84ea4a9df",
@@ -5267,6 +5510,31 @@
    "novo": false
   },
   {
+   "id": "bb365a21fb709822",
+   "orgao": "Secretaria Municipal de Educação de Jaíba",
+   "titulo": "Prefeitura de Jaíba - MG abre 204 vagas em novo processo seletivo para a educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaiba-mg-abre-204-vagas-em-novo-processo-seletivo-para-a-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 204,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-11",
+   "inscricoes_ate": "2027-01-19",
+   "prazo_texto": "11 a19/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "b724a98cb0f1f489",
    "orgao": "Secretaria Municipal de Educação de Nanuque",
    "titulo": "Prefeitura de Nanuque - MG abre seleção com salários de até R$ 7.420,14 para educação",
@@ -5289,7 +5557,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "06 a12/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "73da700ddb284981",
@@ -5311,7 +5579,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "05 a15/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "efed554d9eb7fe7e",
@@ -5355,7 +5623,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "11 a25/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "63bf738edec26930",
@@ -5378,6 +5646,29 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "Reaberto até18/01/2027",
    "visto_em": "2026-12-30T15:15:29+00:00",
+   "novo": true
+  },
+  {
+   "id": "4f7d7d1ccf7755de",
+   "orgao": "SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação",
+   "titulo": "SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - MG abrem concurso unificado com 307 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 307,
+   "cadastro_reserva": false,
+   "salario": 4551.1,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-03-01",
+   "inscricoes_ate": "2027-03-30",
+   "prazo_texto": "01 a30/03/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
    "novo": true
   },
   {
@@ -5533,7 +5824,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "Prorrogado até05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8efb083c05024b4f",
@@ -5718,7 +6009,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "04 a06/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "aa443662bb8f4ca6",
@@ -6107,7 +6398,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "07/01 a04/02/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "55add1094290f083",
@@ -6928,7 +7219,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "adf1452660f58d24",
@@ -7019,7 +7310,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "20e8f9d228243958",
@@ -7090,7 +7381,7 @@
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7d280862786a6171",
@@ -7596,7 +7887,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "12/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8a3f9d0119bf0593",
@@ -7686,7 +7977,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "367822202262c72d",
@@ -7890,7 +8181,7 @@
    "inscricoes_ate": "2027-01-20",
    "prazo_texto": "20/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e95ac4e3a3c24753",
@@ -8005,6 +8296,28 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
+   "id": "5e7cab65faeae632",
+   "orgao": "Prefeitura de São Sepé",
+   "titulo": "Prefeitura de São Sepé - RS abre seleção para assistente social e administrador",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sepe-rs-abre-selecao-para-assistente-social-e-administrador",
+   "uf": "RS",
+   "uf_nome": "Rio Grande do Sul",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 3725.15,
+   "salario_por_hora": false,
+   "cargos": "Assistente Social, Administrador",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-08",
+   "prazo_texto": "04 a08/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
    "novo": true
   },
   {
@@ -8267,7 +8580,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9616c704a78b2ba6",
@@ -10308,6 +10621,31 @@
    "novo": false
   },
   {
+   "id": "612c9cc0ab34d80a",
+   "orgao": "Câmara de Pires do Rio",
+   "titulo": "Câmara de Pires do Rio - GO reabre inscrições de concurso público com 12 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": 12,
+   "cadastro_reserva": false,
+   "salario": 6523.44,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-02-01",
+   "inscricoes_ate": "2027-02-22",
+   "prazo_texto": "Reabertura de01 a22/02/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "7b0e2bd213961855",
    "orgao": "FME - Fundo Municipal de Educação de Caçu",
    "titulo": "Prefeitura de Caçu - GO abre processo seletivo para 79 vagas no Fundo Municipal de Educação",
@@ -10352,7 +10690,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "04 a07/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3a0e1fd751d181ef",
@@ -10488,7 +10826,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "04 a07/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2cf12647eefa6e18",
@@ -10861,7 +11199,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ea1efdf6dd1a0ff1",
@@ -11309,10 +11647,10 @@
    "novo": false
   },
   {
-   "id": "b9f39e4d3015356d",
+   "id": "a0b969145e13fe1b",
    "orgao": "Prefeitura de São José dos Quatro Marcos",
-   "titulo": "Prefeitura de São José dos Quatro Marcos - MT retifica seleção com 89 vagas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas",
+   "titulo": "Prefeitura de São José dos Quatro Marcos - MT prorroga seleção com 89 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-prorroga-selecao-com-89-vagas",
    "uf": "MT",
    "uf_nome": "Mato Grosso",
    "vagas": 89,
@@ -11320,7 +11658,7 @@
    "salario": 11910.0,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
@@ -11328,10 +11666,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-04",
-   "prazo_texto": "04/01/2027",
-   "visto_em": "2026-12-26T16:28:11+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "Prorrogado até06/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
   },
   {
    "id": "e19f21c47d8ce603",
@@ -11505,9 +11843,10 @@
    "salario": 9726.0,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
+   "escolaridade": "Médio / Técnico / Superior",
    "niveis": [
     "Médio",
+    "Técnico",
     "Superior"
    ],
    "inscricoes_de": "2027-01-12",
@@ -11701,7 +12040,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "325d2519efeddc66",
@@ -11933,7 +12272,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "05 a06/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "17ff12e1735ae39d",
@@ -12587,6 +12926,54 @@
    "novo": false
   },
   {
+   "id": "a534cf908acf4678",
+   "orgao": "Prefeitura de Jiquiriçá",
+   "titulo": "Prefeitura de Jiquiriçá - BA abre seleção para 27 vagas e cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 27,
+   "cadastro_reserva": false,
+   "salario": 2565.31,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "04 a14/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
+   "id": "c895ac15fc3a59bc",
+   "orgao": "Prefeitura de Jiquiriçá",
+   "titulo": "Prefeitura de Jiquiriçá - BA abre seleção para o SAMU com 10 vagas imediatas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-o-samu-com-10-vagas-imediatas",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": 1743.0,
+   "salario_por_hora": false,
+   "cargos": "Técnico de Enfermagem, Condutor de Veículo do SAMU",
+   "escolaridade": "Médio / Técnico",
+   "niveis": [
+    "Médio",
+    "Técnico"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "04 a14/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "3bd558a6fd2a9aa8",
    "orgao": "Prefeitura de Riachão das Neves",
    "titulo": "Prefeitura de Riachão das Neves - BA abre seleção para 9 vagas e cadastro de reserva",
@@ -12628,7 +13015,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "08 a11/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "06910d2f6c9550e4",
@@ -13192,7 +13579,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "05 a10/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "0c9bc6bcf492108e",
@@ -13215,7 +13602,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "04 a05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c14ea5302318eac6",
@@ -13259,7 +13646,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "da505d091ba2d87b",
@@ -13281,7 +13668,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "19a8372e7ccdffc5",
@@ -13494,10 +13881,10 @@
    "novo": false
   },
   {
-   "id": "71fa23c3831b9e96",
+   "id": "6d8338d04360d12b",
    "orgao": "Prefeitura de Gurjão",
-   "titulo": "Prefeitura de Gurjão - PB abre concurso público com 42 vagas e salários de até R$ 6.400,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "titulo": "Prefeitura de Gurjão - PB retifica concurso público com 42 vagas e salários de até R$ 6.400,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
    "uf": "PB",
    "uf_nome": "Paraíba",
    "vagas": 42,
@@ -13515,8 +13902,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
-   "visto_em": "2026-12-20T18:31:20+00:00",
-   "novo": false
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
   },
   {
    "id": "02646faa6a576f4f",
@@ -13658,7 +14045,7 @@
    "inscricoes_ate": "2027-01-26",
    "prazo_texto": "26/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9940a65ee5afe968",
@@ -13820,7 +14207,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "Prorrogado até03/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "34c5901a0525eec4",
@@ -14081,6 +14468,31 @@
    "novo": false
   },
   {
+   "id": "0c3f528576e67595",
+   "orgao": "Prefeitura de Marcolândia",
+   "titulo": "Prefeitura de Marcolândia - PI abre seleção pública com 84 vagas e reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marcolandia-pi-abre-selecao-publica-com-84-vagas-e-reserva",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 84,
+   "cadastro_reserva": false,
+   "salario": 4750.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior Incompleto / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-05",
+   "prazo_texto": "05/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "d452e3e5c0e21db3",
    "orgao": "Prefeitura de Parnaíba",
    "titulo": "Prefeitura de Parnaíba - PI abre concurso público para Guarda Civil Municipal com 100 vagas",
@@ -14246,6 +14658,29 @@
    "novo": true
   },
   {
+   "id": "7019f2b1cdf37464",
+   "orgao": "Câmara de Maxaranguape",
+   "titulo": "Câmara de Maxaranguape - RN reabre concurso público com vagas para níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-reabre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 2800.0,
+   "salario_por_hora": false,
+   "cargos": "Agente Legislativo, Controlador Interno",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-15",
+   "prazo_texto": "Reaberto até15/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "846edcf5e8e49904",
    "orgao": "Câmara de Pendências",
    "titulo": "Câmara de Pendências - RN republica edital de concurso público com 11 vagas",
@@ -14338,6 +14773,31 @@
    "novo": false
   },
   {
+   "id": "1f30dd54994006fc",
+   "orgao": "Prefeitura de Jardim do Seridó",
+   "titulo": "Prefeitura de Jardim do Seridó - RN prorroga processo seletivo com 25 vagas e cadastro de reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-prorroga-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
+   "uf": "RN",
+   "uf_nome": "Rio Grande do Norte",
+   "vagas": 25,
+   "cadastro_reserva": false,
+   "salario": 10000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-12",
+   "prazo_texto": "Prorrogado até12/01/2027",
+   "visto_em": "2026-12-31T18:51:04+00:00",
+   "novo": true
+  },
+  {
    "id": "e1f3b76a379f1069",
    "orgao": "Prefeitura de Jucurutu",
    "titulo": "Prefeitura de Jucurutu - RN abre concurso com 144 vagas e salários de até R$ 4.867,69",
@@ -14405,7 +14865,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "06 a07/01/2027",
    "visto_em": "2026-12-29T23:44:13+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "43cf0489d3ab3cc3",
