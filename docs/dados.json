@@ -1,7 +1,7 @@
 {
- "gerado_em": "2027-01-01T17:31:30+00:00",
+ "gerado_em": "2027-01-01T23:47:17+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 632,
+ "total": 638,
  "novos": 40,
  "encerrados": 1,
  "concursos": [
@@ -1326,10 +1326,10 @@
    "novo": false
   },
   {
-   "id": "f24a0724e651a4bf",
+   "id": "e95ded8f65873754",
    "orgao": "Prefeitura de Campina do Monte Alegre",
-   "titulo": "Prefeitura de Campina do Monte Alegre - SP abre seleção para todos os níveis de escolaridade",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade",
+   "titulo": "Prefeitura de Campina do Monte Alegre - SP retifica seleção para todos os níveis de escolaridade",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-retifica-selecao-para-todos-os-niveis-de-escolaridade",
    "uf": "SP",
    "uf_nome": "São Paulo",
    "vagas": 2,
@@ -1346,8 +1346,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-04",
    "prazo_texto": "04/01/2027",
-   "visto_em": "2026-12-22T01:31:17+00:00",
-   "novo": false
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
   },
   {
    "id": "a7e35a77f4088508",
@@ -4999,6 +4999,52 @@
    "novo": false
   },
   {
+   "id": "6e1693dd7627e9c3",
+   "orgao": "Prefeitura de Piau",
+   "titulo": "Prefeitura de Piau - MG abre seleção para área da educação com salários de até R$ 3.963,71",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piau-mg-abre-selecao-para-area-da-educacao-com-salarios-de-ate-3963",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 11,
+   "cadastro_reserva": false,
+   "salario": 3963.71,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "06 a07/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
+  },
+  {
+   "id": "2b4480d83a33ec48",
+   "orgao": "Prefeitura de Piau",
+   "titulo": "Prefeitura de Piau - MG abre vagas de nível superior para a área da educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piau-mg-abre-vagas-de-nivel-superior-para-a-area-da-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 2,
+   "cadastro_reserva": false,
+   "salario": 2784.0,
+   "salario_por_hora": false,
+   "cargos": "Psicólogo Escolar, Fonoaudiólogo",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-07",
+   "prazo_texto": "06 a07/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
+  },
+  {
    "id": "1caf58ddba5950fb",
    "orgao": "Prefeitura de Piedade do Rio Grande",
    "titulo": "Prefeitura de Piedade do Rio Grande - MG abre seleção com salários de R$ 3.242,00 para agentes de saúde e endemias",
@@ -5110,7 +5156,7 @@
    "inscricoes_ate": "2027-03-30",
    "prazo_texto": "01 a30/03/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "2ade5efd193065a1",
@@ -5351,7 +5397,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "07 a08/01/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1214e1dc864b7cfb",
@@ -7232,7 +7278,7 @@
    "uf_nome": "Rio Grande do Sul",
    "vagas": 28,
    "cadastro_reserva": false,
-   "salario": 7013.27,
+   "salario": 8177.09,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
@@ -10995,6 +11041,28 @@
    "novo": false
   },
   {
+   "id": "961cc428e44f7158",
+   "orgao": "SED - Secretaria de Estado de Educação",
+   "titulo": "SED - MS abre seleção para profissionais de nível superior na educação profissional",
+   "url": "https://www.pciconcursos.com.br/noticias/sed-ms-abre-selecao-para-profissionais-de-nivel-superior-na-educacao-profissional",
+   "uf": "MS",
+   "uf_nome": "Mato Grosso do Sul",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Coordenador técnico de curso, Docente, Supervisor de estágio curricular obrigatório",
+   "escolaridade": "Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-11",
+   "prazo_texto": "11/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
+  },
+  {
    "id": "ea1efdf6dd1a0ff1",
    "orgao": "SEMMA - Secretaria Municipal de Meio Ambiente de Paranaíba",
    "titulo": "Prefeitura de Paranaíba - MS abre vagas para níveis elementares na área de meio ambiente",
@@ -11413,7 +11481,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "06/01 a04/02/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8d2d8a1773be260c",
@@ -11532,7 +11600,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fba066541dae37a1",
@@ -11718,7 +11786,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "04 a11/01/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b256af76bd5a8169",
@@ -12695,6 +12763,28 @@
    "novo": false
   },
   {
+   "id": "78e696119f32532c",
+   "orgao": "Prefeitura de Jequié",
+   "titulo": "Prefeitura de Jequié - BA abre seleção com 19 vagas e cadastro reserva para nível médio",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-nivel-medio",
+   "uf": "BA",
+   "uf_nome": "Bahia",
+   "vagas": 19,
+   "cadastro_reserva": false,
+   "salario": 1621.0,
+   "salario_por_hora": false,
+   "cargos": "Instrutor, Tradutor/Intérprete de Libras Escolar, Monitor de Transporte Escolar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-06",
+   "prazo_texto": "06/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
+  },
+  {
    "id": "a534cf908acf4678",
    "orgao": "Prefeitura de Jiquiriçá",
    "titulo": "Prefeitura de Jiquiriçá - BA abre seleção para 27 vagas e cadastro reserva",
@@ -13020,7 +13110,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "05 a07/01/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7dfa423beae411be",
@@ -13514,6 +13604,30 @@
    "novo": false
   },
   {
+   "id": "4b8ee9f7aae7f95d",
+   "orgao": "Senac - Serviço Nacional de Aprendizagem Comercial",
+   "titulo": "Senac - MA prorroga inscrições de processo seletivo com salários de até R$ 7.289,03",
+   "url": "https://www.pciconcursos.com.br/noticias/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-7289",
+   "uf": "MA",
+   "uf_nome": "Maranhão",
+   "vagas": 6,
+   "cadastro_reserva": false,
+   "salario": 7289.03,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "Prorrogado até04/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
+  },
+  {
    "id": "91d078011fd844db",
    "orgao": "Câmara de Picuí",
    "titulo": "Câmara de Picuí - PB reabre inscrições de concurso público com sete vagas",
@@ -13534,7 +13648,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "Reaberto até03/01/2027",
    "visto_em": "2026-12-31T11:09:35+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "51859ca3ba12e37b",
@@ -14141,6 +14255,30 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-12-08T20:31:31+00:00",
    "novo": false
+  },
+  {
+   "id": "d44fbdd95a888f0f",
+   "orgao": "Prefeitura de Capitão Gervásio Oliveira",
+   "titulo": "Prefeitura de Capitão Gervásio Oliveira - PI reabre inscrições de seleção com 44 vagas",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-reabre-inscricoes-de-selecao-com-44-vagas",
+   "uf": "PI",
+   "uf_nome": "Piauí",
+   "vagas": 44,
+   "cadastro_reserva": false,
+   "salario": 2565.32,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-04",
+   "prazo_texto": "Reaberto até04/01/2027",
+   "visto_em": "2027-01-01T23:47:17+00:00",
+   "novo": true
   },
   {
    "id": "ae1ab268b2c67ddd",
