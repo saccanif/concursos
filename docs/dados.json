@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-01T08:29:03+00:00",
+ "gerado_em": "2027-01-01T17:31:30+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 631,
- "novos": 78,
- "encerrados": 18,
+ "total": 632,
+ "novos": 40,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -504,7 +504,7 @@
    "inscricoes_ate": "2027-02-15",
    "prazo_texto": "21/01 a15/02/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "a0b5ebb54688a42f",
@@ -2123,7 +2123,7 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "13/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6d07b400e17fcb42",
@@ -2243,7 +2243,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5fb6c48fcac0df4e",
@@ -2555,7 +2555,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "04 a21/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f4fadc34f36ac174",
@@ -3614,7 +3614,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f60739c65f1c1bdf",
@@ -3729,7 +3729,7 @@
    "inscricoes_ate": "2027-04-08",
    "prazo_texto": "10/03 a08/04/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "1875e5a52cd21718",
@@ -3865,7 +3865,7 @@
    "inscricoes_ate": "2027-01-03",
    "prazo_texto": "03/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "173bbdb1fd12f58b",
@@ -4006,7 +4006,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e29c570a3ab5f6ff",
@@ -4287,7 +4287,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "04 a05/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4a40517900ecc482",
@@ -4353,7 +4353,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4cd25155d935b79a",
@@ -4827,7 +4827,7 @@
    "inscricoes_ate": "2027-01-02",
    "prazo_texto": "Prorrogado até02/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "966cfac7c177a9c3",
@@ -4934,7 +4934,7 @@
    "uf_nome": "Minas Gerais",
    "vagas": 10,
    "cadastro_reserva": false,
-   "salario": null,
+   "salario": 4730.75,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
@@ -5396,7 +5396,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "07 a14/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b72fc0cb4b3d266a",
@@ -5673,7 +5673,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "748e0ad856644db9",
@@ -5783,7 +5783,7 @@
    "inscricoes_ate": "2027-01-17",
    "prazo_texto": "17/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "8561114ba3d10591",
@@ -7086,7 +7086,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "04 a18/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "00356840852edba0",
@@ -7427,7 +7427,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "56bb848b9b6d822c",
@@ -7683,7 +7683,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "11/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "659e71e0e721aadb",
@@ -7820,7 +7820,7 @@
    "inscricoes_ate": "2027-01-22",
    "prazo_texto": "18 a22/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ee188a88e4f2416a",
@@ -7864,7 +7864,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "06 a07/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "75cb1260b98e17d3",
@@ -8117,7 +8117,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5e7cab65faeae632",
@@ -8183,7 +8183,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5d800b983d493b3f",
@@ -8258,10 +8258,10 @@
    "novo": false
   },
   {
-   "id": "4ea91b5624f643db",
+   "id": "d51553949bc19c0a",
    "orgao": "Prefeitura de Vera Cruz e Câmara de Vereadores",
-   "titulo": "Prefeitura e Câmara de Vera Cruz - RS abrem concurso com 30 vagas e salários de até R$ 8.487,00",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-abrem-concurso-com-30-vagas-e-salarios-de-ate-8487",
+   "titulo": "Prefeitura e Câmara de Vera Cruz - RS retificam concurso com 30 vagas e salários de até R$ 8.487,00",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
    "uf": "RS",
    "uf_nome": "Rio Grande do Sul",
    "vagas": 30,
@@ -8279,8 +8279,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
-   "visto_em": "2026-12-09T05:52:41+00:00",
-   "novo": false
+   "visto_em": "2027-01-01T17:31:30+00:00",
+   "novo": true
   },
   {
    "id": "085da4ae2618acf6",
@@ -8552,7 +8552,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6933afe5158a483d",
@@ -8857,7 +8857,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9dfb7b89a4174a3c",
@@ -9168,7 +9168,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "Prorrogado até11/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "262875dabb358797",
@@ -10184,7 +10184,7 @@
    "inscricoes_ate": "2027-01-28",
    "prazo_texto": "ENAP: 06/01 a 28/01/202706 a28/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "92c9c77efd137578",
@@ -10274,7 +10274,7 @@
    "inscricoes_ate": "2027-01-25",
    "prazo_texto": "25/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e0ad097028413f3f",
@@ -10945,7 +10945,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "04 a15/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d42f4bcadaa0628f",
@@ -11577,7 +11577,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "11 a18/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "f61a6e63079d4222",
@@ -12042,7 +12042,7 @@
    "inscricoes_ate": "2027-01-21",
    "prazo_texto": "07 a21/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "368a6849cf55e023",
@@ -12181,7 +12181,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "Prorrogado até05/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "09ed0cd9e2a5f8e9",
@@ -12463,7 +12463,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "06 a07/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "87d6f19fa76be04e",
@@ -12908,6 +12908,29 @@
    "novo": false
   },
   {
+   "id": "0119fb7cadd1270a",
+   "orgao": "Câmara de Farias Brito",
+   "titulo": "Câmara de Farias Brito - CE abre concurso para níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-farias-brito-ce-abre-concurso-para-niveis-medio-e-superior",
+   "uf": "CE",
+   "uf_nome": "Ceará",
+   "vagas": 4,
+   "cadastro_reserva": false,
+   "salario": 3203.55,
+   "salario_por_hora": false,
+   "cargos": "Ouvidor, Técnico Legislativo, Controlador Interno",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-02-01",
+   "inscricoes_ate": "2027-03-08",
+   "prazo_texto": "01/02 a08/03/2027",
+   "visto_em": "2027-01-01T17:31:30+00:00",
+   "novo": true
+  },
+  {
    "id": "4b77248d9d7bfc86",
    "orgao": "Câmara de Morrinhos",
    "titulo": "Câmara de Morrinhos - CE abre concurso público com 16 vagas e salários de até R$ 3.900,00",
@@ -13019,7 +13042,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "04 a06/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e0ae25daf025222c",
@@ -13112,7 +13135,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3e7a2b05ed1608cf",
@@ -13136,7 +13159,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "Reaberto até18/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b2f02295694e1dfd",
@@ -13158,7 +13181,7 @@
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "Reaberto até18/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "257d75bc3c7f0fd6",
@@ -13183,7 +13206,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "05 a06/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "655b74eb168c2c3d",
@@ -13677,7 +13700,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "07 a08/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "fc31e3fa2082b310",
@@ -14376,7 +14399,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "Reaberto até08/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7dcc9aceefb6a730",
@@ -14424,7 +14447,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "04/01 a04/02/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7019f2b1cdf37464",
@@ -14471,7 +14494,7 @@
    "inscricoes_ate": "2027-02-07",
    "prazo_texto": "07/01 a07/02/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "730478a386dcaf7e",
