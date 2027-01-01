@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-31T18:51:04+00:00",
+ "gerado_em": "2027-01-01T00:44:57+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 641,
- "novos": 83,
- "encerrados": 2,
+ "total": 647,
+ "novos": 90,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -274,10 +274,10 @@
    "novo": false
   },
   {
-   "id": "6b2e89d1dc07857e",
+   "id": "fe3b561df7262ebd",
    "orgao": "Câmara de Natividade da Serra",
-   "titulo": "Câmara de Natividade da Serra - SP abre concurso para Controlador Interno",
-   "url": "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-abre-concurso-para-controlador-interno",
+   "titulo": "Câmara de Natividade da Serra - SP prorroga inscrições de concurso para Controlador Interno",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-prorroga-inscricoes-de-concurso-para-controlador-interno",
    "uf": "SP",
    "uf_nome": "São Paulo",
    "vagas": 1,
@@ -290,10 +290,10 @@
     "Superior"
    ],
    "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-05",
-   "prazo_texto": "05/01/2027",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "inscricoes_ate": "2027-02-04",
+   "prazo_texto": "Prorrogado até04/02/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
   },
   {
    "id": "9c109bd47abb020b",
@@ -2135,7 +2135,7 @@
    "salario": 15048.06,
    "salario_por_hora": false,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
    "niveis": [
     "Fundamental",
     "Médio",
@@ -2145,6 +2145,31 @@
    "inscricoes_ate": "2027-01-13",
    "prazo_texto": "13/01/2027",
    "visto_em": "2026-12-30T21:27:19+00:00",
+   "novo": true
+  },
+  {
+   "id": "6d07b400e17fcb42",
+   "orgao": "Prefeitura de Regente Feijó",
+   "titulo": "Prefeitura de Regente Feijó - SP abre concurso para formação de cadastro reserva em diversos níveis",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis",
+   "uf": "SP",
+   "uf_nome": "São Paulo",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 5130.63,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-24",
+   "prazo_texto": "24/01/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
    "novo": true
   },
   {
@@ -3705,6 +3730,28 @@
    "novo": false
   },
   {
+   "id": "f57130cb8a2403e2",
+   "orgao": "Conselho Tutelar de Monte Santo de Minas",
+   "titulo": "CMDCA de Monte Santo de Minas - MG abre processo de escolha para conselheiro tutelar",
+   "url": "https://www.pciconcursos.com.br/noticias/cmdca-de-monte-santo-de-minas-mg-abre-processo-de-escolha-para-conselheiro-tutelar",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 1,
+   "cadastro_reserva": false,
+   "salario": 1767.29,
+   "salario_por_hora": false,
+   "cargos": "Conselheiro Tutelar",
+   "escolaridade": "Ensino Médio",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoes_de": "2027-01-08",
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "08 a14/01/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
+  },
+  {
    "id": "ce60af3139a00372",
    "orgao": "CRF/MG - Conselho Regional de Farmácia do Estado de Minas Gerais",
    "titulo": "CRF - MG reabre inscrições de concurso para profissionais de diversas áreas",
@@ -4967,6 +5014,30 @@
    "prazo_texto": "Prorrogado até15/01/2027",
    "visto_em": "2026-11-27T19:59:54+00:00",
    "novo": false
+  },
+  {
+   "id": "83b75d3b98b30951",
+   "orgao": "Prefeitura de Pedro Leopoldo",
+   "titulo": "Prefeitura de Pedro Leopoldo - MG abre concurso público para níveis médio e superior",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-leopoldo-mg-abre-concurso-publico-para-niveis-medio-e-superior",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": 10,
+   "cadastro_reserva": false,
+   "salario": null,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "niveis": [
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-04-07",
+   "inscricoes_ate": "2027-05-06",
+   "prazo_texto": "07/04 a06/05/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
   },
   {
    "id": "091b0a6b922e1051",
@@ -10433,9 +10504,9 @@
    "niveis": [
     "Superior"
    ],
-   "inscricoes_de": "2027-05-11",
-   "inscricoes_ate": "2027-06-03",
-   "prazo_texto": "11/05 a03/06/2027",
+   "inscricoes_de": "2027-01-06",
+   "inscricoes_ate": "2027-01-28",
+   "prazo_texto": "ENAP: 06/01 a 28/01/202706 a28/01/2027",
    "visto_em": "2026-12-31T02:48:14+00:00",
    "novo": true
   },
@@ -10668,6 +10739,52 @@
    "prazo_texto": "04 a13/01/2027",
    "visto_em": "2026-12-24T17:47:41+00:00",
    "novo": false
+  },
+  {
+   "id": "2c9de5e00ee714e1",
+   "orgao": "HMDI - Hospital e Maternidade Dona Iris",
+   "titulo": "Instituto Patris - GO abre seleção com salários de até R$ 23.535,90 para diversas áreas",
+   "url": "https://www.pciconcursos.com.br/noticias/instituto-patris-go-abre-selecao-com-salarios-de-ate-23535-para-diversas-areas",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 23535.9,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior Incompleto / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "10/01/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
+  },
+  {
+   "id": "d65c185d67314afd",
+   "orgao": "HMMCC - Hospital Municipal da Mulher e Maternidade Célia Câmara",
+   "titulo": "Instituto Patris - GO abre seleção com salários de até R$ 23 mil para o HMMCC",
+   "url": "https://www.pciconcursos.com.br/noticias/instituto-patris-go-abre-selecao-com-salarios-de-ate-23-mil-para-o-hmmcc",
+   "uf": "GO",
+   "uf_nome": "Goiás",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 23000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "10/01/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
   },
   {
    "id": "71447e6ecfa3d5c8",
@@ -14230,6 +14347,28 @@
    "prazo_texto": "04/01/2027",
    "visto_em": "2026-11-04T15:29:12+00:00",
    "novo": false
+  },
+  {
+   "id": "b8d0bbb839c5f3f0",
+   "orgao": "Secretaria de Educação do Recife",
+   "titulo": "Secretaria de Educação do Recife - PE abre seleção com 300 vagas para auxiliar de desenvolvimento infantil",
+   "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxiliar-de-desenvolvimento-infantil",
+   "uf": "PE",
+   "uf_nome": "Pernambuco",
+   "vagas": 300,
+   "cadastro_reserva": false,
+   "salario": 2180.56,
+   "salario_por_hora": false,
+   "cargos": "Auxiliar de Desenvolvimento Infantil",
+   "escolaridade": "Magistério / Superior",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-19",
+   "prazo_texto": "04 a19/01/2027",
+   "visto_em": "2027-01-01T00:44:57+00:00",
+   "novo": true
   },
   {
    "id": "d0b50492af6ccb44",
