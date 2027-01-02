@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-01T23:47:17+00:00",
+ "gerado_em": "2027-01-02T06:36:18+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
- "total": 638,
- "novos": 40,
- "encerrados": 1,
+ "total": 639,
+ "novos": 44,
+ "encerrados": 3,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -1066,28 +1066,6 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "04 a05/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
-   "novo": false
-  },
-  {
-   "id": "18bd99d6fb28362f",
-   "orgao": "Prefeitura da Estância Turística de Brotas",
-   "titulo": "Prefeitura de Brotas - SP abre concurso público para Guarda Civil Municipal",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal",
-   "uf": "SP",
-   "uf_nome": "São Paulo",
-   "vagas": 1,
-   "cadastro_reserva": false,
-   "salario": 2614.88,
-   "salario_por_hora": false,
-   "cargos": "Guarda Civil Municipal",
-   "escolaridade": "Ensino Médio",
-   "niveis": [
-    "Médio"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-01",
-   "prazo_texto": "01/01/2027",
-   "visto_em": "2026-11-09T18:52:34+00:00",
    "novo": false
   },
   {
@@ -2875,10 +2853,10 @@
    "novo": false
   },
   {
-   "id": "ce21fc8ba81848f4",
+   "id": "d4a2b42b109f1f32",
    "orgao": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
-   "titulo": "IFFluminense - RJ abre concurso com 91 vagas para cargos técnicos e analistas",
-   "url": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas",
+   "titulo": "IFFluminense - RJ retifica concurso com 91 vagas para técnicos e analistas",
+   "url": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-91-vagas-para-tecnicos-e-analistas",
    "uf": "RJ",
    "uf_nome": "Rio de Janeiro",
    "vagas": 91,
@@ -2895,8 +2873,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-18",
    "prazo_texto": "18/01/2027",
-   "visto_em": "2026-12-15T05:16:25+00:00",
-   "novo": false
+   "visto_em": "2027-01-02T06:36:18+00:00",
+   "novo": true
   },
   {
    "id": "3356d1d6a436030e",
@@ -5305,30 +5283,6 @@
    "novo": false
   },
   {
-   "id": "5be6bcbfec0f0cd2",
-   "orgao": "Prefeitura de São João do Paraíso",
-   "titulo": "Prefeitura de São João do Paraíso - MG prorroga inscrições de processo seletivo para a Educação",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
-   "uf": "MG",
-   "uf_nome": "Minas Gerais",
-   "vagas": null,
-   "cadastro_reserva": true,
-   "salario": 3078.37,
-   "salario_por_hora": false,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoes_de": null,
-   "inscricoes_ate": "2027-01-01",
-   "prazo_texto": "Prorrogado até01/01/2027",
-   "visto_em": "2026-12-25T10:42:37+00:00",
-   "novo": false
-  },
-  {
    "id": "db678a6373d20c3b",
    "orgao": "Prefeitura de São José do Divino",
    "titulo": "Prefeitura de São José do Divino - MG abre concurso público para diversos cargos",
@@ -5585,6 +5539,30 @@
    "prazo_texto": "06 a12/01/2027",
    "visto_em": "2026-12-30T06:41:16+00:00",
    "novo": false
+  },
+  {
+   "id": "e1eac10b49c447cb",
+   "orgao": "Secretaria Municipal de Educação de Veredinha",
+   "titulo": "Prefeitura de Veredinha - MG abre processo seletivo para cadastro de reserva na educação",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veredinha-mg-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao",
+   "uf": "MG",
+   "uf_nome": "Minas Gerais",
+   "vagas": null,
+   "cadastro_reserva": true,
+   "salario": 3078.37,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoes_de": "2027-01-04",
+   "inscricoes_ate": "2027-01-10",
+   "prazo_texto": "04 a10/01/2027",
+   "visto_em": "2027-01-02T06:36:18+00:00",
+   "novo": true
   },
   {
    "id": "73da700ddb284981",
@@ -12534,6 +12512,31 @@
    "novo": false
   },
   {
+   "id": "7cfe1699fdc51530",
+   "orgao": "Prefeitura de São Miguel dos Milagres",
+   "titulo": "Prefeitura de São Miguel dos Milagres - AL reabre inscrições de concurso público",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico",
+   "uf": "AL",
+   "uf_nome": "Alagoas",
+   "vagas": 231,
+   "cadastro_reserva": false,
+   "salario": 10000.0,
+   "salario_por_hora": false,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Técnico",
+    "Superior"
+   ],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-14",
+   "prazo_texto": "Reaberto até14/01/2027",
+   "visto_em": "2027-01-02T06:36:18+00:00",
+   "novo": true
+  },
+  {
    "id": "87d6f19fa76be04e",
    "orgao": "SEMED - Secretaria Municipal de Educação de Rio Largo",
    "titulo": "SEMED de Rio Largo - AL abre seleção para auxiliar e apoio escolar",
@@ -13672,6 +13675,26 @@
    "prazo_texto": "Reaberto até04/01/2027",
    "visto_em": "2026-11-28T02:45:00+00:00",
    "novo": false
+  },
+  {
+   "id": "6bfd182d100afd19",
+   "orgao": "FUNESC - Fundação Espaço Cultural da Paraíba",
+   "titulo": "FUNESC - PB abre seleção para monitores bolsistas com remuneração de até R$ 2.000",
+   "url": "https://www.pciconcursos.com.br/noticias/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-2000",
+   "uf": "PB",
+   "uf_nome": "Paraíba",
+   "vagas": 7,
+   "cadastro_reserva": false,
+   "salario": 2000.0,
+   "salario_por_hora": false,
+   "cargos": "Monitor",
+   "escolaridade": "Não informada",
+   "niveis": [],
+   "inscricoes_de": null,
+   "inscricoes_ate": "2027-01-17",
+   "prazo_texto": "17/01/2027",
+   "visto_em": "2027-01-02T06:36:18+00:00",
+   "novo": true
   },
   {
    "id": "26ee3366cf5248e7",
