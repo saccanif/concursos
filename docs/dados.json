@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-02T06:36:18+00:00",
+ "gerado_em": "2027-01-02T14:36:49+00:00",
  "fonte": "https://www.pciconcursos.com.br/concursos/",
  "total": 639,
- "novos": 44,
- "encerrados": 3,
+ "novos": 16,
+ "encerrados": 1,
  "concursos": [
   {
    "id": "948c494d0f127692",
@@ -271,7 +271,7 @@
    "inscricoes_ate": "2027-02-04",
    "prazo_texto": "Prorrogado até04/02/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "9c109bd47abb020b",
@@ -2126,7 +2126,7 @@
    "inscricoes_ate": "2027-01-24",
    "prazo_texto": "24/01/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "823b09af0856ea1e",
@@ -2901,10 +2901,10 @@
    "novo": false
   },
   {
-   "id": "7c10ed7402eefc8d",
+   "id": "3f9660646c5d2543",
    "orgao": "Prefeitura de Angra dos Reis",
-   "titulo": "Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 450 vagas totalizadas",
-   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+   "titulo": "Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 200 vagas e 250 em cadastro reserva",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-200-vagas-e-250-em-cadastro-reserva",
    "uf": "RJ",
    "uf_nome": "Rio de Janeiro",
    "vagas": 200,
@@ -2919,8 +2919,8 @@
    "inscricoes_de": null,
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "Prorrogado até05/01/2027",
-   "visto_em": "2026-12-25T23:00:13+00:00",
-   "novo": false
+   "visto_em": "2027-01-02T14:36:49+00:00",
+   "novo": true
   },
   {
    "id": "ea875799d5f4bcf7",
@@ -3336,7 +3336,7 @@
    "inscricoes_ate": "2027-04-08",
    "prazo_texto": "08/03 a08/04/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "690867f683291ca1",
@@ -3637,7 +3637,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "08 a14/01/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "ce60af3139a00372",
@@ -3754,7 +3754,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "06/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c357a2a534ea228d",
@@ -3889,7 +3889,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "5c2eec3b590c1435",
@@ -4353,7 +4353,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c6bb47c1017d5796",
@@ -4375,7 +4375,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "caed1a9821b44819",
@@ -4397,7 +4397,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "05 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "43e8608240e13498",
@@ -4419,7 +4419,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "705f9a310d6772d9",
@@ -4441,7 +4441,7 @@
    "inscricoes_ate": "2027-01-11",
    "prazo_texto": "06 a11/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "34c7b7cb052fd746",
@@ -4463,7 +4463,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d883e6bee832bf04",
@@ -4485,7 +4485,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "6636349aedf06237",
@@ -4505,7 +4505,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "4995c7b631cd4b35",
@@ -4925,7 +4925,7 @@
    "inscricoes_ate": "2027-05-06",
    "prazo_texto": "07/04 a06/05/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "091b0a6b922e1051",
@@ -5513,7 +5513,7 @@
    "inscricoes_ate": "2027-01-19",
    "prazo_texto": "11 a19/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "b724a98cb0f1f489",
@@ -5674,7 +5674,7 @@
    "inscricoes_ate": "2027-03-30",
    "prazo_texto": "01 a30/03/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "bc0a95fad004710d",
@@ -8163,7 +8163,7 @@
    "inscricoes_ate": "2027-01-08",
    "prazo_texto": "04 a08/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "136314be2070af60",
@@ -10414,7 +10414,7 @@
    "inscricoes_ate": "2027-02-22",
    "prazo_texto": "Reabertura de01 a22/02/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "7b0e2bd213961855",
@@ -10461,7 +10461,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d65c185d67314afd",
@@ -10484,7 +10484,7 @@
    "inscricoes_ate": "2027-01-10",
    "prazo_texto": "10/01/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "71447e6ecfa3d5c8",
@@ -11531,7 +11531,7 @@
    "inscricoes_ate": "2027-01-06",
    "prazo_texto": "Prorrogado até06/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e19f21c47d8ce603",
@@ -12810,7 +12810,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "04 a14/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "c895ac15fc3a59bc",
@@ -12833,7 +12833,7 @@
    "inscricoes_ate": "2027-01-14",
    "prazo_texto": "04 a14/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "3bd558a6fd2a9aa8",
@@ -13193,7 +13193,7 @@
    "uf": "CE",
    "uf_nome": "Ceará",
    "vagas": null,
-   "cadastro_reserva": false,
+   "cadastro_reserva": true,
    "salario": 2565.32,
    "salario_por_hora": false,
    "cargos": "Motorista D, Professor de Educação Básica",
@@ -13788,7 +13788,7 @@
    "inscricoes_ate": "2027-01-07",
    "prazo_texto": "07/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "02646faa6a576f4f",
@@ -14158,7 +14158,7 @@
    "inscricoes_ate": "2027-01-19",
    "prazo_texto": "04 a19/01/2027",
    "visto_em": "2027-01-01T00:44:57+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d0b50492af6ccb44",
@@ -14443,7 +14443,7 @@
    "inscricoes_ate": "2027-01-05",
    "prazo_texto": "05/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "d452e3e5c0e21db3",
@@ -14631,7 +14631,7 @@
    "inscricoes_ate": "2027-01-15",
    "prazo_texto": "Reaberto até15/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "846edcf5e8e49904",
@@ -14748,7 +14748,7 @@
    "inscricoes_ate": "2027-01-12",
    "prazo_texto": "Prorrogado até12/01/2027",
    "visto_em": "2026-12-31T18:51:04+00:00",
-   "novo": true
+   "novo": false
   },
   {
    "id": "e1f3b76a379f1069",
